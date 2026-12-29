@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0c182d">
+  <title>Faturas · Anotei</title>
+  <link rel="icon" href="../../static/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../static/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../static/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="#vitrine-manifest">
+  <link rel="stylesheet" href="../../static/app.css">
+  
+</head>
+<body>
+  
+  <div class="app-shell" data-app-shell>
+    
+
+
+
+
+
+
+
+
+
+
+<aside id="sidebar" class="sidebar" aria-label="Menu lateral" data-sidebar>
+  <div class="sidebar-brand">
+    <a class="sidebar-brand-mark" href="../../index.html" aria-label="Ir para o início">
+      <svg class="icon icon-lg" aria-hidden="true"><use href="../../static/icons.svg#icon-logo"></use></svg>
+    </a>
+    <a class="sidebar-brand-text" href="../../index.html">
+      <span class="sidebar-brand-name">Anotei</span>
+      <span class="sidebar-brand-sub">Controle financeiro da família</span>
+    </a>
+    <button
+      type="button"
+      id="sidebar-close"
+      class="sidebar-close"
+      aria-label="Fechar menu"
+      data-sidebar-close
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+    </button>
+  </div>
+
+  <nav id="main-nav" class="main-nav" aria-label="Navegação principal" data-main-nav>
+    <a class="main-nav-link" href="../../index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-home"></use></svg>
+      <span class="main-nav-label">Início</span>
+    </a>
+
+    
+    <details class="main-nav-group is-active" open>
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-wallet"></use></svg>
+        <span class="main-nav-label">Financeiro</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="../../index.html" >Painel</a>
+        <a href="../../financeiro/lancamentos/index.html" >Lançamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Parcelas</a>
+        <a href="../../financeiro/faturas/index.html" aria-current="page">Faturas</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Comparativo</a>
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="../../planejamento/index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-target"></use></svg>
+      <span class="main-nav-label">Planejamento</span>
+    </a>
+    
+
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-trending-up"></use></svg>
+        <span class="main-nav-label">Investimentos</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        
+        <a href="../../investimentos/resumo/index.html" >Resumo</a>
+        <a href="../../investimentos/bolsa/index.html" >Bolsa</a>
+        <a href="../../investimentos/cripto/index.html" >Criptomoedas</a>
+        <a href="../../investimentos/renda-fixa/index.html" >Renda fixa e Tesouro</a>
+        <a href="../../investimentos/previdencia/index.html" >Previdência</a>
+        <a href="../../investimentos/conta-remunerada/index.html" >Conta remunerada</a>
+        <a href="../../investimentos/movimentos/index.html" >Movimentos</a>
+        <a href="../../investimentos/proventos/index.html" >Proventos</a>
+        
+        
+        <a href="../../investimentos/mercado/index.html" >Radar de Mercado</a>
+        
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-sparkles"></use></svg>
+      <span class="main-nav-label">Assistente IA</span>
+    </a>
+    
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-settings"></use></svg>
+        <span class="main-nav-label">Administração</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Cartões</a>
+        <a href="../../admin/contas/index.html" >Contas e Meios</a>
+        <a href="../../admin/usuarios/index.html" >Usuários e Permissões</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Fechamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Notificações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Importar</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Histórico de importações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Lançamentos</a>
+      </div>
+    </details>
+    
+
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-user"></use></svg>
+      <span class="main-nav-label">Meu perfil</span>
+    </a>
+  </nav>
+
+  
+
+  
+  <div class="sidebar-footer">
+    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-clock"></use></svg>
+    <div>
+      <span>Última atualização</span>
+      <strong>29/12/2026 16:27</strong>
+    </div>
+  </div>
+  
+</aside>
+    <div class="shell-backdrop" data-sidebar-backdrop hidden></div>
+    <div class="shell-content">
+      
+
+
+
+<header class="topbar">
+  <div class="topbar-left">
+    <button
+      type="button"
+      id="nav-toggle"
+      class="nav-toggle-button"
+      aria-controls="sidebar"
+      aria-expanded="false"
+      aria-label="Menu de navegação"
+      data-nav-toggle
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-menu"></use></svg>
+    </button>
+    <div class="topbar-greeting">
+      <a class="profile-avatar" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Abrir meu perfil">
+        <span>L</span>
+        <img src="" hidden data-showcase-avatar-stripped="1" alt="" data-profile-photo>
+      </a>
+      <div class="topbar-greeting-text">
+        <p class="topbar-greeting-title">Olá, Lucas!</p>
+        <p class="topbar-greeting-sub">Veja um resumo da sua vida financeira.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="topbar-actions">
+    
+
+    <details
+      id="notification-menu"
+      class="notification-menu"
+      data-notification-menu
+      data-csrf-token="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI"
+    >
+      <summary class="icon-button notification-toggle" aria-label="Notificações">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-bell"></use></svg>
+        <span class="notification-badge" data-notification-count hidden></span>
+      </summary>
+      <section class="notification-panel" aria-label="Notificações recentes">
+        <header class="notification-panel-header">
+          <h2>Notificações</h2>
+          <button type="button" class="text-button" data-mark-all-read>
+            Marcar todas como lidas
+          </button>
+        </header>
+        <p class="notification-list-status" data-notification-status role="status">
+          Abra para carregar as notificações.
+        </p>
+        <ul class="notification-list" data-notification-list></ul>
+      </section>
+    </details>
+
+    <button class="icon-button theme-toggle" type="button" aria-label="Alternar tema" title="Alternar tema">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-moon"></use></svg>
+    </button>
+
+    <a class="icon-button" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Sair" title="Sair">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-log-out"></use></svg>
+    </a>
+  </div>
+</header>
+      <div class="shell-main">
+        
+<main class="page-container invoices-page">
+  <section class="page-header-row">
+    <div class="page-header-identity">
+      <div class="page-header-icon" aria-hidden="true">
+        <svg class="icon icon-lg"><use href="../../static/icons.svg#icon-credit-card"></use></svg>
+      </div>
+      <div>
+        <h1 class="page-header-title">Faturas</h1>
+        <p class="page-header-sub">Selecione um cartão para acompanhar ciclos, compras e metas.</p>
+      </div>
+    </div>
+  </section>
+
+  
+
+  
+  
+    
+
+
+
+<section class="card-picker-grid" aria-label="Cartões">
+  
+  
+  
+  
+  <a
+    class="card-picker-item"
+    href="../../financeiro/faturas/index.html"
+    role="button"
+    aria-pressed="false"
+    data-card-picker-item
+    data-card-key="1"
+  >
+    <div class="card-picker-head">
+      <span class="bank-logo-badge">
+        
+        <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Nu%20Pagamentos%20S.A/nubank-logo-fundo-roxo2021.svg" alt="" loading="lazy" data-bank-logo>
+        <span class="bank-logo-fallback" hidden>NU</span>
+        
+      </span>
+      <div class="card-picker-identity">
+        <strong class="card-picker-name">Crédito Nubank</strong>
+        <span class="card-picker-owner">Lucas</span>
+      </div>
+    </div>
+    
+      
+      
+      <strong class="card-picker-total">R$ 245,90</strong>
+      <span class="card-picker-due">Venceu 10/12 · fechada</span>
+      
+      <div class="progress-track" role="progressbar" aria-label="Meta da fatura de Crédito Nubank" aria-valuemin="0" aria-valuemax="100" aria-valuenow="16.4">
+        <span class="progress-fill is-positive" style="width: 16.4%"></span>
+      </div>
+      
+      
+    
+  </a>
+  
+  
+  
+  
+  <a
+    class="card-picker-item"
+    href="../../financeiro/faturas/index.html"
+    role="button"
+    aria-pressed="false"
+    data-card-picker-item
+    data-card-key="2"
+  >
+    <div class="card-picker-head">
+      <span class="bank-logo-badge">
+        
+        <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Ita%C3%BA%20Unibanco%20S.A/itau.svg" alt="" loading="lazy" data-bank-logo>
+        <span class="bank-logo-fallback" hidden>IT</span>
+        
+      </span>
+      <div class="card-picker-identity">
+        <strong class="card-picker-name">Crédito Itaú</strong>
+        <span class="card-picker-owner">Lucas</span>
+      </div>
+    </div>
+    
+      
+      
+      <strong class="card-picker-total">R$ 55,90</strong>
+      <span class="card-picker-due">Venceu 15/12 · fechada</span>
+      
+      
+    
+  </a>
+  
+  
+  
+  
+  <a
+    class="card-picker-item"
+    href="../../financeiro/faturas/index.html"
+    role="button"
+    aria-pressed="false"
+    data-card-picker-item
+    data-card-key="3"
+  >
+    <div class="card-picker-head">
+      <span class="bank-logo-badge">
+        
+        <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/XP%20Investimentos/xp-investimentos-logo.svg" alt="" loading="lazy" data-bank-logo data-fallback-url="/static/bancos/xp.png">
+        <span class="bank-logo-fallback" hidden>XP</span>
+        
+      </span>
+      <div class="card-picker-identity">
+        <strong class="card-picker-name">Crédito XP</strong>
+        <span class="card-picker-owner">Lucas</span>
+      </div>
+    </div>
+    
+      
+      
+      <strong class="card-picker-total">R$ 420,00</strong>
+      <span class="card-picker-due">Venceu 20/12 · fechada</span>
+      
+      <div class="progress-track" role="progressbar" aria-label="Meta da fatura de Crédito XP" aria-valuemin="0" aria-valuemax="100" aria-valuenow="21.0">
+        <span class="progress-fill is-positive" style="width: 21.0%"></span>
+      </div>
+      
+      
+    
+  </a>
+  
+  
+  
+  
+  <a
+    class="card-picker-item"
+    href="../../financeiro/faturas/index.html"
+    role="button"
+    aria-pressed="false"
+    data-card-picker-item
+    data-card-key="4"
+  >
+    <div class="card-picker-head">
+      <span class="bank-logo-badge">
+        
+        <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Bradesco%20S.A/bradesco.svg" alt="" loading="lazy" data-bank-logo data-fallback-url="/static/bancos/bradesco.png">
+        <span class="bank-logo-fallback" hidden>B</span>
+        
+      </span>
+      <div class="card-picker-identity">
+        <strong class="card-picker-name">Crédito Bradesco</strong>
+        <span class="card-picker-owner">Marina</span>
+      </div>
+    </div>
+    
+      
+      
+      <strong class="card-picker-total">R$ 684,50</strong>
+      <span class="card-picker-due">Venceu 25/12 · fechada</span>
+      
+      <div class="progress-track" role="progressbar" aria-label="Meta da fatura de Crédito Bradesco" aria-valuemin="0" aria-valuemax="100" aria-valuenow="38.0">
+        <span class="progress-fill is-positive" style="width: 38.0%"></span>
+      </div>
+      
+      
+    
+  </a>
+  
+</section>
+  
+
+  <section class="invoice-card-list" id="cartao-detalhe" aria-label="Detalhe da fatura selecionada">
+    
+    
+    <article class="card invoice-card" id="cartao-1" data-card-detail-panel data-card-key="1" hidden>
+      <header class="page-header-row invoice-detail-header">
+        <div class="page-header-identity">
+          <span class="bank-logo-badge" aria-hidden="true">
+            
+            <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Nu%20Pagamentos%20S.A/nubank-logo-fundo-roxo2021.svg" alt="" loading="lazy" data-bank-logo>
+            <span class="bank-logo-fallback" hidden>NU</span>
+            
+          </span>
+          <div class="invoice-detail-title">
+            <h2>Crédito Nubank</h2>
+            <p class="page-header-sub">
+              Sem ciclo · Nubank Lucas · Compartilhado com Marina
+            </p>
+          </div>
+        </div>
+        <div class="page-header-actions">
+          
+        </div>
+      </header>
+
+      <form method="get" action="#vitrine-desabilitado" data-showcase-disabled="1" class="invoice-detail-controls" data-invoice-cycle-form>
+        
+          
+        
+          
+        
+          
+        
+          
+        
+        <input type="hidden" name="cartao" value="1">
+        <div class="invoice-detail-field">
+          <label for="ciclo-1">Fatura</label>
+          <select id="ciclo-1" name="mes" data-invoice-cycle-select>
+            
+            <option value="2026-12" >
+              Fatura de dezembro/2026 · venceu 10/12 · fechada
+            </option>
+            
+          </select>
+        </div>
+        <div class="invoice-detail-actions">
+          <button class="btn btn-secondary" type="submit">Ver fatura</button>
+          
+        </div>
+      </form>
+
+      
+      <div class="empty-state">
+        <span class="empty-state-icon" aria-hidden="true">
+          <svg class="icon"><use href="../../static/icons.svg#icon-calendar"></use></svg>
+        </span>
+        <span>Sem fechamento informado</span>
+      </div>
+      
+    </article>
+    
+    
+    <article class="card invoice-card" id="cartao-2" data-card-detail-panel data-card-key="2" hidden>
+      <header class="page-header-row invoice-detail-header">
+        <div class="page-header-identity">
+          <span class="bank-logo-badge" aria-hidden="true">
+            
+            <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Ita%C3%BA%20Unibanco%20S.A/itau.svg" alt="" loading="lazy" data-bank-logo>
+            <span class="bank-logo-fallback" hidden>IT</span>
+            
+          </span>
+          <div class="invoice-detail-title">
+            <h2>Crédito Itaú</h2>
+            <p class="page-header-sub">
+              Sem ciclo · Itaú Lucas
+            </p>
+          </div>
+        </div>
+        <div class="page-header-actions">
+          
+        </div>
+      </header>
+
+      <form method="get" action="#vitrine-desabilitado" data-showcase-disabled="1" class="invoice-detail-controls" data-invoice-cycle-form>
+        
+          
+        
+          
+        
+          
+        
+          
+        
+        <input type="hidden" name="cartao" value="2">
+        <div class="invoice-detail-field">
+          <label for="ciclo-2">Fatura</label>
+          <select id="ciclo-2" name="mes" data-invoice-cycle-select>
+            
+            <option value="2026-12" >
+              Fatura de dezembro/2026 · venceu 15/12 · fechada
+            </option>
+            
+          </select>
+        </div>
+        <div class="invoice-detail-actions">
+          <button class="btn btn-secondary" type="submit">Ver fatura</button>
+          
+        </div>
+      </form>
+
+      
+      <div class="empty-state">
+        <span class="empty-state-icon" aria-hidden="true">
+          <svg class="icon"><use href="../../static/icons.svg#icon-calendar"></use></svg>
+        </span>
+        <span>Sem fechamento informado</span>
+      </div>
+      
+    </article>
+    
+    
+    <article class="card invoice-card" id="cartao-3" data-card-detail-panel data-card-key="3" hidden>
+      <header class="page-header-row invoice-detail-header">
+        <div class="page-header-identity">
+          <span class="bank-logo-badge" aria-hidden="true">
+            
+            <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/XP%20Investimentos/xp-investimentos-logo.svg" alt="" loading="lazy" data-bank-logo>
+            <span class="bank-logo-fallback" hidden>XP</span>
+            
+          </span>
+          <div class="invoice-detail-title">
+            <h2>Crédito XP</h2>
+            <p class="page-header-sub">
+              Sem ciclo · XP Investimentos
+            </p>
+          </div>
+        </div>
+        <div class="page-header-actions">
+          
+        </div>
+      </header>
+
+      <form method="get" action="#vitrine-desabilitado" data-showcase-disabled="1" class="invoice-detail-controls" data-invoice-cycle-form>
+        
+          
+        
+          
+        
+          
+        
+          
+        
+        <input type="hidden" name="cartao" value="3">
+        <div class="invoice-detail-field">
+          <label for="ciclo-3">Fatura</label>
+          <select id="ciclo-3" name="mes" data-invoice-cycle-select>
+            
+            <option value="2026-12" >
+              Fatura de dezembro/2026 · venceu 20/12 · fechada
+            </option>
+            
+          </select>
+        </div>
+        <div class="invoice-detail-actions">
+          <button class="btn btn-secondary" type="submit">Ver fatura</button>
+          
+        </div>
+      </form>
+
+      
+      <div class="empty-state">
+        <span class="empty-state-icon" aria-hidden="true">
+          <svg class="icon"><use href="../../static/icons.svg#icon-calendar"></use></svg>
+        </span>
+        <span>Sem fechamento informado</span>
+      </div>
+      
+    </article>
+    
+    
+    <article class="card invoice-card" id="cartao-4" data-card-detail-panel data-card-key="4" hidden>
+      <header class="page-header-row invoice-detail-header">
+        <div class="page-header-identity">
+          <span class="bank-logo-badge" aria-hidden="true">
+            
+            <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Bradesco%20S.A/bradesco.svg" alt="" loading="lazy" data-bank-logo>
+            <span class="bank-logo-fallback" hidden>B</span>
+            
+          </span>
+          <div class="invoice-detail-title">
+            <h2>Crédito Bradesco</h2>
+            <p class="page-header-sub">
+              Sem ciclo · Bradesco Marina
+            </p>
+          </div>
+        </div>
+        <div class="page-header-actions">
+          
+        </div>
+      </header>
+
+      <form method="get" action="#vitrine-desabilitado" data-showcase-disabled="1" class="invoice-detail-controls" data-invoice-cycle-form>
+        
+          
+        
+          
+        
+          
+        
+          
+        
+        <input type="hidden" name="cartao" value="4">
+        <div class="invoice-detail-field">
+          <label for="ciclo-4">Fatura</label>
+          <select id="ciclo-4" name="mes" data-invoice-cycle-select>
+            
+            <option value="2026-12" >
+              Fatura de dezembro/2026 · venceu 25/12 · fechada
+            </option>
+            
+          </select>
+        </div>
+        <div class="invoice-detail-actions">
+          <button class="btn btn-secondary" type="submit">Ver fatura</button>
+          
+        </div>
+      </form>
+
+      
+      <div class="empty-state">
+        <span class="empty-state-icon" aria-hidden="true">
+          <svg class="icon"><use href="../../static/icons.svg#icon-calendar"></use></svg>
+        </span>
+        <span>Sem fechamento informado</span>
+      </div>
+      
+    </article>
+    
+  </section>
+  
+
+  
+</main>
+
+      </div>
+      <footer class="site-footer">
+        <span>Anotei · Controle financeiro da família</span>
+        <span>Vitrine Demonstrativa</span>
+        <span>© 2026</span>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1">Fale conosco</a>
+      </footer>
+    </div>
+  </div>
+  
+  <script src="../../static/theme.js" defer></script>
+  <script src="../../static/nav.js" defer></script>
+  <script src="../../static/invoices.js" defer></script>
+
+<script src="../../static/showcase_mode.js" defer></script>
+</body>
+</html>

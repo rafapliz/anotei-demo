@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0c182d">
+  <title>Investimentos · Anotei</title>
+  <link rel="icon" href="../../static/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../static/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../static/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="#vitrine-manifest">
+  <link rel="stylesheet" href="../../static/app.css">
+  
+
+<script src="../../static/chart.umd.min.js" defer></script>
+
+
+</head>
+<body>
+  
+  <div class="app-shell" data-app-shell>
+    
+
+
+
+
+
+
+
+
+
+
+<aside id="sidebar" class="sidebar" aria-label="Menu lateral" data-sidebar>
+  <div class="sidebar-brand">
+    <a class="sidebar-brand-mark" href="../../index.html" aria-label="Ir para o início">
+      <svg class="icon icon-lg" aria-hidden="true"><use href="../../static/icons.svg#icon-logo"></use></svg>
+    </a>
+    <a class="sidebar-brand-text" href="../../index.html">
+      <span class="sidebar-brand-name">Anotei</span>
+      <span class="sidebar-brand-sub">Controle financeiro da família</span>
+    </a>
+    <button
+      type="button"
+      id="sidebar-close"
+      class="sidebar-close"
+      aria-label="Fechar menu"
+      data-sidebar-close
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+    </button>
+  </div>
+
+  <nav id="main-nav" class="main-nav" aria-label="Navegação principal" data-main-nav>
+    <a class="main-nav-link" href="../../index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-home"></use></svg>
+      <span class="main-nav-label">Início</span>
+    </a>
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-wallet"></use></svg>
+        <span class="main-nav-label">Financeiro</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="../../index.html" >Painel</a>
+        <a href="../../financeiro/lancamentos/index.html" >Lançamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Parcelas</a>
+        <a href="../../financeiro/faturas/index.html" >Faturas</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Comparativo</a>
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="../../planejamento/index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-target"></use></svg>
+      <span class="main-nav-label">Planejamento</span>
+    </a>
+    
+
+
+    
+    <details class="main-nav-group is-active" open>
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-trending-up"></use></svg>
+        <span class="main-nav-label">Investimentos</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        
+        <a href="../../investimentos/resumo/index.html" >Resumo</a>
+        <a href="../../investimentos/bolsa/index.html" >Bolsa</a>
+        <a href="../../investimentos/cripto/index.html" >Criptomoedas</a>
+        <a href="../../investimentos/renda-fixa/index.html" >Renda fixa e Tesouro</a>
+        <a href="../../investimentos/previdencia/index.html" >Previdência</a>
+        <a href="../../investimentos/conta-remunerada/index.html" >Conta remunerada</a>
+        <a href="../../investimentos/movimentos/index.html" >Movimentos</a>
+        <a href="../../investimentos/proventos/index.html" aria-current="page">Proventos</a>
+        
+        
+        <a href="../../investimentos/mercado/index.html" >Radar de Mercado</a>
+        
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-sparkles"></use></svg>
+      <span class="main-nav-label">Assistente IA</span>
+    </a>
+    
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-settings"></use></svg>
+        <span class="main-nav-label">Administração</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Cartões</a>
+        <a href="../../admin/contas/index.html" >Contas e Meios</a>
+        <a href="../../admin/usuarios/index.html" >Usuários e Permissões</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Fechamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Notificações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Importar</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Histórico de importações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Lançamentos</a>
+      </div>
+    </details>
+    
+
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-user"></use></svg>
+      <span class="main-nav-label">Meu perfil</span>
+    </a>
+  </nav>
+
+  
+
+  
+  <div class="sidebar-footer">
+    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-clock"></use></svg>
+    <div>
+      <span>Última atualização</span>
+      <strong>29/12/2026 16:27</strong>
+    </div>
+  </div>
+  
+</aside>
+    <div class="shell-backdrop" data-sidebar-backdrop hidden></div>
+    <div class="shell-content">
+      
+
+
+
+<header class="topbar">
+  <div class="topbar-left">
+    <button
+      type="button"
+      id="nav-toggle"
+      class="nav-toggle-button"
+      aria-controls="sidebar"
+      aria-expanded="false"
+      aria-label="Menu de navegação"
+      data-nav-toggle
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-menu"></use></svg>
+    </button>
+    <div class="topbar-greeting">
+      <a class="profile-avatar" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Abrir meu perfil">
+        <span>L</span>
+        <img src="" hidden data-showcase-avatar-stripped="1" alt="" data-profile-photo>
+      </a>
+      <div class="topbar-greeting-text">
+        <p class="topbar-greeting-title">Olá, Lucas!</p>
+        <p class="topbar-greeting-sub">Veja um resumo da sua vida financeira.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="topbar-actions">
+    
+
+    <details
+      id="notification-menu"
+      class="notification-menu"
+      data-notification-menu
+      data-csrf-token="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI"
+    >
+      <summary class="icon-button notification-toggle" aria-label="Notificações">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-bell"></use></svg>
+        <span class="notification-badge" data-notification-count hidden></span>
+      </summary>
+      <section class="notification-panel" aria-label="Notificações recentes">
+        <header class="notification-panel-header">
+          <h2>Notificações</h2>
+          <button type="button" class="text-button" data-mark-all-read>
+            Marcar todas como lidas
+          </button>
+        </header>
+        <p class="notification-list-status" data-notification-status role="status">
+          Abra para carregar as notificações.
+        </p>
+        <ul class="notification-list" data-notification-list></ul>
+      </section>
+    </details>
+
+    <button class="icon-button theme-toggle" type="button" aria-label="Alternar tema" title="Alternar tema">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-moon"></use></svg>
+    </button>
+
+    <a class="icon-button" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Sair" title="Sair">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-log-out"></use></svg>
+    </a>
+  </div>
+</header>
+      <div class="shell-main">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<main class="page-container">
+  <section class="page-header-row">
+    <div class="page-header-identity">
+      <div class="page-header-icon" aria-hidden="true">
+        <svg class="icon icon-lg"><use href="../../static/icons.svg#icon-trending-up"></use></svg>
+      </div>
+      <div>
+        <h1 class="page-header-title">Investimentos</h1>
+        <p class="page-header-sub">Carteira da família por classe, posição e proventos.</p>
+      </div>
+    </div>
+    <div class="page-header-actions">
+      
+      <a class="btn btn-secondary" href="#vitrine-desabilitado" data-showcase-disabled="1">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-trending-up"></use></svg>
+        <span>Sincronizar proventos</span>
+      </a>
+      <button type="button" class="btn btn-primary" data-drawer-open="inv-provento-drawer">＋ Registrar provento</button>
+      
+      
+    </div>
+  </section>
+
+  <div class="inv-tabs-row">
+    <nav class="tabs" aria-label="Abas de investimentos">
+      <a href="../../investimentos/resumo/index.html" >Resumo</a>
+      <a href="../../investimentos/bolsa/index.html" >Bolsa</a>
+      <a href="../../investimentos/cripto/index.html" >Criptomoedas</a>
+      <a href="../../investimentos/renda-fixa/index.html" >Renda fixa e Tesouro</a>
+      <a href="../../investimentos/previdencia/index.html" >Previdência</a>
+      <a href="../../investimentos/conta-remunerada/index.html" >Conta remunerada</a>
+      <a href="../../investimentos/movimentos/index.html" >Movimentos</a>
+      <a href="../../investimentos/proventos/index.html" aria-current="page">Proventos</a>
+      <a href="../../investimentos/mercado/index.html">Radar de Mercado</a>
+    </nav>
+
+    <nav class="segmented-control" aria-label="Filtro de carteira">
+      <a class="segmented-item is-active" href="../../investimentos/proventos/index.html" aria-current="true">Todas</a>
+      
+      <a class="segmented-item" href="../../investimentos/proventos/index.html" >Lucas</a>
+      
+      <a class="segmented-item" href="../../investimentos/proventos/index.html" >Marina</a>
+      
+    </nav>
+  </div>
+
+  
+  
+  
+
+  <datalist id="inv-instituicoes">
+    
+    <option value="Corretora Cripto"></option>
+    
+    <option value="Nubank"></option>
+    
+    <option value="XP Investimentos"></option>
+    
+  </datalist>
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+    <section class="inv-kpi-strip-3" aria-label="Resumo de proventos">
+      <article class="kpi kpi-neutral">
+        <div class="kpi-meta"><span class="kpi-label">Proventos no ano</span><strong class="kpi-value">R$ 400,50</strong></div>
+      </article>
+      <article class="kpi kpi-positive">
+        <div class="kpi-meta"><span class="kpi-label">Últimos 12 meses</span><strong class="kpi-value">R$ 400,50</strong></div>
+      </article>
+      <article class="kpi kpi-warning">
+        <div class="kpi-meta"><span class="kpi-label">Proventos a receber</span><strong class="kpi-value">R$ 112,40</strong></div>
+      </article>
+    </section>
+
+    <form method="get" action="#vitrine-desabilitado" data-showcase-disabled="1" class="card inv-filter-bar inv-desktop-filters">
+      <input type="hidden" name="aba" value="proventos">
+      
+      <div class="inv-filter-bar-fields">
+        <label>Data inicial<input type="date" name="inicio" value=""></label>
+        <label>Data final<input type="date" name="fim" value=""></label>
+      </div>
+      <div class="inv-filter-bar-actions">
+        <a class="btn btn-secondary btn-sm" href="../../investimentos/proventos/index.html">Limpar</a>
+        <button class="btn btn-primary btn-sm" type="submit">Aplicar</button>
+      </div>
+    </form>
+
+    
+    <div class="inv-inline-note">
+      <a class="btn btn-secondary btn-sm" href="#vitrine-desabilitado" data-showcase-disabled="1">Importar proventos da B3</a>
+      <span>Exporte 'Proventos a receber' na Área do Investidor da B3 e envie aqui.</span>
+    </div>
+    
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="inv-provento-drawer" hidden></div>
+  <aside id="inv-provento-drawer" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="inv-provento-title" hidden>
+    <div class="drawer-header">
+      <h2 id="inv-provento-title">Registrar provento</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      
+      <form id="registrar-provento" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="proventos">
+        <input type="hidden" name="tipo" value="provento">
+        <label>Ativo
+          <select name="ativo_id" required>
+            <option value="">Selecione...</option>
+            
+            
+            <option value="75b92730-d166-50f6-a474-da6ed60d6011" >PETR4 · Petrobras PN</option>
+            
+            
+            
+            <option value="f96a3fc6-e942-569a-92ea-dbd672ab675b" >VALE3 · Vale ON</option>
+            
+            
+            
+            <option value="6c119b9f-3b30-56ee-97e3-0be35a46ea20" >ITUB4 · Itaú Unibanco PN</option>
+            
+            
+            
+            <option value="14271491-fbc7-58ed-907a-eab4b73ffb75" >MXRF11 · Maxi Renda FII</option>
+            
+            
+            
+            <option value="c1d9861f-5c19-52ce-b399-7c35c0a8c12a" >HGLG11 · CSHG Logística FII</option>
+            
+            
+            
+            <option value="32bb81ac-93f6-5f82-bf53-f1a9dfe99d2b" >BTC · Bitcoin</option>
+            
+            
+            
+            <option value="b9ef7a90-eb14-5e6d-95eb-7f43a829906f" >ETH · Ethereum</option>
+            
+            
+            
+            <option value="4cd99b98-89d4-5da7-b29e-0436807eaf36" >Tesouro IPCA+ 2035</option>
+            
+            
+            
+            <option value="7c454af0-71d5-5d71-960c-f1cf95c2a482" >PGBL Futuro</option>
+            
+            
+            
+            <option value="18e52cc2-6642-52f8-9a40-36aacd3a65c5" >Reserva Diária</option>
+            
+            
+          </select>
+        </label>
+        <label>Subtipo
+          
+          <select name="subtipo" required>
+            <option value="">Selecione...</option>
+            
+            <option value="dividendo" >Dividendo</option>
+            
+            <option value="jcp" >JCP</option>
+            
+            <option value="rendimento" >Rendimento</option>
+            
+            <option value="juros" >Juros</option>
+            
+            <option value="amortizacao" >Amortização</option>
+            
+            <option value="outro" >Outro</option>
+            
+          </select>
+        </label>
+        <label>Valor líquido (R$)
+          <input type="text" name="valor_total" inputmode="decimal" value="" required>
+          
+        </label>
+        <label>Imposto (opcional)
+          <input type="text" name="imposto" inputmode="decimal" value="0">
+        </label>
+        <label>Data do pagamento
+          <input type="date" name="data_operacao" value="2026-12-29" required>
+          <small class="summary-help">Pode ser uma data futura: o provento fica como "a receber" até essa data.</small>
+        </label>
+        <label>Instituição
+          
+          <input type="text" name="instituicao" list="inv-instituicoes" value="XP Investimentos" placeholder="Corretora ou banco">
+        </label>
+        <label>Carteira
+          <select name="titular_id" required>
+            
+            <option value="1" >Lucas</option>
+            
+            <option value="2" >Marina</option>
+            
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+    </div>
+  </aside>
+  
+  
+    
+
+    <article class="card chart-card">
+      <div class="panel-title">
+        <div class="panel-title-left">
+          <span class="panel-title-icon is-green" aria-hidden="true"><svg class="icon"><use href="../../static/icons.svg#icon-bar-chart"></use></svg></span>
+          <div><h2>Proventos nos últimos 12 meses</h2><span class="panel-title-sub">Evolução mensal dos proventos recebidos</span></div>
+        </div>
+      </div>
+      
+      
+      <div class="bar-chart-wrap"><canvas id="inv-proventos-chart" aria-label="Gráfico mensal de proventos"></canvas></div>
+      
+    </article>
+
+    
+    
+    <section class="card inv-card-table" aria-labelledby="proventos-a-receber-heading">
+      <div class="inv-card-table-head">
+        <div><p class="eyebrow">Próximos pagamentos</p><h2 id="proventos-a-receber-heading">A receber</h2></div>
+        <span class="muted">1 pagamento(s)</span>
+      </div>
+      
+      <div class="table-scroll">
+        <table class="data-table responsive-table">
+          <thead><tr><th>Data</th><th>Ativo</th><th>Tipo</th><th class="amount-cell">Valor</th><th>Situação</th></tr></thead>
+          <tbody>
+            
+            
+            <tr>
+              <td class="date-cell" data-label="Data">16/01/2027</td>
+              <td data-label="Ativo">ITUB4 · Itaú Unibanco PN</td>
+              <td data-label="Tipo"><span class="badge badge-positive">JCP</span></td>
+              <td class="amount-cell" data-label="Valor">R$ 112,40</td>
+              <td data-label="Situação"><span class="planning-badge warning">A receber</span></td>
+            </tr>
+            
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3" data-label="Total a receber"><strong>Total a receber</strong></td>
+              <td class="amount-cell" data-label="Valor total"><strong>R$ 112,40</strong></td>
+              <td data-label="Situação">—</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      
+    </section>
+
+    <section class="card inv-card-table">
+      <div class="inv-card-table-head">
+        <div><p class="eyebrow">Recebimentos</p><h2>Proventos</h2></div>
+        <div class="inv-filter-bar-actions">
+          <span class="muted">4 registro(s)</span>
+          <details class="action-menu">
+            <summary class="btn btn-secondary btn-sm">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-download"></use></svg>
+              <span>Exportar</span>
+            </summary>
+            <div class="action-menu-panel" role="menu">
+              <a class="action-menu-item" role="menuitem" href="#vitrine-desabilitado" data-showcase-disabled="1">Exportar Excel</a>
+            </div>
+          </details>
+        </div>
+      </div>
+      
+      <div class="table-scroll">
+        <table class="data-table responsive-table">
+          <thead><tr><th>Data</th><th>Titular</th><th>Ativo</th><th>Subtipo</th><th class="amount-cell">Valor líquido</th><th>Instituição</th></tr></thead>
+          <tbody>
+            
+            <tr id="mov-aa1b2474-5330-5449-8522-c854e8af2a02">
+              <td class="date-cell" data-label="Data">16/01/2027</td>
+              <td data-label="Titular">Marina</td>
+              <td data-label="Ativo">ITUB4 · Itaú Unibanco PN</td>
+              <td data-label="Subtipo"><span class="inv-type-cell"><span class="badge badge-positive">JCP</span><span class="planning-badge info">A receber</span></span></td>
+              <td class="amount-cell" data-label="Valor líquido">R$ 112,40</td>
+              <td data-label="Instituição">XP Investimentos</td>
+            </tr>
+            
+            <tr id="mov-11ec87f2-998f-5a7b-8935-910441c79708">
+              <td class="date-cell" data-label="Data">15/12/2026</td>
+              <td data-label="Titular">Marina</td>
+              <td data-label="Ativo">HGLG11 · CSHG Logística FII</td>
+              <td data-label="Subtipo"><span class="inv-type-cell"><span class="badge badge-positive">Rendimento</span></span></td>
+              <td class="amount-cell" data-label="Valor líquido">R$ 33,00</td>
+              <td data-label="Instituição">XP Investimentos</td>
+            </tr>
+            
+            <tr id="mov-ab5e497c-2daf-5c80-b717-7c0dbaa86b4b">
+              <td class="date-cell" data-label="Data">14/12/2026</td>
+              <td data-label="Titular">Lucas</td>
+              <td data-label="Ativo">MXRF11 · Maxi Renda FII</td>
+              <td data-label="Subtipo"><span class="inv-type-cell"><span class="badge badge-positive">Rendimento</span></span></td>
+              <td class="amount-cell" data-label="Valor líquido">R$ 47,50</td>
+              <td data-label="Instituição">XP Investimentos</td>
+            </tr>
+            
+            <tr id="mov-8c8feee2-7570-5f84-a76a-10c8d0e87795">
+              <td class="date-cell" data-label="Data">29/11/2026</td>
+              <td data-label="Titular">Lucas</td>
+              <td data-label="Ativo">PETR4 · Petrobras PN</td>
+              <td data-label="Subtipo"><span class="inv-type-cell"><span class="badge badge-positive">Dividendo</span></span></td>
+              <td class="amount-cell" data-label="Valor líquido">R$ 320,00</td>
+              <td data-label="Instituição">XP Investimentos</td>
+            </tr>
+            
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4" data-label="Total exibido"><strong>Total exibido (4)</strong></td>
+              <td class="amount-cell" data-label="Valor total"><strong>R$ 400,50</strong></td>
+              <td data-label="Instituição"><span class="muted">A receber R$ 112,40</span></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      
+      <nav class="pagination" aria-label="Paginação de proventos">
+        
+        <span class="pagination-summary">1–4 de 4</span>
+        
+      </nav>
+      
+      
+    </section>
+  
+</main>
+
+<script id="inv-chart-data" type="application/json">{"proventos_mensais": [{"label": "01/2026", "mes": "2026-01", "total": 0.0}, {"label": "02/2026", "mes": "2026-02", "total": 0.0}, {"label": "03/2026", "mes": "2026-03", "total": 0.0}, {"label": "04/2026", "mes": "2026-04", "total": 0.0}, {"label": "05/2026", "mes": "2026-05", "total": 0.0}, {"label": "06/2026", "mes": "2026-06", "total": 0.0}, {"label": "07/2026", "mes": "2026-07", "total": 0.0}, {"label": "08/2026", "mes": "2026-08", "total": 0.0}, {"label": "09/2026", "mes": "2026-09", "total": 0.0}, {"label": "10/2026", "mes": "2026-10", "total": 0.0}, {"label": "11/2026", "mes": "2026-11", "total": 320.0}, {"label": "12/2026", "mes": "2026-12", "total": 80.5}], "rosca": [{"nome": "Conta remunerada", "total": 25420.0}, {"nome": "Cripto", "total": 25227.5}, {"nome": "A\u00e7\u00e3o", "total": 20560.0}, {"nome": "Tesouro", "total": 19450.0}, {"nome": "Previd\u00eancia", "total": 12860.0}, {"nome": "FII", "total": 9951.0}]}</script>
+
+
+      </div>
+      <footer class="site-footer">
+        <span>Anotei · Controle financeiro da família</span>
+        <span>Vitrine Demonstrativa</span>
+        <span>© 2026</span>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1">Fale conosco</a>
+      </footer>
+    </div>
+  </div>
+  
+  <script src="../../static/theme.js" defer></script>
+  <script src="../../static/nav.js" defer></script>
+  <script src="../../static/investments.js" defer></script>
+
+<script src="../../static/showcase_mode.js" defer></script>
+</body>
+</html>

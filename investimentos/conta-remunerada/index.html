@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0c182d">
+  <title>Investimentos · Anotei</title>
+  <link rel="icon" href="../../static/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../static/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../static/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="#vitrine-manifest">
+  <link rel="stylesheet" href="../../static/app.css">
+  
+
+
+</head>
+<body>
+  
+  <div class="app-shell" data-app-shell>
+    
+
+
+
+
+
+
+
+
+
+
+<aside id="sidebar" class="sidebar" aria-label="Menu lateral" data-sidebar>
+  <div class="sidebar-brand">
+    <a class="sidebar-brand-mark" href="../../index.html" aria-label="Ir para o início">
+      <svg class="icon icon-lg" aria-hidden="true"><use href="../../static/icons.svg#icon-logo"></use></svg>
+    </a>
+    <a class="sidebar-brand-text" href="../../index.html">
+      <span class="sidebar-brand-name">Anotei</span>
+      <span class="sidebar-brand-sub">Controle financeiro da família</span>
+    </a>
+    <button
+      type="button"
+      id="sidebar-close"
+      class="sidebar-close"
+      aria-label="Fechar menu"
+      data-sidebar-close
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+    </button>
+  </div>
+
+  <nav id="main-nav" class="main-nav" aria-label="Navegação principal" data-main-nav>
+    <a class="main-nav-link" href="../../index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-home"></use></svg>
+      <span class="main-nav-label">Início</span>
+    </a>
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-wallet"></use></svg>
+        <span class="main-nav-label">Financeiro</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="../../index.html" >Painel</a>
+        <a href="../../financeiro/lancamentos/index.html" >Lançamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Parcelas</a>
+        <a href="../../financeiro/faturas/index.html" >Faturas</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Comparativo</a>
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="../../planejamento/index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-target"></use></svg>
+      <span class="main-nav-label">Planejamento</span>
+    </a>
+    
+
+
+    
+    <details class="main-nav-group is-active" open>
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-trending-up"></use></svg>
+        <span class="main-nav-label">Investimentos</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        
+        <a href="../../investimentos/resumo/index.html" >Resumo</a>
+        <a href="../../investimentos/bolsa/index.html" >Bolsa</a>
+        <a href="../../investimentos/cripto/index.html" >Criptomoedas</a>
+        <a href="../../investimentos/renda-fixa/index.html" >Renda fixa e Tesouro</a>
+        <a href="../../investimentos/previdencia/index.html" >Previdência</a>
+        <a href="../../investimentos/conta-remunerada/index.html" aria-current="page">Conta remunerada</a>
+        <a href="../../investimentos/movimentos/index.html" >Movimentos</a>
+        <a href="../../investimentos/proventos/index.html" >Proventos</a>
+        
+        
+        <a href="../../investimentos/mercado/index.html" >Radar de Mercado</a>
+        
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-sparkles"></use></svg>
+      <span class="main-nav-label">Assistente IA</span>
+    </a>
+    
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-settings"></use></svg>
+        <span class="main-nav-label">Administração</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Cartões</a>
+        <a href="../../admin/contas/index.html" >Contas e Meios</a>
+        <a href="../../admin/usuarios/index.html" >Usuários e Permissões</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Fechamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Notificações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Importar</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Histórico de importações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Lançamentos</a>
+      </div>
+    </details>
+    
+
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-user"></use></svg>
+      <span class="main-nav-label">Meu perfil</span>
+    </a>
+  </nav>
+
+  
+
+  
+  <div class="sidebar-footer">
+    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-clock"></use></svg>
+    <div>
+      <span>Última atualização</span>
+      <strong>29/12/2026 16:27</strong>
+    </div>
+  </div>
+  
+</aside>
+    <div class="shell-backdrop" data-sidebar-backdrop hidden></div>
+    <div class="shell-content">
+      
+
+
+
+<header class="topbar">
+  <div class="topbar-left">
+    <button
+      type="button"
+      id="nav-toggle"
+      class="nav-toggle-button"
+      aria-controls="sidebar"
+      aria-expanded="false"
+      aria-label="Menu de navegação"
+      data-nav-toggle
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-menu"></use></svg>
+    </button>
+    <div class="topbar-greeting">
+      <a class="profile-avatar" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Abrir meu perfil">
+        <span>L</span>
+        <img src="" hidden data-showcase-avatar-stripped="1" alt="" data-profile-photo>
+      </a>
+      <div class="topbar-greeting-text">
+        <p class="topbar-greeting-title">Olá, Lucas!</p>
+        <p class="topbar-greeting-sub">Veja um resumo da sua vida financeira.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="topbar-actions">
+    
+
+    <details
+      id="notification-menu"
+      class="notification-menu"
+      data-notification-menu
+      data-csrf-token="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI"
+    >
+      <summary class="icon-button notification-toggle" aria-label="Notificações">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-bell"></use></svg>
+        <span class="notification-badge" data-notification-count hidden></span>
+      </summary>
+      <section class="notification-panel" aria-label="Notificações recentes">
+        <header class="notification-panel-header">
+          <h2>Notificações</h2>
+          <button type="button" class="text-button" data-mark-all-read>
+            Marcar todas como lidas
+          </button>
+        </header>
+        <p class="notification-list-status" data-notification-status role="status">
+          Abra para carregar as notificações.
+        </p>
+        <ul class="notification-list" data-notification-list></ul>
+      </section>
+    </details>
+
+    <button class="icon-button theme-toggle" type="button" aria-label="Alternar tema" title="Alternar tema">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-moon"></use></svg>
+    </button>
+
+    <a class="icon-button" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Sair" title="Sair">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-log-out"></use></svg>
+    </a>
+  </div>
+</header>
+      <div class="shell-main">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<main class="page-container">
+  <section class="page-header-row">
+    <div class="page-header-identity">
+      <div class="page-header-icon" aria-hidden="true">
+        <svg class="icon icon-lg"><use href="../../static/icons.svg#icon-trending-up"></use></svg>
+      </div>
+      <div>
+        <h1 class="page-header-title">Investimentos</h1>
+        <p class="page-header-sub">Carteira da família por classe, posição e proventos.</p>
+      </div>
+    </div>
+    <div class="page-header-actions">
+      
+      <button type="button" class="btn btn-secondary" data-drawer-open="inv-provento-drawer">＋ Lançar rendimento</button>
+      <button type="button" class="btn btn-primary" data-drawer-open="inv-aporte-drawer">＋ Novo aporte</button>
+      
+      
+      <a class="btn btn-secondary" href="#vitrine-desabilitado" data-showcase-disabled="1">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-download"></use></svg>
+        <span>Exportar Excel</span>
+      </a>
+      
+    </div>
+  </section>
+
+  <div class="inv-tabs-row">
+    <nav class="tabs" aria-label="Abas de investimentos">
+      <a href="../../investimentos/resumo/index.html" >Resumo</a>
+      <a href="../../investimentos/bolsa/index.html" >Bolsa</a>
+      <a href="../../investimentos/cripto/index.html" >Criptomoedas</a>
+      <a href="../../investimentos/renda-fixa/index.html" >Renda fixa e Tesouro</a>
+      <a href="../../investimentos/previdencia/index.html" >Previdência</a>
+      <a href="../../investimentos/conta-remunerada/index.html" aria-current="page">Conta remunerada</a>
+      <a href="../../investimentos/movimentos/index.html" >Movimentos</a>
+      <a href="../../investimentos/proventos/index.html" >Proventos</a>
+      <a href="../../investimentos/mercado/index.html">Radar de Mercado</a>
+    </nav>
+
+    <nav class="segmented-control" aria-label="Filtro de carteira">
+      <a class="segmented-item is-active" href="../../investimentos/conta-remunerada/index.html" aria-current="true">Todas</a>
+      
+      <a class="segmented-item" href="../../investimentos/conta-remunerada/index.html" >Lucas</a>
+      
+      <a class="segmented-item" href="../../investimentos/conta-remunerada/index.html" >Marina</a>
+      
+    </nav>
+  </div>
+
+  
+  
+  
+
+  <datalist id="inv-instituicoes">
+    
+    <option value="Corretora Cripto"></option>
+    
+    <option value="Nubank"></option>
+    
+    <option value="XP Investimentos"></option>
+    
+  </datalist>
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+    
+    
+    
+    
+    
+    
+    
+  
+  
+  
+  
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="inv-aporte-drawer" hidden></div>
+  <aside id="inv-aporte-drawer" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="inv-aporte-drawer-title" hidden>
+    <div class="drawer-header">
+      <h2 id="inv-aporte-drawer-title">Novo aporte em conta remunerada</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      
+      <form id="novo-aporte" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form" data-inv-aporte-form>
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="conta-remunerada">
+        
+        <input type="hidden" name="grupo" value="conta_remunerada" data-inv-grupo>
+        
+
+        <label>Ativo
+          <select name="ativo_id" data-inv-asset-select required>
+            <option value="">Selecione um ativo...</option>
+            
+              
+            
+              
+            
+              
+            
+              
+            
+              
+            
+              
+            
+              
+            
+              
+            
+              
+            
+              
+              <option value="18e52cc2-6642-52f8-9a40-36aacd3a65c5" data-classe="conta_remunerada" >
+                Reserva Diária (Conta remunerada)
+              </option>
+              
+            
+            <option value="__novo__" >＋ Novo ativo</option>
+          </select>
+        </label>
+
+        <div class="inv-drawer-new-asset" data-inv-new-asset hidden>
+          
+          <label>Nome do plano / investimento
+            <input type="text" name="nome" value="" placeholder="Ex.: Caixinha Nubank" data-inv-name>
+          </label>
+          <label data-inv-asset-only="renda_fixa">Emissor<span data-inv-optional-hint > (opcional)</span>
+            <input type="text" name="emissor" value="" placeholder="Ex.: Banco X">
+          </label>
+          <label data-inv-asset-only="tesouro-rf">Indexador<span data-inv-optional-hint > (opcional)</span>
+            <select name="indexador">
+              <option value="">Nenhum / opcional</option>
+              
+              <option value="PRE" >PRE</option>
+              
+              <option value="IPCA" >IPCA</option>
+              
+              <option value="CDI" >CDI</option>
+              
+              <option value="SELIC" >SELIC</option>
+              
+              <option value="OUTRO" >OUTRO</option>
+              
+            </select>
+          </label>
+          <label data-inv-asset-only="tesouro-rf">Taxa (% ao ano)<span data-inv-optional-hint > (opcional)</span>
+            <input type="text" name="taxa" inputmode="decimal" value="" placeholder="Ex.: 6,10">
+          </label>
+          <label data-inv-asset-only="tesouro-rf">% do indexador<span data-inv-optional-hint > (opcional)</span>
+            <input type="text" name="percentual_indexador" inputmode="decimal" value="" placeholder="Ex.: 110">
+          </label>
+          <label data-inv-asset-only="tesouro-rf">Vencimento<span data-inv-optional-hint > (opcional)</span>
+            <input type="date" name="vencimento" value="">
+          </label>
+          
+        </div>
+
+        <label>Movimento
+          <select name="tipo" data-inv-mov-tipo required>
+            
+            <option value="compra" selected>Aplicação</option>
+            <option value="venda" >Resgate</option>
+            
+          </select>
+        </label>
+        <label>Data
+          <input type="date" name="data_operacao" value="2026-12-29" max="2026-12-29" required>
+        </label>
+        
+        <label data-inv-only="fixed"><span data-inv-applied-label>Valor aplicado (R$)</span>
+          <input type="text" name="valor_aplicado" inputmode="decimal" value="" placeholder="Ex.: 1000,00" data-inv-applied>
+        </label>
+        
+        <label>Instituição
+          
+          <input type="text" name="instituicao" list="inv-instituicoes" value="" data-inv-default-inst="" placeholder="Corretora ou banco">
+        </label>
+        <label>Carteira
+          <select name="titular_id" required>
+            
+            <option value="1" >Lucas</option>
+            
+            <option value="2" >Marina</option>
+            
+          </select>
+        </label>
+        <label>Observação
+          <input type="text" name="observacao" value="" placeholder="Opcional">
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+    </div>
+  </aside>
+  
+  
+    
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="inv-provento-drawer" hidden></div>
+  <aside id="inv-provento-drawer" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="inv-provento-title" hidden>
+    <div class="drawer-header">
+      <h2 id="inv-provento-title">Lançar rendimento · Conta remunerada</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      
+      <form id="registrar-provento" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="conta-remunerada">
+        <input type="hidden" name="tipo" value="provento">
+        <label>Ativo
+          <select name="ativo_id" required>
+            <option value="">Selecione...</option>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            <option value="18e52cc2-6642-52f8-9a40-36aacd3a65c5" >Reserva Diária</option>
+            
+            
+          </select>
+        </label>
+        <label>Subtipo
+          
+          <select name="subtipo" required>
+            <option value="">Selecione...</option>
+            
+            <option value="dividendo" >Dividendo</option>
+            
+            <option value="jcp" >JCP</option>
+            
+            <option value="rendimento" selected>Rendimento</option>
+            
+            <option value="juros" >Juros</option>
+            
+            <option value="amortizacao" >Amortização</option>
+            
+            <option value="outro" >Outro</option>
+            
+          </select>
+        </label>
+        <label>Valor líquido (R$)
+          <input type="text" name="valor_total" inputmode="decimal" value="" required>
+          
+        </label>
+        <label>Imposto (opcional)
+          <input type="text" name="imposto" inputmode="decimal" value="0">
+        </label>
+        <label>Data do pagamento
+          <input type="date" name="data_operacao" value="2026-12-29" required>
+          <small class="summary-help">Pode ser uma data futura: o provento fica como "a receber" até essa data.</small>
+        </label>
+        <label>Instituição
+          
+          <input type="text" name="instituicao" list="inv-instituicoes" value="" placeholder="Corretora ou banco">
+        </label>
+        <label>Carteira
+          <select name="titular_id" required>
+            
+            <option value="1" >Lucas</option>
+            
+            <option value="2" >Marina</option>
+            
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+    </div>
+  </aside>
+  
+  
+
+    
+    
+    
+    <section class="inv-kpi-strip-3" aria-label="Indicadores de conta remunerada">
+      <article class="kpi kpi-neutral">
+        <div class="kpi-meta">
+          <span class="kpi-label">Total investido</span>
+          <strong class="kpi-value">R$ 25.000,00</strong>
+        </div>
+      </article>
+      <article class="kpi kpi-accent">
+        <div class="kpi-meta">
+          <span class="kpi-label">Saldo atual</span>
+          <strong class="kpi-value">R$ 25.420,00</strong>
+        </div>
+      </article>
+      <article class="kpi kpi-positive">
+        <div class="kpi-meta">
+          <span class="kpi-label">Rendimento total</span>
+          <strong class="kpi-value">+R$ 420,00</strong>
+          <span class="badge badge-positive">↑ 1,68%</span>
+        </div>
+      </article>
+      
+    </section>
+
+    <section class="card inv-card-table">
+      <div class="inv-card-table-head">
+        <div>
+          <p class="eyebrow">Saldo que rende em conta</p>
+          <h2>Conta remunerada</h2>
+        </div>
+        <span class="muted">1 ativo(s)</span>
+      </div>
+
+      
+      <div class="table-scroll">
+        <table class="data-table responsive-table inv-brl-table">
+          <thead>
+            <tr>
+              <th>Ativo</th>
+              <th>Taxa</th>
+              <th class="amount-cell">Investido</th>
+              <th class="amount-cell">Saldo atual</th>
+              <th class="amount-cell">Rendimentos</th>
+              <th class="amount-cell">Rendimento total</th>
+              <th class="entry-actions-col">Ações</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+            
+            <tr id="ativo-18e52cc2-6642-52f8-9a40-36aacd3a65c5">
+              <td data-label="Ativo">
+                <strong class="bolsa-ticker">Reserva Diária</strong>
+                
+                <span class="bolsa-name" title="Nubank">Nubank</span>
+                
+                <span class="badge inv-ticker-chip">Conta remunerada</span>
+                
+              </td>
+              
+              <td data-label="Taxa">100% do CDI</td>
+              
+              <td class="amount-cell" data-label="Investido">R$ 25.000,00</td>
+              <td class="amount-cell" data-label="Saldo atual">
+                <span>R$ 25.420,00</span>
+                <span class="bolsa-sub">29/12/2026 · manual</span>
+              </td>
+              <td class="amount-cell" data-label="Rendimentos">
+                <span>R$ 0,00</span>
+                <span class="bolsa-sub">Não real. +R$ 420,00</span>
+              </td>
+              <td data-label="Rendimento total" class="amount-cell income-text">
+                <strong>+R$ 420,00</strong>
+              </td>
+              <td class="entry-actions-cell" data-label="Ações">
+                <details class="action-menu inv-actions-menu">
+                  <summary class="btn btn-secondary btn-sm" aria-label="Ações de Reserva Diária">⋯</summary>
+                  <div class="action-menu-panel" role="menu">
+                    <a class="action-menu-item" role="menuitem" href="../../investimentos/movimentos/index.html">Movimentos</a>
+                    
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="inv-aporte-drawer" data-inv-quick-aporte="18e52cc2-6642-52f8-9a40-36aacd3a65c5">Aporte / resgate</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="inv-provento-drawer" data-inv-quick-rendimento="18e52cc2-6642-52f8-9a40-36aacd3a65c5">Lançar rendimento</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="value-drawer-18e52cc2-6642-52f8-9a40-36aacd3a65c5">Atualizar saldo</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="adjust-drawer-18e52cc2-6642-52f8-9a40-36aacd3a65c5">Ajustar posição</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="edit-asset-drawer-18e52cc2-6642-52f8-9a40-36aacd3a65c5">Editar ativo</button>
+                    
+                  </div>
+                </details>
+              </td>
+            </tr>
+            
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2" data-label="Total"><strong>Total</strong></td>
+              <td class="amount-cell" data-label="Investido"><strong>R$ 25.000,00</strong></td>
+              <td class="amount-cell" data-label="Saldo atual"><strong>R$ 25.420,00</strong></td>
+              <td class="amount-cell" data-label="Rendimentos"><strong>R$ 0,00</strong></td>
+              <td class="amount-cell" data-label="Rendimento total"><strong>+R$ 420,00</strong></td>
+              <td data-label="Ações">—</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      
+    </section>
+
+    
+      
+      
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="adjust-drawer-18e52cc2-6642-52f8-9a40-36aacd3a65c5" hidden></div>
+  <aside id="adjust-drawer-18e52cc2-6642-52f8-9a40-36aacd3a65c5" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="adjust-title-18e52cc2-6642-52f8-9a40-36aacd3a65c5" hidden>
+    <div class="drawer-header">
+      <h2 id="adjust-title-18e52cc2-6642-52f8-9a40-36aacd3a65c5">Ajustar Reserva Diária</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <p class="muted">Informe o valor aplicado atual como aparece na corretora. O sistema ajusta o saldo inicial para fechar com esse número.</p>
+      <div class="inv-modal-current">
+        <p class="eyebrow">Posição atual no sistema</p>
+        
+        <div class="planning-amount-row"><span>Valor aplicado</span><strong>R$ 25.000,00</strong></div>
+        <div class="planning-amount-row"><span>Valor atual</span><strong>R$ 25.420,00</strong></div>
+        
+      </div>
+      <form id="adjust-form-18e52cc2-6642-52f8-9a40-36aacd3a65c5" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form" data-inv-adjust-form data-inv-is-fixed="1">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="conta-remunerada">
+        <label>Carteira
+          <select name="titular_id">
+            
+            <option value="1" >Lucas</option>
+            
+            <option value="2" >Marina</option>
+            
+          </select>
+        </label>
+        
+        <label>Valor aplicado atual (R$)
+          <input type="text" name="valor_aplicado_atual" inputmode="decimal" value="" data-inv-adjust-applied required>
+        </label>
+        
+        
+        <p class="inv-adjust-preview" data-inv-adjust-preview>
+          
+            Informe os números atuais para ver a prévia.
+          
+        </p>
+        <div class="inv-modal-actions">
+          <button class="btn btn-secondary" type="submit" name="acao" value="previa">Calcular prévia</button>
+          <button class="btn btn-primary" type="submit" name="acao" value="aplicar">Salvar</button>
+        </div>
+      </form>
+    </div>
+  </aside>
+  
+  
+      
+  
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-asset-drawer-18e52cc2-6642-52f8-9a40-36aacd3a65c5" hidden></div>
+  <aside id="edit-asset-drawer-18e52cc2-6642-52f8-9a40-36aacd3a65c5" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="edit-asset-title-18e52cc2-6642-52f8-9a40-36aacd3a65c5" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-asset-title-18e52cc2-6642-52f8-9a40-36aacd3a65c5">Editar Reserva Diária</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="conta-remunerada">
+        <input type="hidden" name="carteira" value="">
+        <label>Nome
+          <input type="text" name="nome" value="Reserva Diária" required>
+        </label>
+        
+        
+        <label>Emissor (opcional)
+          <input type="text" name="emissor" value="Nubank" >
+        </label>
+        
+        <label>Indexador (opcional)
+          <select name="indexador" >
+            <option value="" >Nenhum</option>
+            
+            <option value="PRE" >PRE</option>
+            
+            <option value="IPCA" >IPCA</option>
+            
+            <option value="CDI" selected>CDI</option>
+            
+            <option value="SELIC" >SELIC</option>
+            
+            <option value="OUTRO" >OUTRO</option>
+            
+          </select>
+        </label>
+        <label>Taxa (% ao ano) (opcional)
+          <input type="text" name="taxa" inputmode="decimal" value="">
+        </label>
+        <label>% do indexador (opcional)
+          <input type="text" name="percentual_indexador" inputmode="decimal" value="100.00">
+        </label>
+        <label>Vencimento (opcional)
+          <input type="date" name="vencimento" value="" >
+        </label>
+        
+        <label>Instituição (opcional)
+          <input type="hidden" name="instituicao_original" value="Nubank">
+          <input type="text" name="instituicao" list="inv-instituicoes" value="Nubank" placeholder="Corretora ou banco">
+          <small class="summary-help">Ao alterar, atualiza a instituição dos movimentos ativos deste ativo.</small>
+        </label>
+        <label>Situação
+          <select name="ativo">
+            <option value="true" selected>Ativo</option>
+            <option value="false" >Inativo</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+    </div>
+  </aside>
+  
+  
+      
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="value-drawer-18e52cc2-6642-52f8-9a40-36aacd3a65c5" hidden></div>
+  <aside id="value-drawer-18e52cc2-6642-52f8-9a40-36aacd3a65c5" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="value-title-18e52cc2-6642-52f8-9a40-36aacd3a65c5" hidden>
+    <div class="drawer-header">
+      <h2 id="value-title-18e52cc2-6642-52f8-9a40-36aacd3a65c5">Atualizar saldo · Reserva Diária</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="conta-remunerada">
+        <input type="hidden" name="carteira" value="">
+        <input type="hidden" name="ativo_id" value="18e52cc2-6642-52f8-9a40-36aacd3a65c5">
+        <label>Saldo / valor total atual (R$)
+          <input type="text" name="preco" inputmode="decimal" value="25420.00" required>
+          
+        </label>
+        <label>Data
+          <input type="date" name="data" value="2026-12-29" max="2026-12-29" required>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+      <section class="inv-quote-history" aria-labelledby="quote-history-title-18e52cc2-6642-52f8-9a40-36aacd3a65c5">
+        <h3 id="quote-history-title-18e52cc2-6642-52f8-9a40-36aacd3a65c5" class="inv-quote-history-title">Histórico de cotações manuais</h3>
+        
+        <ul class="inv-quote-history-list">
+          
+          <li class="inv-quote-history-row">
+            <span class="inv-quote-history-date">29/12/2026</span>
+            <strong class="inv-quote-history-value">R$ 25.420,00</strong>
+            <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" data-confirm="Excluir a cotação manual de 29/12/2026 (R$ 25.420,00)?">
+              <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+              <input type="hidden" name="origem_aba" value="conta-remunerada">
+              <input type="hidden" name="carteira" value="">
+              <input type="hidden" name="ativo_id" value="18e52cc2-6642-52f8-9a40-36aacd3a65c5">
+              <input type="hidden" name="data" value="2026-12-29">
+              <button type="submit" class="btn btn-danger btn-sm">Excluir</button>
+            </form>
+          </li>
+          
+        </ul>
+        
+      </section>
+    </div>
+  </aside>
+  
+  
+      
+    
+
+  
+  
+</main>
+
+
+      </div>
+      <footer class="site-footer">
+        <span>Anotei · Controle financeiro da família</span>
+        <span>Vitrine Demonstrativa</span>
+        <span>© 2026</span>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1">Fale conosco</a>
+      </footer>
+    </div>
+  </div>
+  
+  <script src="../../static/theme.js" defer></script>
+  <script src="../../static/nav.js" defer></script>
+  <script src="../../static/investments.js" defer></script>
+
+<script src="../../static/showcase_mode.js" defer></script>
+</body>
+</html>

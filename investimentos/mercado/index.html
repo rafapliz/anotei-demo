@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0c182d">
+  <title>Radar de Mercado · Investimentos · Anotei</title>
+  <link rel="icon" href="../../static/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../static/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../static/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="#vitrine-manifest">
+  <link rel="stylesheet" href="../../static/app.css">
+  <script src="../../static/chart.umd.min.js" defer></script>
+</head>
+<body>
+  
+  <div class="app-shell" data-app-shell>
+    
+
+
+
+
+
+
+
+
+
+
+<aside id="sidebar" class="sidebar" aria-label="Menu lateral" data-sidebar>
+  <div class="sidebar-brand">
+    <a class="sidebar-brand-mark" href="../../index.html" aria-label="Ir para o início">
+      <svg class="icon icon-lg" aria-hidden="true"><use href="../../static/icons.svg#icon-logo"></use></svg>
+    </a>
+    <a class="sidebar-brand-text" href="../../index.html">
+      <span class="sidebar-brand-name">Anotei</span>
+      <span class="sidebar-brand-sub">Controle financeiro da família</span>
+    </a>
+    <button
+      type="button"
+      id="sidebar-close"
+      class="sidebar-close"
+      aria-label="Fechar menu"
+      data-sidebar-close
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+    </button>
+  </div>
+
+  <nav id="main-nav" class="main-nav" aria-label="Navegação principal" data-main-nav>
+    <a class="main-nav-link" href="../../index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-home"></use></svg>
+      <span class="main-nav-label">Início</span>
+    </a>
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-wallet"></use></svg>
+        <span class="main-nav-label">Financeiro</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="../../index.html" >Painel</a>
+        <a href="../../financeiro/lancamentos/index.html" >Lançamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Parcelas</a>
+        <a href="../../financeiro/faturas/index.html" >Faturas</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Comparativo</a>
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="../../planejamento/index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-target"></use></svg>
+      <span class="main-nav-label">Planejamento</span>
+    </a>
+    
+
+
+    
+    <details class="main-nav-group is-active" open>
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-trending-up"></use></svg>
+        <span class="main-nav-label">Investimentos</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        
+        <a href="../../investimentos/resumo/index.html" >Resumo</a>
+        <a href="../../investimentos/bolsa/index.html" >Bolsa</a>
+        <a href="../../investimentos/cripto/index.html" >Criptomoedas</a>
+        <a href="../../investimentos/renda-fixa/index.html" >Renda fixa e Tesouro</a>
+        <a href="../../investimentos/previdencia/index.html" >Previdência</a>
+        <a href="../../investimentos/conta-remunerada/index.html" >Conta remunerada</a>
+        <a href="../../investimentos/movimentos/index.html" >Movimentos</a>
+        <a href="../../investimentos/proventos/index.html" >Proventos</a>
+        
+        
+        <a href="../../investimentos/mercado/index.html" aria-current="page">Radar de Mercado</a>
+        
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-sparkles"></use></svg>
+      <span class="main-nav-label">Assistente IA</span>
+    </a>
+    
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-settings"></use></svg>
+        <span class="main-nav-label">Administração</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Cartões</a>
+        <a href="../../admin/contas/index.html" >Contas e Meios</a>
+        <a href="../../admin/usuarios/index.html" >Usuários e Permissões</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Fechamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Notificações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Importar</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Histórico de importações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Lançamentos</a>
+      </div>
+    </details>
+    
+
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-user"></use></svg>
+      <span class="main-nav-label">Meu perfil</span>
+    </a>
+  </nav>
+
+  
+
+  
+  <div class="sidebar-footer">
+    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-clock"></use></svg>
+    <div>
+      <span>Última atualização</span>
+      <strong>29/12/2026 16:27</strong>
+    </div>
+  </div>
+  
+</aside>
+    <div class="shell-backdrop" data-sidebar-backdrop hidden></div>
+    <div class="shell-content">
+      
+
+
+
+<header class="topbar">
+  <div class="topbar-left">
+    <button
+      type="button"
+      id="nav-toggle"
+      class="nav-toggle-button"
+      aria-controls="sidebar"
+      aria-expanded="false"
+      aria-label="Menu de navegação"
+      data-nav-toggle
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-menu"></use></svg>
+    </button>
+    <div class="topbar-greeting">
+      <a class="profile-avatar" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Abrir meu perfil">
+        <span>L</span>
+        <img src="" hidden data-showcase-avatar-stripped="1" alt="" data-profile-photo>
+      </a>
+      <div class="topbar-greeting-text">
+        <p class="topbar-greeting-title">Olá, Lucas!</p>
+        <p class="topbar-greeting-sub">Veja um resumo da sua vida financeira.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="topbar-actions">
+    
+
+    <details
+      id="notification-menu"
+      class="notification-menu"
+      data-notification-menu
+      data-csrf-token="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI"
+    >
+      <summary class="icon-button notification-toggle" aria-label="Notificações">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-bell"></use></svg>
+        <span class="notification-badge" data-notification-count hidden></span>
+      </summary>
+      <section class="notification-panel" aria-label="Notificações recentes">
+        <header class="notification-panel-header">
+          <h2>Notificações</h2>
+          <button type="button" class="text-button" data-mark-all-read>
+            Marcar todas como lidas
+          </button>
+        </header>
+        <p class="notification-list-status" data-notification-status role="status">
+          Abra para carregar as notificações.
+        </p>
+        <ul class="notification-list" data-notification-list></ul>
+      </section>
+    </details>
+
+    <button class="icon-button theme-toggle" type="button" aria-label="Alternar tema" title="Alternar tema">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-moon"></use></svg>
+    </button>
+
+    <a class="icon-button" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Sair" title="Sair">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-log-out"></use></svg>
+    </a>
+  </div>
+</header>
+      <div class="shell-main">
+        
+<main class="page-container terminal-page" data-terminal-root data-default-ticker="PETR4.SA">
+  <section class="page-header-row">
+    <div class="page-header-identity">
+      <div class="page-header-icon" aria-hidden="true">
+        <svg class="icon icon-lg"><use href="../../static/icons.svg#icon-bar-chart"></use></svg>
+      </div>
+      <div>
+        <h1 class="page-header-title">Radar de Mercado</h1>
+        <p class="page-header-sub">
+          Cotações do mercado e indicadores oficiais do Banco Central.
+          <span class="terminal-updated" data-terminal-updated>Carregando fontes reais...</span>
+        </p>
+      </div>
+    </div>
+    <div class="page-header-actions">
+      <a class="btn btn-secondary" href="../../investimentos/resumo/index.html">Carteira</a>
+      <button type="button" class="btn btn-secondary" data-terminal-load-wallet>Carregar minha carteira</button>
+      <button type="button" class="btn btn-primary" data-terminal-refresh>
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-history"></use></svg>
+        <span>Atualizar</span>
+      </button>
+    </div>
+  </section>
+
+  <div class="planning-alert" data-terminal-alerts role="status" hidden></div>
+
+  <section class="terminal-tape" aria-label="Índices e referências principais" data-terminal-tape>
+    <div class="terminal-tape-loading">Carregando índices (Ibovespa, Dólar, Brent, Ouro, Bitcoin)...</div>
+  </section>
+
+  <section class="terminal-grid" aria-label="Painel do Radar de Mercado">
+    <aside class="card terminal-panel terminal-watchlist-panel" aria-label="Lista de ativos">
+      <div class="terminal-panel-head">
+        <h2>Ativos</h2>
+        <div class="terminal-panel-head-right">
+          <button type="button" class="terminal-text-btn" data-terminal-reset title="Restaurar lista padrão">Restaurar padrão</button>
+          <span class="terminal-kbd-hint">↑ ↓</span>
+        </div>
+      </div>
+
+      <form class="terminal-search-form" data-terminal-search-form>
+        <label class="sr-only" for="terminal-search-input">Adicionar ticker</label>
+        <input
+          id="terminal-search-input"
+          class="terminal-search-input"
+          type="search"
+          maxlength="18"
+          placeholder="Buscar ticker (ex.: MGLU3, AAPL)"
+          autocomplete="off"
+          data-terminal-search-input
+        >
+        <button type="submit" class="btn btn-secondary btn-sm" data-terminal-search-btn>Adicionar</button>
+      </form>
+      <p class="field-error terminal-search-error" data-terminal-search-error role="alert" hidden></p>
+
+      <div class="terminal-sort-row">
+        <label class="sr-only" for="terminal-sort-select">Ordenar lista</label>
+        <select id="terminal-sort-select" class="terminal-sort-select" data-terminal-sort>
+          <option value="padrao">Ordem padrão</option>
+          <option value="altas">Maiores altas do dia</option>
+          <option value="quedas">Maiores quedas do dia</option>
+        </select>
+      </div>
+
+      <div class="terminal-watchlist" data-terminal-watchlist role="listbox" aria-label="Ativos acompanhados">
+        <p class="terminal-empty-note">Carregando cotações do Yahoo Finance...</p>
+      </div>
+    </aside>
+
+    <section class="card terminal-panel terminal-chart-panel" aria-label="Gráfico do ativo selecionado">
+      <header class="terminal-asset-head">
+        <div>
+          <div class="terminal-asset-title-row">
+            <h2 data-asset-code>—</h2>
+            <span class="badge" data-asset-source>Yahoo Finance</span>
+          </div>
+          <p class="terminal-asset-name" data-asset-name>Selecione um ativo na lista</p>
+        </div>
+        <div class="terminal-asset-price-box">
+          <strong class="terminal-asset-price" data-asset-price>—</strong>
+          <span class="terminal-asset-change" data-asset-change>—</span>
+        </div>
+      </header>
+
+      <div class="terminal-period-bar" role="group" aria-label="Período do gráfico">
+        <button type="button" class="terminal-period-btn" data-period-btn="1mo">1M</button>
+        <button type="button" class="terminal-period-btn" data-period-btn="3mo">3M</button>
+        <button type="button" class="terminal-period-btn is-active" data-period-btn="6mo">6M</button>
+        <button type="button" class="terminal-period-btn" data-period-btn="1y">1A</button>
+      </div>
+
+      <div class="terminal-stats-strip">
+        <div class="terminal-stat-cell">
+          <span data-asset-max-label>Máxima (6M)</span>
+          <strong data-asset-max>—</strong>
+        </div>
+        <div class="terminal-stat-cell">
+          <span data-asset-min-label>Mínima (6M)</span>
+          <strong data-asset-min>—</strong>
+        </div>
+        <div class="terminal-stat-cell">
+          <span data-asset-period-label>Variação (6M)</span>
+          <strong data-asset-period-pct>—</strong>
+        </div>
+        <div class="terminal-stat-cell">
+          <span>Último pregão</span>
+          <strong data-asset-date>—</strong>
+        </div>
+      </div>
+
+      <div class="terminal-chart-wrap">
+        <canvas id="terminal-main-chart" aria-label="Histórico do ativo selecionado"></canvas>
+        <div class="terminal-chart-empty" data-terminal-chart-empty>Carregando histórico real...</div>
+      </div>
+    </section>
+
+    <aside class="card terminal-panel terminal-macro-panel" aria-label="Painel macroeconômico Brasil">
+      <div class="terminal-panel-head">
+        <h2>Painel Brasil</h2>
+        <span class="badge badge-info">BCB</span>
+      </div>
+      <div class="terminal-macro-list" data-terminal-macro>
+        <p class="terminal-empty-note">Carregando Selic, IPCA, PTAX e Boletim Focus...</p>
+      </div>
+    </aside>
+  </section>
+</main>
+
+      </div>
+      <footer class="site-footer">
+        <span>Anotei · Controle financeiro da família</span>
+        <span>Vitrine Demonstrativa</span>
+        <span>© 2026</span>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1">Fale conosco</a>
+      </footer>
+    </div>
+  </div>
+  
+  <script src="../../static/theme.js" defer></script>
+  <script src="../../static/nav.js" defer></script>
+  <script src="../../static/market_terminal.js" defer></script>
+
+<script src="../../static/showcase_market_data.js"></script>
+<script src="../../static/showcase_mode.js" defer></script>
+</body>
+</html>

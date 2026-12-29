@@ -1,0 +1,1353 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0c182d">
+  <title>Lançamentos · Anotei</title>
+  <link rel="icon" href="../../static/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../static/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../static/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="#vitrine-manifest">
+  <link rel="stylesheet" href="../../static/app.css">
+  
+</head>
+<body>
+  
+  <div class="app-shell" data-app-shell>
+    
+
+
+
+
+
+
+
+
+
+
+<aside id="sidebar" class="sidebar" aria-label="Menu lateral" data-sidebar>
+  <div class="sidebar-brand">
+    <a class="sidebar-brand-mark" href="../../index.html" aria-label="Ir para o início">
+      <svg class="icon icon-lg" aria-hidden="true"><use href="../../static/icons.svg#icon-logo"></use></svg>
+    </a>
+    <a class="sidebar-brand-text" href="../../index.html">
+      <span class="sidebar-brand-name">Anotei</span>
+      <span class="sidebar-brand-sub">Controle financeiro da família</span>
+    </a>
+    <button
+      type="button"
+      id="sidebar-close"
+      class="sidebar-close"
+      aria-label="Fechar menu"
+      data-sidebar-close
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+    </button>
+  </div>
+
+  <nav id="main-nav" class="main-nav" aria-label="Navegação principal" data-main-nav>
+    <a class="main-nav-link" href="../../index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-home"></use></svg>
+      <span class="main-nav-label">Início</span>
+    </a>
+
+    
+    <details class="main-nav-group is-active" open>
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-wallet"></use></svg>
+        <span class="main-nav-label">Financeiro</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="../../index.html" >Painel</a>
+        <a href="../../financeiro/lancamentos/index.html" aria-current="page">Lançamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Parcelas</a>
+        <a href="../../financeiro/faturas/index.html" >Faturas</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Comparativo</a>
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="../../planejamento/index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-target"></use></svg>
+      <span class="main-nav-label">Planejamento</span>
+    </a>
+    
+
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-trending-up"></use></svg>
+        <span class="main-nav-label">Investimentos</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        
+        <a href="../../investimentos/resumo/index.html" >Resumo</a>
+        <a href="../../investimentos/bolsa/index.html" >Bolsa</a>
+        <a href="../../investimentos/cripto/index.html" >Criptomoedas</a>
+        <a href="../../investimentos/renda-fixa/index.html" >Renda fixa e Tesouro</a>
+        <a href="../../investimentos/previdencia/index.html" >Previdência</a>
+        <a href="../../investimentos/conta-remunerada/index.html" >Conta remunerada</a>
+        <a href="../../investimentos/movimentos/index.html" >Movimentos</a>
+        <a href="../../investimentos/proventos/index.html" >Proventos</a>
+        
+        
+        <a href="../../investimentos/mercado/index.html" >Radar de Mercado</a>
+        
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-sparkles"></use></svg>
+      <span class="main-nav-label">Assistente IA</span>
+    </a>
+    
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-settings"></use></svg>
+        <span class="main-nav-label">Administração</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Cartões</a>
+        <a href="../../admin/contas/index.html" >Contas e Meios</a>
+        <a href="../../admin/usuarios/index.html" >Usuários e Permissões</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Fechamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Notificações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Importar</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Histórico de importações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Lançamentos</a>
+      </div>
+    </details>
+    
+
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-user"></use></svg>
+      <span class="main-nav-label">Meu perfil</span>
+    </a>
+  </nav>
+
+  
+
+  
+  <div class="sidebar-footer">
+    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-clock"></use></svg>
+    <div>
+      <span>Última atualização</span>
+      <strong>29/12/2026 16:27</strong>
+    </div>
+  </div>
+  
+</aside>
+    <div class="shell-backdrop" data-sidebar-backdrop hidden></div>
+    <div class="shell-content">
+      
+
+
+
+<header class="topbar">
+  <div class="topbar-left">
+    <button
+      type="button"
+      id="nav-toggle"
+      class="nav-toggle-button"
+      aria-controls="sidebar"
+      aria-expanded="false"
+      aria-label="Menu de navegação"
+      data-nav-toggle
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-menu"></use></svg>
+    </button>
+    <div class="topbar-greeting">
+      <a class="profile-avatar" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Abrir meu perfil">
+        <span>L</span>
+        <img src="" hidden data-showcase-avatar-stripped="1" alt="" data-profile-photo>
+      </a>
+      <div class="topbar-greeting-text">
+        <p class="topbar-greeting-title">Olá, Lucas!</p>
+        <p class="topbar-greeting-sub">Veja um resumo da sua vida financeira.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="topbar-actions">
+    
+    <form method="get" action="#vitrine-desabilitado" data-showcase-disabled="1" class="topbar-period-form" aria-label="Selecionar período">
+      <div class="topbar-period-select-wrap">
+        <svg class="icon icon-sm text-muted" aria-hidden="true"><use href="../../static/icons.svg#icon-calendar"></use></svg>
+        <label for="topbar-periodo" class="visually-hidden">Período</label>
+        <select id="topbar-periodo" name="periodo" data-period-switcher>
+          <option value="mes_atual" selected>Este mês</option>
+          <option value="mes_anterior" >Mês anterior</option>
+          <option value="ultimos_30_dias" >Últimos 30 dias</option>
+          <option value="ultimos_90_dias" >Últimos 90 dias</option>
+          <option value="ano_atual" >Ano atual</option>
+          <option value="proximo_mes"  disabled>Próximo mês</option>
+          <option value="proximos_3_meses"  disabled>Próximos 3 meses</option>
+          
+        </select>
+      </div>
+    </form>
+    
+
+    <details
+      id="notification-menu"
+      class="notification-menu"
+      data-notification-menu
+      data-csrf-token="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI"
+    >
+      <summary class="icon-button notification-toggle" aria-label="Notificações">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-bell"></use></svg>
+        <span class="notification-badge" data-notification-count hidden></span>
+      </summary>
+      <section class="notification-panel" aria-label="Notificações recentes">
+        <header class="notification-panel-header">
+          <h2>Notificações</h2>
+          <button type="button" class="text-button" data-mark-all-read>
+            Marcar todas como lidas
+          </button>
+        </header>
+        <p class="notification-list-status" data-notification-status role="status">
+          Abra para carregar as notificações.
+        </p>
+        <ul class="notification-list" data-notification-list></ul>
+      </section>
+    </details>
+
+    <button class="icon-button theme-toggle" type="button" aria-label="Alternar tema" title="Alternar tema">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-moon"></use></svg>
+    </button>
+
+    <a class="icon-button" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Sair" title="Sair">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-log-out"></use></svg>
+    </a>
+  </div>
+</header>
+      <div class="shell-main">
+        
+<main class="page-container dashboard-page">
+  <section class="page-header-row">
+    <div class="page-header-identity">
+      <div class="page-header-icon" aria-hidden="true">
+        <svg class="icon icon-lg"><use href="../../static/icons.svg#icon-list"></use></svg>
+      </div>
+      <div>
+        <h1 class="page-header-title">Lançamentos</h1>
+        <p class="page-header-sub">
+          <span>01/12/2026 a 31/12/2026 · por data da compra</span>
+          
+          <details class="help-popover">
+            <summary class="help-popover-trigger" aria-label="Sobre esta visão">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-info"></use></svg>
+            </summary>
+            <div class="help-popover-panel" role="note">
+              <p>Por data da compra: o que você gastou no mês, mesmo que a fatura venha depois.</p>
+            </div>
+          </details>
+          
+        </p>
+      </div>
+    </div>
+    <div class="page-header-actions">
+      
+      <button type="button" class="btn btn-primary" data-drawer-open="gasto-drawer" aria-controls="gasto-drawer">＋ Novo gasto</button>
+      <button type="button" class="btn btn-secondary" data-drawer-open="entrada-drawer" aria-controls="entrada-drawer">＋ Nova entrada</button>
+      
+      
+      <button type="button" class="btn btn-secondary" data-drawer-open="transactions-filters-drawer" aria-controls="transactions-filters-drawer">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-filter"></use></svg>
+        <span>Filtros</span>
+      </button>
+      <details class="action-menu">
+        <summary class="btn btn-secondary" aria-label="Opções de exportação">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-download"></use></svg>
+          <span>Exportar</span>
+          <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+        </summary>
+        <div class="action-menu-panel" role="menu">
+          <a class="action-menu-item" role="menuitem" href="#vitrine-desabilitado" data-showcase-disabled="1">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-file-text"></use></svg>
+            <span>Exportar Excel</span>
+          </a>
+          <a class="action-menu-item" role="menuitem" href="#vitrine-desabilitado" data-showcase-disabled="1">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-file-text"></use></svg>
+            <span>Exportar PDF</span>
+          </a>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  
+  
+
+  
+  <div class="filter-chips-row" aria-label="Filtros ativos">
+    
+    <span class="filter-chip-item">
+      <span>Período: Mês atual</span>
+      
+    </span>
+    
+    <span class="filter-chip-item">
+      <span>Visão: Por data da compra</span>
+      
+    </span>
+    
+    
+  </div>
+  
+
+  <section class="kpi-grid-4" aria-label="Totais do filtro">
+    <article class="kpi kpi-positive">
+      <div class="kpi-body">
+        <span class="kpi-icon is-positive" aria-hidden="true">
+          <svg class="icon"><use href="../../static/icons.svg#icon-arrow-down"></use></svg>
+        </span>
+        <div class="kpi-meta">
+          <span class="kpi-label">Receitas</span>
+          <strong class="kpi-value">R$ 16.200,00</strong>
+          <small class="kpi-help">Entradas + proventos pagos</small>
+        </div>
+      </div>
+    </article>
+
+    <article class="kpi kpi-negative">
+      <div class="kpi-body">
+        <span class="kpi-icon is-negative" aria-hidden="true">
+          <svg class="icon"><use href="../../static/icons.svg#icon-arrow-up"></use></svg>
+        </span>
+        <div class="kpi-meta">
+          <span class="kpi-label">Gastos</span>
+          <strong class="kpi-value">R$ 4.206,30</strong>
+          <small class="kpi-help">Despesas no período</small>
+        </div>
+      </div>
+    </article>
+
+    <article class="kpi kpi-neutral">
+      <div class="kpi-body">
+        <span class="kpi-icon is-neutral" aria-hidden="true">
+          <svg class="icon"><use href="../../static/icons.svg#icon-scale"></use></svg>
+        </span>
+        <div class="kpi-meta">
+          <span class="kpi-label">Saldo</span>
+          <strong class="kpi-value">R$ 11.993,70</strong>
+          <small class="kpi-help">Receitas menos gastos</small>
+        </div>
+      </div>
+    </article>
+
+    <article class="kpi kpi-accent">
+      <div class="kpi-body">
+        <span class="kpi-icon is-accent" aria-hidden="true">
+          <svg class="icon"><use href="../../static/icons.svg#icon-list"></use></svg>
+        </span>
+        <div class="kpi-meta">
+          <span class="kpi-label">Lançamentos</span>
+          <strong class="kpi-value">7</strong>
+          <small class="kpi-help">1–7 de 7</small>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  
+
+  <section class="card data-table-card" id="lancamentos">
+    <div class="data-table-head">
+      <div class="panel-title-left">
+        <span class="panel-title-icon" aria-hidden="true">
+          <svg class="icon"><use href="../../static/icons.svg#icon-list"></use></svg>
+        </span>
+        <h2>Extrato</h2>
+      </div>
+      <span class="data-table-summary">7 registros · 50 por página · Total líquido +R$ 11.993,70</span>
+    </div>
+
+    
+    
+
+    
+    <div class="table-scroll">
+      <table class="data-table responsive-table entries-table">
+        <thead>
+          <tr>
+            <th><a class="sort-link is-active" href="../../financeiro/lancamentos/index.html">Data <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-arrow-up-down"></use></svg></a></th>
+            <th><a class="sort-link" href="../../financeiro/lancamentos/index.html">Descrição <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-arrow-up-down"></use></svg></a></th>
+            <th><a class="sort-link" href="../../financeiro/lancamentos/index.html">Categoria <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-arrow-up-down"></use></svg></a></th>
+            <th><a class="sort-link" href="../../financeiro/lancamentos/index.html">Meio ou conta <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-arrow-up-down"></use></svg></a></th>
+            <th><a class="sort-link" href="../../financeiro/lancamentos/index.html">Pessoa <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-arrow-up-down"></use></svg></a></th>
+            <th class="amount-cell"><a class="sort-link" href="../../financeiro/lancamentos/index.html">Valor <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-arrow-up-down"></use></svg></a></th>
+            <th class="entry-actions-col">Ações</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+          
+          <tr>
+            <td class="date-cell" data-label="Data">
+              03/12/2026 09:30
+            </td>
+            <td class="desc-cell" data-label="Descrição">
+              
+              <span class="desc-cell-title" title="Aluguel Apartamento">Aluguel Apartamento</span>
+              
+              
+              
+              
+            </td>
+            <td data-label="Categoria">
+              
+              <a class="category-chip drill-link" href="../../financeiro/lancamentos/index.html"><span class="category-chip-dot" style="--cat-color: #65A30D;"></span>Moradia</a>
+              
+            </td>
+            <td data-label="Meio ou conta">
+              
+              
+              <span class="ref-cell">
+                
+                <span class="bank-logo-badge bank-logo-xs" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Nu%20Pagamentos%20S.A/nubank-logo-fundo-roxo2021.svg" alt="" loading="lazy" data-bank-logo>
+                  <span class="bank-logo-fallback" hidden>NU</span>
+                  
+                </span>
+                
+                
+                <a class="drill-link" href="../../financeiro/lancamentos/index.html">PIX Nubank</a>
+                
+              </span>
+            </td>
+            <td data-label="Pessoa">
+              <a class="person-cell drill-link" href="../../financeiro/lancamentos/index.html">
+                <span class="avatar-initials" aria-hidden="true">LU</span>
+                <span>Lucas</span>
+              </a>
+            </td>
+            <td data-label="Valor" class="amount-cell expense-text">
+              -R$ 2.800,00
+            </td>
+            
+            <td class="entry-actions-cell" data-label="Ações">
+              
+              <div class="entries-icon-actions">
+                <a
+                  class="btn btn-icon btn-sm"
+                  href="#vitrine-desabilitado" data-showcase-disabled="1"
+                  aria-label="Editar lançamento"
+                  title="Editar"
+                >
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-edit"></use></svg>
+                </a>
+                <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" data-confirm="Excluir este lançamento?">
+                  <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+                  <input type="hidden" name="retorno" value="/painel/lancamentos">
+                  <button
+                    class="btn btn-icon btn-sm btn-danger"
+                    type="submit"
+                    aria-label="Excluir lançamento"
+                    title="Excluir"
+                  >
+                    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-trash"></use></svg>
+                  </button>
+                </form>
+              </div>
+              
+            </td>
+            
+          </tr>
+          
+          
+          <tr>
+            <td class="date-cell" data-label="Data">
+              06/12/2026 18:15
+            </td>
+            <td class="desc-cell" data-label="Descrição">
+              
+              <span class="desc-cell-title" title="Supermercado Central">Supermercado Central</span>
+              
+              
+              
+              
+              <div class="badge-row">
+                
+                
+                
+                
+                <span class="badge">Fatura de dez/2026</span>
+                
+              </div>
+              
+            </td>
+            <td data-label="Categoria">
+              
+              <a class="category-chip drill-link" href="../../financeiro/lancamentos/index.html"><span class="category-chip-dot" style="--cat-color: #087F8C;"></span>Supermercado</a>
+              
+            </td>
+            <td data-label="Meio ou conta">
+              
+              
+              <span class="ref-cell">
+                
+                <span class="bank-logo-badge bank-logo-xs" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Bradesco%20S.A/bradesco.svg" alt="" loading="lazy" data-bank-logo>
+                  <span class="bank-logo-fallback" hidden>B</span>
+                  
+                </span>
+                
+                
+                <a class="drill-link" href="../../financeiro/lancamentos/index.html">Crédito Bradesco</a>
+                
+              </span>
+            </td>
+            <td data-label="Pessoa">
+              <a class="person-cell drill-link" href="../../financeiro/lancamentos/index.html">
+                <span class="avatar-initials" aria-hidden="true">MA</span>
+                <span>Marina</span>
+              </a>
+            </td>
+            <td data-label="Valor" class="amount-cell expense-text">
+              -R$ 684,50
+            </td>
+            
+            <td class="entry-actions-cell" data-label="Ações">
+              
+              <div class="entries-icon-actions">
+                <a
+                  class="btn btn-icon btn-sm"
+                  href="#vitrine-desabilitado" data-showcase-disabled="1"
+                  aria-label="Editar lançamento"
+                  title="Editar"
+                >
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-edit"></use></svg>
+                </a>
+                <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" data-confirm="Excluir este lançamento?">
+                  <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+                  <input type="hidden" name="retorno" value="/painel/lancamentos">
+                  <button
+                    class="btn btn-icon btn-sm btn-danger"
+                    type="submit"
+                    aria-label="Excluir lançamento"
+                    title="Excluir"
+                  >
+                    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-trash"></use></svg>
+                  </button>
+                </form>
+              </div>
+              
+            </td>
+            
+          </tr>
+          
+          
+          <tr>
+            <td class="date-cell" data-label="Data">
+              09/12/2026 20:40
+            </td>
+            <td class="desc-cell" data-label="Descrição">
+              
+              <span class="desc-cell-title" title="Jantar Família">Jantar Família</span>
+              
+              
+              
+              
+              <div class="badge-row">
+                
+                
+                
+                
+                <span class="badge">Fatura de dez/2026</span>
+                
+              </div>
+              
+            </td>
+            <td data-label="Categoria">
+              
+              <a class="category-chip drill-link" href="../../financeiro/lancamentos/index.html"><span class="category-chip-dot" style="--cat-color: #D84343;"></span>Restaurantes</a>
+              
+            </td>
+            <td data-label="Meio ou conta">
+              
+              
+              <span class="ref-cell">
+                
+                <span class="bank-logo-badge bank-logo-xs" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Nu%20Pagamentos%20S.A/nubank-logo-fundo-roxo2021.svg" alt="" loading="lazy" data-bank-logo>
+                  <span class="bank-logo-fallback" hidden>NU</span>
+                  
+                </span>
+                
+                
+                <a class="drill-link" href="../../financeiro/lancamentos/index.html">Crédito Nubank</a>
+                
+              </span>
+            </td>
+            <td data-label="Pessoa">
+              <a class="person-cell drill-link" href="../../financeiro/lancamentos/index.html">
+                <span class="avatar-initials" aria-hidden="true">LU</span>
+                <span>Lucas</span>
+              </a>
+            </td>
+            <td data-label="Valor" class="amount-cell expense-text">
+              -R$ 245,90
+            </td>
+            
+            <td class="entry-actions-cell" data-label="Ações">
+              
+              <div class="entries-icon-actions">
+                <a
+                  class="btn btn-icon btn-sm"
+                  href="#vitrine-desabilitado" data-showcase-disabled="1"
+                  aria-label="Editar lançamento"
+                  title="Editar"
+                >
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-edit"></use></svg>
+                </a>
+                <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" data-confirm="Excluir este lançamento?">
+                  <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+                  <input type="hidden" name="retorno" value="/painel/lancamentos">
+                  <button
+                    class="btn btn-icon btn-sm btn-danger"
+                    type="submit"
+                    aria-label="Excluir lançamento"
+                    title="Excluir"
+                  >
+                    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-trash"></use></svg>
+                  </button>
+                </form>
+              </div>
+              
+            </td>
+            
+          </tr>
+          
+          
+          <tr>
+            <td class="date-cell" data-label="Data">
+              11/12/2026 14:00
+            </td>
+            <td class="desc-cell" data-label="Descrição">
+              
+              <span class="desc-cell-title" title="Passagens Aéreas">Passagens Aéreas</span>
+              
+              
+              
+              
+              <div class="badge-row">
+                
+                
+                <span class="badge badge-accent">2/6</span>
+                
+                
+                
+                <span class="badge">Fatura de dez/2026</span>
+                
+              </div>
+              
+            </td>
+            <td data-label="Categoria">
+              
+              <a class="category-chip drill-link" href="../../financeiro/lancamentos/index.html"><span class="category-chip-dot" style="--cat-color: #E07A19;"></span>Lazer</a>
+              
+            </td>
+            <td data-label="Meio ou conta">
+              
+              
+              <span class="ref-cell">
+                
+                <span class="bank-logo-badge bank-logo-xs" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/XP%20Investimentos/xp-investimentos-logo.svg" alt="" loading="lazy" data-bank-logo>
+                  <span class="bank-logo-fallback" hidden>XP</span>
+                  
+                </span>
+                
+                
+                <a class="drill-link" href="../../financeiro/lancamentos/index.html">Crédito XP</a>
+                
+              </span>
+            </td>
+            <td data-label="Pessoa">
+              <a class="person-cell drill-link" href="../../financeiro/lancamentos/index.html">
+                <span class="avatar-initials" aria-hidden="true">LU</span>
+                <span>Lucas</span>
+              </a>
+            </td>
+            <td data-label="Valor" class="amount-cell expense-text">
+              -R$ 420,00
+            </td>
+            
+            <td class="entry-actions-cell" data-label="Ações">
+              
+              <div class="entries-icon-actions">
+                <a
+                  class="btn btn-icon btn-sm"
+                  href="#vitrine-desabilitado" data-showcase-disabled="1"
+                  aria-label="Editar lançamento"
+                  title="Editar"
+                >
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-edit"></use></svg>
+                </a>
+                <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" data-confirm="Excluir este lançamento?">
+                  <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+                  <input type="hidden" name="retorno" value="/painel/lancamentos">
+                  <button
+                    class="btn btn-icon btn-sm btn-danger"
+                    type="submit"
+                    aria-label="Excluir lançamento"
+                    title="Excluir"
+                  >
+                    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-trash"></use></svg>
+                  </button>
+                </form>
+              </div>
+              
+            </td>
+            
+          </tr>
+          
+          
+          <tr>
+            <td class="date-cell" data-label="Data">
+              14/12/2026 08:10
+            </td>
+            <td class="desc-cell" data-label="Descrição">
+              
+              <span class="desc-cell-title" title="Streaming Vídeo">Streaming Vídeo</span>
+              
+              
+              
+              
+              <div class="badge-row">
+                
+                
+                
+                
+                <span class="badge">Fatura de dez/2026</span>
+                
+              </div>
+              
+            </td>
+            <td data-label="Categoria">
+              
+              <a class="category-chip drill-link" href="../../financeiro/lancamentos/index.html"><span class="category-chip-dot" style="--cat-color: #6D4C9A;"></span>Assinaturas</a>
+              
+            </td>
+            <td data-label="Meio ou conta">
+              
+              
+              <span class="ref-cell">
+                
+                <span class="bank-logo-badge bank-logo-xs" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Ita%C3%BA%20Unibanco%20S.A/itau.svg" alt="" loading="lazy" data-bank-logo>
+                  <span class="bank-logo-fallback" hidden>IT</span>
+                  
+                </span>
+                
+                
+                <a class="drill-link" href="../../financeiro/lancamentos/index.html">Crédito Itaú</a>
+                
+              </span>
+            </td>
+            <td data-label="Pessoa">
+              <a class="person-cell drill-link" href="../../financeiro/lancamentos/index.html">
+                <span class="avatar-initials" aria-hidden="true">LU</span>
+                <span>Lucas</span>
+              </a>
+            </td>
+            <td data-label="Valor" class="amount-cell expense-text">
+              -R$ 55,90
+            </td>
+            
+            <td class="entry-actions-cell" data-label="Ações">
+              
+              <div class="entries-icon-actions">
+                <a
+                  class="btn btn-icon btn-sm"
+                  href="#vitrine-desabilitado" data-showcase-disabled="1"
+                  aria-label="Editar lançamento"
+                  title="Editar"
+                >
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-edit"></use></svg>
+                </a>
+                <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" data-confirm="Excluir este lançamento?">
+                  <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+                  <input type="hidden" name="retorno" value="/painel/lancamentos">
+                  <button
+                    class="btn btn-icon btn-sm btn-danger"
+                    type="submit"
+                    aria-label="Excluir lançamento"
+                    title="Excluir"
+                  >
+                    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-trash"></use></svg>
+                  </button>
+                </form>
+              </div>
+              
+            </td>
+            
+          </tr>
+          
+          
+          <tr>
+            <td class="date-cell" data-label="Data">
+              05/12/2026 07:00
+            </td>
+            <td class="desc-cell" data-label="Descrição">
+              
+              <span class="desc-cell-title" title="Salário Mensal">Salário Mensal</span>
+              
+              
+              
+              
+            </td>
+            <td data-label="Categoria">
+              
+              <a class="category-chip drill-link" href="../../financeiro/lancamentos/index.html"><span class="category-chip-dot" style="--cat-color: #2E7D32;"></span>Salário</a>
+              
+            </td>
+            <td data-label="Meio ou conta">
+              
+              
+              <span class="ref-cell">
+                
+                <span class="bank-logo-badge bank-logo-xs" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Ita%C3%BA%20Unibanco%20S.A/itau.svg" alt="" loading="lazy" data-bank-logo>
+                  <span class="bank-logo-fallback" hidden>IT</span>
+                  
+                </span>
+                
+                
+                <span>Itaú</span>
+                
+              </span>
+            </td>
+            <td data-label="Pessoa">
+              <a class="person-cell drill-link" href="../../financeiro/lancamentos/index.html">
+                <span class="avatar-initials" aria-hidden="true">LU</span>
+                <span>Lucas</span>
+              </a>
+            </td>
+            <td data-label="Valor" class="amount-cell income-text">
+              +R$ 9.800,00
+            </td>
+            
+            <td class="entry-actions-cell" data-label="Ações">
+              
+              <div class="entries-icon-actions">
+                <a
+                  class="btn btn-icon btn-sm"
+                  href="#vitrine-desabilitado" data-showcase-disabled="1"
+                  aria-label="Editar lançamento"
+                  title="Editar"
+                >
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-edit"></use></svg>
+                </a>
+                <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" data-confirm="Excluir este lançamento?">
+                  <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+                  <input type="hidden" name="retorno" value="/painel/lancamentos">
+                  <button
+                    class="btn btn-icon btn-sm btn-danger"
+                    type="submit"
+                    aria-label="Excluir lançamento"
+                    title="Excluir"
+                  >
+                    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-trash"></use></svg>
+                  </button>
+                </form>
+              </div>
+              
+            </td>
+            
+          </tr>
+          
+          
+          <tr>
+            <td class="date-cell" data-label="Data">
+              05/12/2026 07:05
+            </td>
+            <td class="desc-cell" data-label="Descrição">
+              
+              <span class="desc-cell-title" title="Salário Mensal">Salário Mensal</span>
+              
+              
+              
+              
+            </td>
+            <td data-label="Categoria">
+              
+              <a class="category-chip drill-link" href="../../financeiro/lancamentos/index.html"><span class="category-chip-dot" style="--cat-color: #2E7D32;"></span>Salário</a>
+              
+            </td>
+            <td data-label="Meio ou conta">
+              
+              
+              <span class="ref-cell">
+                
+                <span class="bank-logo-badge bank-logo-xs" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Bradesco%20S.A/bradesco.svg" alt="" loading="lazy" data-bank-logo>
+                  <span class="bank-logo-fallback" hidden>B</span>
+                  
+                </span>
+                
+                
+                <span>Bradesco</span>
+                
+              </span>
+            </td>
+            <td data-label="Pessoa">
+              <a class="person-cell drill-link" href="../../financeiro/lancamentos/index.html">
+                <span class="avatar-initials" aria-hidden="true">MA</span>
+                <span>Marina</span>
+              </a>
+            </td>
+            <td data-label="Valor" class="amount-cell income-text">
+              +R$ 6.400,00
+            </td>
+            
+            <td class="entry-actions-cell" data-label="Ações">
+              
+              <div class="entries-icon-actions">
+                <a
+                  class="btn btn-icon btn-sm"
+                  href="#vitrine-desabilitado" data-showcase-disabled="1"
+                  aria-label="Editar lançamento"
+                  title="Editar"
+                >
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-edit"></use></svg>
+                </a>
+                <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" data-confirm="Excluir este lançamento?">
+                  <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+                  <input type="hidden" name="retorno" value="/painel/lancamentos">
+                  <button
+                    class="btn btn-icon btn-sm btn-danger"
+                    type="submit"
+                    aria-label="Excluir lançamento"
+                    title="Excluir"
+                  >
+                    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-trash"></use></svg>
+                  </button>
+                </form>
+              </div>
+              
+            </td>
+            
+          </tr>
+          
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="6" data-label="Resumo">Total líquido do filtro · 7 lançamentos</td>
+            <td class="amount-cell income-text" data-label="Valor líquido">+R$ 11.993,70</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+    
+
+    <nav class="table-footer-bar" aria-label="Paginação dos lançamentos">
+      <span>1–7 de 7</span>
+      <div class="table-footer-pager">
+        
+        <span class="btn btn-sm button-disabled">Anterior</span>
+        
+        <span>Página 1 de 1</span>
+        
+        <span class="btn btn-sm button-disabled">Próxima</span>
+        
+      </div>
+    </nav>
+  </section>
+
+  
+</main>
+
+<div class="drawer-backdrop" data-drawer-backdrop="transactions-filters-drawer" hidden></div>
+<aside id="transactions-filters-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="transactions-filters-title" hidden>
+  <div class="drawer-header">
+    <h2 id="transactions-filters-title">Filtros de lançamentos</h2>
+    <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar filtros">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+    </button>
+  </div>
+  <form method="get" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body">
+    <label>Período
+      <select name="periodo" id="periodo">
+        <option value="mes_atual" selected>Mês atual</option>
+        <option value="proximo_mes"  disabled title='só para "Por vencimento da fatura"'>Próximo mês (só para "Por vencimento da fatura")</option>
+        <option value="proximos_3_meses"  disabled title='só para "Por vencimento da fatura"'>Próximos 3 meses (só para "Por vencimento da fatura")</option>
+        <option value="mes_anterior" >Mês anterior</option>
+        <option value="ultimos_30_dias" >Últimos 30 dias</option>
+        <option value="ultimos_90_dias" >Últimos 90 dias</option>
+        <option value="ano_atual" >Ano atual</option>
+        <option value="personalizado" >Intervalo personalizado</option>
+      </select>
+    </label>
+    <label>Visão
+      <select name="visao">
+        <option value="compra" selected>Por data da compra</option>
+        <option value="caixa" >Por vencimento da fatura</option>
+      </select>
+    </label>
+    <label class="custom-date-field">Data inicial
+      <input type="date" name="data_inicio" value="2026-12-01">
+    </label>
+    <label class="custom-date-field">Data final
+      <input type="date" name="data_fim" value="2026-12-31">
+    </label>
+    <label>Tipo
+      <select name="tipo">
+        <option value="todos" selected>Tudo</option>
+        <option value="gastos" >Só gastos</option>
+        <option value="entradas" >Só entradas</option>
+        <option value="proventos" >Só proventos</option>
+      </select>
+    </label>
+    <label>Pessoa
+      <select name="pessoa">
+        <option value="">Todas</option>
+        
+        <option value="1" >Lucas</option>
+        
+        <option value="2" >Marina</option>
+        
+      </select>
+    </label>
+    <label>Categorias
+      <select name="categoria" multiple size="4" aria-describedby="category-help">
+        
+        <option value="1" >Despesa · Moradia</option>
+        
+        <option value="2" >Despesa · Supermercado</option>
+        
+        <option value="3" >Despesa · Restaurantes</option>
+        
+        <option value="4" >Despesa · Transporte</option>
+        
+        <option value="5" >Despesa · Assinaturas</option>
+        
+        <option value="6" >Despesa · Lazer</option>
+        
+        <option value="10" >Receita · Salário</option>
+        
+        <option value="11" >Receita · Rendimentos</option>
+        
+      </select>
+      <small id="category-help">Use Ctrl ou ⌘ para selecionar várias.</small>
+    </label>
+    <label>Meio de pagamento
+      <select name="meio_pagamento">
+        <option value="">Todos</option>
+        
+        <option value="1" >Crédito Nubank</option>
+        
+        <option value="2" >Crédito Itaú</option>
+        
+        <option value="3" >Crédito XP</option>
+        
+        <option value="4" >Crédito Bradesco</option>
+        
+        <option value="5" >PIX Nubank</option>
+        
+      </select>
+    </label>
+    <label>Conta
+      <select name="conta">
+        <option value="">Todas</option>
+        
+        <option value="1" >Nubank Lucas</option>
+        
+        <option value="2" >Itaú Lucas</option>
+        
+        <option value="3" >XP Investimentos</option>
+        
+        <option value="4" >Bradesco Marina</option>
+        
+      </select>
+    </label>
+    <label>Fatura · cartão
+      <select name="fatura_cartao" id="fatura-cartao">
+        <option value="">Todas</option>
+        
+        <option value="1" >Crédito Nubank · Lucas</option>
+        
+        <option value="2" >Crédito Itaú · Lucas</option>
+        
+        <option value="3" >Crédito XP · Lucas</option>
+        
+        <option value="4" >Crédito Bradesco · Marina</option>
+        
+      </select>
+    </label>
+    <label>Fatura · vencimento
+      <select name="fatura_mes" id="fatura-mes">
+        <option value="">Todos</option>
+        
+        <option value="2026-06" >jun/2026</option>
+        
+        <option value="2026-07" >jul/2026</option>
+        
+        <option value="2026-08" >ago/2026</option>
+        
+        <option value="2026-09" >set/2026</option>
+        
+        <option value="2026-10" >out/2026</option>
+        
+        <option value="2026-11" >nov/2026</option>
+        
+        <option value="2026-12" >dez/2026</option>
+        
+        <option value="2027-01" >jan/2027</option>
+        
+        <option value="2027-02" >fev/2027</option>
+        
+        <option value="2027-03" >mar/2027</option>
+        
+        <option value="2027-04" >abr/2027</option>
+        
+        <option value="2027-05" >mai/2027</option>
+        
+        <option value="2027-06" >jun/2027</option>
+        
+      </select>
+    </label>
+    <label>Buscar na descrição
+      <input type="search" name="busca" maxlength="200" value="" placeholder="Ex.: mercado">
+    </label>
+    <div class="drawer-footer">
+      <a class="btn btn-secondary" href="../../financeiro/lancamentos/index.html">Limpar filtros</a>
+      <button class="btn btn-primary" type="submit">Aplicar filtros</button>
+    </div>
+  </form>
+</aside>
+
+<div class="drawer-backdrop" data-drawer-backdrop="gasto-drawer" hidden></div>
+<aside id="gasto-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="gasto-drawer-title" hidden>
+  <div class="drawer-header">
+    <h2 id="gasto-drawer-title">Novo gasto</h2>
+    <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+      <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+    </button>
+  </div>
+  <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+    <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+    <label>Data
+      <input type="date" name="data_gasto" value="2026-12-29" required>
+    </label>
+    <label>Descrição
+      <input type="text" name="descricao" maxlength="200" placeholder="Ex.: Supermercado" required>
+    </label>
+    <label>Valor total (R$)
+      <input type="text" name="valor" inputmode="decimal" placeholder="Ex.: 120,50" required>
+    </label>
+    <label>Categoria de despesa
+      <select name="categoria_id" required>
+        <option value="">Selecione...</option>
+        
+        
+        <option value="1">Moradia</option>
+        
+        
+        
+        <option value="2">Supermercado</option>
+        
+        
+        
+        <option value="3">Restaurantes</option>
+        
+        
+        
+        <option value="4">Transporte</option>
+        
+        
+        
+        <option value="5">Assinaturas</option>
+        
+        
+        
+        <option value="6">Lazer</option>
+        
+        
+        
+        
+        
+        
+      </select>
+    </label>
+    <label>Meio de pagamento / Cartão
+      <select name="meio_pagamento_id" required>
+        <option value="">Selecione...</option>
+        
+        <option value="1">Crédito Nubank</option>
+        
+        <option value="2">Crédito Itaú</option>
+        
+        <option value="3">Crédito XP</option>
+        
+        <option value="4">Crédito Bradesco</option>
+        
+        <option value="5">PIX Nubank</option>
+        
+      </select>
+    </label>
+    <label>Parcelamento
+      <select name="parcelas">
+        
+        <option value="1">1x (à vista)</option>
+        
+        <option value="2">2x</option>
+        
+        <option value="3">3x</option>
+        
+        <option value="4">4x</option>
+        
+        <option value="5">5x</option>
+        
+        <option value="6">6x</option>
+        
+        <option value="7">7x</option>
+        
+        <option value="8">8x</option>
+        
+        <option value="9">9x</option>
+        
+        <option value="10">10x</option>
+        
+        <option value="11">11x</option>
+        
+        <option value="12">12x</option>
+        
+        <option value="13">13x</option>
+        
+        <option value="14">14x</option>
+        
+        <option value="15">15x</option>
+        
+        <option value="16">16x</option>
+        
+        <option value="17">17x</option>
+        
+        <option value="18">18x</option>
+        
+        <option value="19">19x</option>
+        
+        <option value="20">20x</option>
+        
+        <option value="21">21x</option>
+        
+        <option value="22">22x</option>
+        
+        <option value="23">23x</option>
+        
+        <option value="24">24x</option>
+        
+      </select>
+    </label>
+    <label>Local / observação (opcional)
+      <input type="text" name="local" maxlength="200" placeholder="Opcional">
+    </label>
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+      <button type="submit" class="btn btn-primary">Salvar gasto</button>
+    </div>
+  </form>
+</aside>
+
+<div class="drawer-backdrop" data-drawer-backdrop="entrada-drawer" hidden></div>
+<aside id="entrada-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="entrada-drawer-title" hidden>
+  <div class="drawer-header">
+    <h2 id="entrada-drawer-title">Nova entrada</h2>
+    <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+      <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+    </button>
+  </div>
+  <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+    <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+    <label>Data
+      <input type="date" name="data_entrada" value="2026-12-29" required>
+    </label>
+    <label>Descrição
+      <input type="text" name="descricao" maxlength="200" placeholder="Ex.: Salário" required>
+    </label>
+    <label>Valor (R$)
+      <input type="text" name="valor" inputmode="decimal" placeholder="Ex.: 3500,00" required>
+    </label>
+    <label>Categoria de receita
+      <select name="categoria_id" required>
+        <option value="">Selecione...</option>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <option value="10">Salário</option>
+        
+        
+        
+        <option value="11">Rendimentos</option>
+        
+        
+      </select>
+    </label>
+    <label>Conta de destino
+      <select name="conta_id" required>
+        <option value="">Selecione...</option>
+        
+        <option value="1">Nubank Lucas</option>
+        
+        <option value="2">Itaú Lucas</option>
+        
+        <option value="3">XP Investimentos</option>
+        
+        <option value="4">Bradesco Marina</option>
+        
+      </select>
+    </label>
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+      <button type="submit" class="btn btn-primary">Salvar entrada</button>
+    </div>
+  </form>
+</aside>
+
+      </div>
+      <footer class="site-footer">
+        <span>Anotei · Controle financeiro da família</span>
+        <span>Vitrine Demonstrativa</span>
+        <span>© 2026</span>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1">Fale conosco</a>
+      </footer>
+    </div>
+  </div>
+  
+  <script src="../../static/theme.js" defer></script>
+  <script src="../../static/nav.js" defer></script>
+  <script src="../../static/filter-controls.js" defer></script>
+
+<script src="../../static/showcase_mode.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1727 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0c182d">
+  <title>Investimentos · Anotei</title>
+  <link rel="icon" href="../../static/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../static/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../static/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="#vitrine-manifest">
+  <link rel="stylesheet" href="../../static/app.css">
+  
+
+
+</head>
+<body>
+  
+  <div class="app-shell" data-app-shell>
+    
+
+
+
+
+
+
+
+
+
+
+<aside id="sidebar" class="sidebar" aria-label="Menu lateral" data-sidebar>
+  <div class="sidebar-brand">
+    <a class="sidebar-brand-mark" href="../../index.html" aria-label="Ir para o início">
+      <svg class="icon icon-lg" aria-hidden="true"><use href="../../static/icons.svg#icon-logo"></use></svg>
+    </a>
+    <a class="sidebar-brand-text" href="../../index.html">
+      <span class="sidebar-brand-name">Anotei</span>
+      <span class="sidebar-brand-sub">Controle financeiro da família</span>
+    </a>
+    <button
+      type="button"
+      id="sidebar-close"
+      class="sidebar-close"
+      aria-label="Fechar menu"
+      data-sidebar-close
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+    </button>
+  </div>
+
+  <nav id="main-nav" class="main-nav" aria-label="Navegação principal" data-main-nav>
+    <a class="main-nav-link" href="../../index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-home"></use></svg>
+      <span class="main-nav-label">Início</span>
+    </a>
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-wallet"></use></svg>
+        <span class="main-nav-label">Financeiro</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="../../index.html" >Painel</a>
+        <a href="../../financeiro/lancamentos/index.html" >Lançamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Parcelas</a>
+        <a href="../../financeiro/faturas/index.html" >Faturas</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Comparativo</a>
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="../../planejamento/index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-target"></use></svg>
+      <span class="main-nav-label">Planejamento</span>
+    </a>
+    
+
+
+    
+    <details class="main-nav-group is-active" open>
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-trending-up"></use></svg>
+        <span class="main-nav-label">Investimentos</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        
+        <a href="../../investimentos/resumo/index.html" >Resumo</a>
+        <a href="../../investimentos/bolsa/index.html" aria-current="page">Bolsa</a>
+        <a href="../../investimentos/cripto/index.html" >Criptomoedas</a>
+        <a href="../../investimentos/renda-fixa/index.html" >Renda fixa e Tesouro</a>
+        <a href="../../investimentos/previdencia/index.html" >Previdência</a>
+        <a href="../../investimentos/conta-remunerada/index.html" >Conta remunerada</a>
+        <a href="../../investimentos/movimentos/index.html" >Movimentos</a>
+        <a href="../../investimentos/proventos/index.html" >Proventos</a>
+        
+        
+        <a href="../../investimentos/mercado/index.html" >Radar de Mercado</a>
+        
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-sparkles"></use></svg>
+      <span class="main-nav-label">Assistente IA</span>
+    </a>
+    
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-settings"></use></svg>
+        <span class="main-nav-label">Administração</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Cartões</a>
+        <a href="../../admin/contas/index.html" >Contas e Meios</a>
+        <a href="../../admin/usuarios/index.html" >Usuários e Permissões</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Fechamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Notificações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Importar</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Histórico de importações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Lançamentos</a>
+      </div>
+    </details>
+    
+
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-user"></use></svg>
+      <span class="main-nav-label">Meu perfil</span>
+    </a>
+  </nav>
+
+  
+
+  
+  <div class="sidebar-footer">
+    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-clock"></use></svg>
+    <div>
+      <span>Última atualização</span>
+      <strong>29/12/2026 16:27</strong>
+    </div>
+  </div>
+  
+</aside>
+    <div class="shell-backdrop" data-sidebar-backdrop hidden></div>
+    <div class="shell-content">
+      
+
+
+
+<header class="topbar">
+  <div class="topbar-left">
+    <button
+      type="button"
+      id="nav-toggle"
+      class="nav-toggle-button"
+      aria-controls="sidebar"
+      aria-expanded="false"
+      aria-label="Menu de navegação"
+      data-nav-toggle
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-menu"></use></svg>
+    </button>
+    <div class="topbar-greeting">
+      <a class="profile-avatar" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Abrir meu perfil">
+        <span>L</span>
+        <img src="" hidden data-showcase-avatar-stripped="1" alt="" data-profile-photo>
+      </a>
+      <div class="topbar-greeting-text">
+        <p class="topbar-greeting-title">Olá, Lucas!</p>
+        <p class="topbar-greeting-sub">Veja um resumo da sua vida financeira.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="topbar-actions">
+    
+
+    <details
+      id="notification-menu"
+      class="notification-menu"
+      data-notification-menu
+      data-csrf-token="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI"
+    >
+      <summary class="icon-button notification-toggle" aria-label="Notificações">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-bell"></use></svg>
+        <span class="notification-badge" data-notification-count hidden></span>
+      </summary>
+      <section class="notification-panel" aria-label="Notificações recentes">
+        <header class="notification-panel-header">
+          <h2>Notificações</h2>
+          <button type="button" class="text-button" data-mark-all-read>
+            Marcar todas como lidas
+          </button>
+        </header>
+        <p class="notification-list-status" data-notification-status role="status">
+          Abra para carregar as notificações.
+        </p>
+        <ul class="notification-list" data-notification-list></ul>
+      </section>
+    </details>
+
+    <button class="icon-button theme-toggle" type="button" aria-label="Alternar tema" title="Alternar tema">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-moon"></use></svg>
+    </button>
+
+    <a class="icon-button" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Sair" title="Sair">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-log-out"></use></svg>
+    </a>
+  </div>
+</header>
+      <div class="shell-main">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<main class="page-container">
+  <section class="page-header-row">
+    <div class="page-header-identity">
+      <div class="page-header-icon" aria-hidden="true">
+        <svg class="icon icon-lg"><use href="../../static/icons.svg#icon-trending-up"></use></svg>
+      </div>
+      <div>
+        <h1 class="page-header-title">Investimentos</h1>
+        <p class="page-header-sub">Carteira da família por classe, posição e proventos.</p>
+      </div>
+    </div>
+    <div class="page-header-actions">
+      
+      <a class="btn btn-secondary" href="#vitrine-desabilitado" data-showcase-disabled="1">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-trending-up"></use></svg>
+        <span>Sincronizar proventos</span>
+      </a>
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <button class="btn btn-secondary" type="submit">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-arrow-up-down"></use></svg>
+          <span>Atualizar cotações</span>
+        </button>
+      </form>
+      <button type="button" class="btn btn-primary" data-drawer-open="inv-aporte-drawer">＋ Novo aporte</button>
+      
+      
+      <a class="btn btn-secondary" href="#vitrine-desabilitado" data-showcase-disabled="1">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-download"></use></svg>
+        <span>Exportar Excel</span>
+      </a>
+      
+    </div>
+  </section>
+
+  <div class="inv-tabs-row">
+    <nav class="tabs" aria-label="Abas de investimentos">
+      <a href="../../investimentos/resumo/index.html" >Resumo</a>
+      <a href="../../investimentos/bolsa/index.html" aria-current="page">Bolsa</a>
+      <a href="../../investimentos/cripto/index.html" >Criptomoedas</a>
+      <a href="../../investimentos/renda-fixa/index.html" >Renda fixa e Tesouro</a>
+      <a href="../../investimentos/previdencia/index.html" >Previdência</a>
+      <a href="../../investimentos/conta-remunerada/index.html" >Conta remunerada</a>
+      <a href="../../investimentos/movimentos/index.html" >Movimentos</a>
+      <a href="../../investimentos/proventos/index.html" >Proventos</a>
+      <a href="../../investimentos/mercado/index.html">Radar de Mercado</a>
+    </nav>
+
+    <nav class="segmented-control" aria-label="Filtro de carteira">
+      <a class="segmented-item is-active" href="../../investimentos/bolsa/index.html" aria-current="true">Todas</a>
+      
+      <a class="segmented-item" href="../../investimentos/bolsa/index.html" >Lucas</a>
+      
+      <a class="segmented-item" href="../../investimentos/bolsa/index.html" >Marina</a>
+      
+    </nav>
+  </div>
+
+  
+  
+  
+
+  <datalist id="inv-instituicoes">
+    
+    <option value="Corretora Cripto"></option>
+    
+    <option value="Nubank"></option>
+    
+    <option value="XP Investimentos"></option>
+    
+  </datalist>
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+    
+  
+  
+  
+  
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="inv-aporte-drawer" hidden></div>
+  <aside id="inv-aporte-drawer" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="inv-aporte-drawer-title" hidden>
+    <div class="drawer-header">
+      <h2 id="inv-aporte-drawer-title">Novo aporte em bolsa</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      
+      <form id="novo-aporte" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form" data-inv-aporte-form>
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        
+        <input type="hidden" name="grupo" value="bolsa" data-inv-grupo>
+        
+
+        <label>Ativo
+          <select name="ativo_id" data-inv-asset-select required>
+            <option value="">Selecione um ativo...</option>
+            
+              
+              <option value="75b92730-d166-50f6-a474-da6ed60d6011" data-classe="acao" >
+                PETR4 · Petrobras PN (Ação)
+              </option>
+              
+            
+              
+              <option value="f96a3fc6-e942-569a-92ea-dbd672ab675b" data-classe="acao" >
+                VALE3 · Vale ON (Ação)
+              </option>
+              
+            
+              
+              <option value="6c119b9f-3b30-56ee-97e3-0be35a46ea20" data-classe="acao" >
+                ITUB4 · Itaú Unibanco PN (Ação)
+              </option>
+              
+            
+              
+              <option value="14271491-fbc7-58ed-907a-eab4b73ffb75" data-classe="fii" >
+                MXRF11 · Maxi Renda FII (FII)
+              </option>
+              
+            
+              
+              <option value="c1d9861f-5c19-52ce-b399-7c35c0a8c12a" data-classe="fii" >
+                HGLG11 · CSHG Logística FII (FII)
+              </option>
+              
+            
+              
+            
+              
+            
+              
+            
+              
+            
+              
+            
+            <option value="__novo__" >＋ Novo ativo</option>
+          </select>
+        </label>
+
+        <div class="inv-drawer-new-asset" data-inv-new-asset hidden>
+          
+          <label data-inv-asset-only="bolsa">Classe
+            <select name="classe" data-inv-bolsa-class>
+              
+              <option value="acao" selected>Ação</option>
+              
+              <option value="fii" >FII</option>
+              
+              <option value="etf" >ETF</option>
+              
+              <option value="bdr" >BDR</option>
+              
+              <option value="fundo" >Fundo</option>
+              
+              <option value="outro" >Outro</option>
+              
+            </select>
+          </label>
+          <label data-inv-asset-only="ticker">Ticker
+            <input type="text" name="ticker" maxlength="32" value="" placeholder="Ex.: PETR4" data-inv-ticker>
+            <small data-inv-lookup-status class="muted"></small>
+          </label>
+          <label>Nome do ativo
+            <input type="text" name="nome" value="" placeholder="Nome completo do ativo" data-inv-name>
+          </label>
+          
+        </div>
+
+        <label>Movimento
+          <select name="tipo" data-inv-mov-tipo required>
+            
+            <option value="compra" selected>Compra</option>
+            <option value="venda" >Venda</option>
+            
+          </select>
+        </label>
+        <label>Data
+          <input type="date" name="data_operacao" value="2026-12-29" max="2026-12-29" required>
+        </label>
+        
+        <label data-inv-only="bolsa">Quantidade
+          <input type="text" name="quantidade" inputmode="decimal" value="" placeholder="Ex.: 10" data-inv-qty>
+        </label>
+        <label data-inv-only="bolsa">Preço unitário (R$)
+          <input type="text" name="preco_unitario" inputmode="decimal" value="" placeholder="Ex.: 35,00" data-inv-price>
+        </label>
+        <label data-inv-only="bolsa">Custos (R$)
+          <input type="text" name="custos" inputmode="decimal" value="0" data-inv-costs>
+        </label>
+        <label data-inv-only="bolsa">Valor total (R$)
+          <input type="text" name="valor_total" value="" readonly data-inv-total>
+        </label>
+        
+        <label>Instituição
+          
+          <input type="text" name="instituicao" list="inv-instituicoes" value="XP Investimentos" data-inv-default-inst="XP Investimentos" placeholder="Corretora ou banco">
+        </label>
+        <label>Carteira
+          <select name="titular_id" required>
+            
+            <option value="1" >Lucas</option>
+            
+            <option value="2" >Marina</option>
+            
+          </select>
+        </label>
+        <label>Observação
+          <input type="text" name="observacao" value="" placeholder="Opcional">
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+    </div>
+  </aside>
+  
+  
+
+    
+    
+
+    <form method="get" action="#vitrine-desabilitado" data-showcase-disabled="1" class="card inv-filter-bar">
+      <input type="hidden" name="aba" value="bolsa">
+      
+      <input type="hidden" name="dy_mes" value="2026-11">
+      <div class="inv-filter-bar-fields">
+        <label>Classe
+          <select name="classe">
+            <option value="">Todas</option>
+            
+            <option value="acao" >Ação</option>
+            
+            <option value="fii" >FII</option>
+            
+            <option value="etf" >ETF</option>
+            
+            <option value="bdr" >BDR</option>
+            
+            <option value="fundo" >Fundo</option>
+            
+            <option value="outro" >Outro</option>
+            
+          </select>
+        </label>
+        <label>Ordenar por
+          <select name="ordenar">
+            <option value="posicao" selected>Maior posição</option>
+            <option value="resultado" >Maior resultado</option>
+            <option value="dy_12m" >Maior DY 12m</option>
+            <option value="dy_mes" >Maior DY mês</option>
+            <option value="nome" >Nome</option>
+          </select>
+        </label>
+      </div>
+      <div class="inv-filter-bar-actions">
+        <a class="btn btn-secondary btn-sm" href="../../investimentos/bolsa/index.html">Limpar</a>
+        <button class="btn btn-primary btn-sm" type="submit">Aplicar</button>
+      </div>
+    </form>
+
+    <section class="card bolsa-table-card">
+      <div class="section-title bolsa-table-head">
+        <div><p class="eyebrow">Renda variável</p><h2>Bolsa</h2></div>
+        <div class="bolsa-dy-controls">
+          <form method="get" action="#vitrine-desabilitado" data-showcase-disabled="1" class="bolsa-dy-form">
+            <input type="hidden" name="aba" value="bolsa">
+            
+            
+            <input type="hidden" name="ordenar" value="posicao">
+            <label for="bolsa-dy-mes">DY mês</label>
+            <select id="bolsa-dy-mes" name="dy_mes" data-inv-dy-month-select>
+              
+              <option value="2026-12" >Dez/2026</option>
+              
+              <option value="2026-11" selected>Nov/2026</option>
+              
+              <option value="2026-10" >Out/2026</option>
+              
+              <option value="2026-09" >Set/2026</option>
+              
+              <option value="2026-08" >Ago/2026</option>
+              
+              <option value="2026-07" >Jul/2026</option>
+              
+              <option value="2026-06" >Jun/2026</option>
+              
+              <option value="2026-05" >Mai/2026</option>
+              
+              <option value="2026-04" >Abr/2026</option>
+              
+              <option value="2026-03" >Mar/2026</option>
+              
+              <option value="2026-02" >Fev/2026</option>
+              
+              <option value="2026-01" >Jan/2026</option>
+              
+              <option value="2025-12" >Dez/2025</option>
+              
+            </select>
+          </form>
+          <details class="help-popover">
+            <summary class="help-popover-trigger" aria-label="Como o DY é calculado">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-info"></use></svg>
+            </summary>
+            <div class="help-popover-panel" role="note">
+              <p>DY sobre o custo = proventos recebidos ÷ valor investido (quantidade × preço médio). O mês usa o custo ao fim do mês; os 12 meses usam o custo médio do período. Proventos a receber não entram.</p>
+            </div>
+          </details>
+          <span class="muted">5 ativo(s)</span>
+        </div>
+      </div>
+
+      
+      <div class="table-scroll">
+        <table class="data-table responsive-table bolsa-table">
+          <thead>
+            <tr>
+              <th>Ativo</th><th>Qtd</th><th>Preço médio</th><th>Custo</th>
+              <th>Cotação</th><th>Valor atual</th><th>Resultado</th><th>% carteira</th>
+              <th>DY mês</th><th>Proventos / DY 12m</th><th class="entry-actions-col">Ações</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+            
+            
+            <tr id="ativo-75b92730-d166-50f6-a474-da6ed60d6011">
+              <td data-label="Ativo">
+                
+                <div class="asset-with-logo">
+                  <span class="asset-logo-badge" aria-hidden="true">
+                    
+                    <img src="https://icons.brapi.dev/icons/PETR4.svg" alt="" loading="lazy" data-bank-logo>
+                    <span class="bank-logo-fallback" hidden>PE</span>
+                    
+                  </span>
+                  <div class="asset-logo-text">
+                    <strong class="bolsa-ticker">PETR4</strong>
+                    <span class="bolsa-name" title="Petrobras PN">Petrobras PN</span>
+                    <div>
+                      <span class="badge inv-ticker-chip">Ação</span>
+                      
+                    </div>
+                  </div>
+                </div>
+              </td>
+              <td class="amount-cell" data-label="Qtd">200</td>
+              <td class="amount-cell" data-label="Preço médio">R$ 37,50</td>
+              <td class="amount-cell" data-label="Custo">R$ 7.500,00</td>
+              <td data-label="Cotação">
+                
+                  <span>R$ 42,10</span>
+                  <span class="bolsa-sub">29/12/2026 · yfinance</span>
+                
+              </td>
+              <td class="amount-cell" data-label="Valor atual">R$ 8.420,00</td>
+              <td data-label="Resultado" class="amount-cell income-text">
+                <span>↑ +R$ 920,00</span>
+                <span class="bolsa-sub">12,27%</span>
+              </td>
+              <td class="amount-cell" data-label="% carteira">
+                <div class="inv-pct-cell">
+                  <span>7,4%</span>
+                  <div class="inv-pct-bar" aria-hidden="true"><span class="inv-pct-fill" style="width: 7.4%"></span></div>
+                </div>
+              </td>
+              <td class="amount-cell" data-label="DY mês">
+                <div class="bolsa-dy-cell">
+                  
+                  <span>4,27%</span>
+                  <span class="bolsa-sub">R$ 320,00</span>
+                  
+                </div>
+              </td>
+              <td class="amount-cell" data-label="Proventos / DY 12m">
+                <div class="bolsa-dy-cell">
+                  <span>R$ 320,00</span>
+                  
+                  <span class="bolsa-sub">4,27%</span>
+                  <span class="badge bolsa-dy-badge">4 meses</span>
+                  
+                </div>
+              </td>
+              <td class="entry-actions-cell" data-label="Ações">
+                <details class="action-menu inv-actions-menu">
+                  <summary class="btn btn-secondary btn-sm" aria-label="Ações de PETR4">⋯</summary>
+                  <div class="action-menu-panel" role="menu">
+                    <a class="action-menu-item" role="menuitem" href="../../investimentos/movimentos/index.html">Movimentos</a>
+                    
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="adjust-drawer-75b92730-d166-50f6-a474-da6ed60d6011">Ajustar posição</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="value-drawer-75b92730-d166-50f6-a474-da6ed60d6011">Atualizar cotação manual</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="edit-asset-drawer-75b92730-d166-50f6-a474-da6ed60d6011">Editar ativo</button>
+                    
+                  </div>
+                </details>
+              </td>
+            </tr>
+            
+            
+            
+            <tr id="ativo-f96a3fc6-e942-569a-92ea-dbd672ab675b">
+              <td data-label="Ativo">
+                
+                <div class="asset-with-logo">
+                  <span class="asset-logo-badge" aria-hidden="true">
+                    
+                    <img src="https://icons.brapi.dev/icons/VALE3.svg" alt="" loading="lazy" data-bank-logo>
+                    <span class="bank-logo-fallback" hidden>VA</span>
+                    
+                  </span>
+                  <div class="asset-logo-text">
+                    <strong class="bolsa-ticker">VALE3</strong>
+                    <span class="bolsa-name" title="Vale ON">Vale ON</span>
+                    <div>
+                      <span class="badge inv-ticker-chip">Ação</span>
+                      
+                    </div>
+                  </div>
+                </div>
+              </td>
+              <td class="amount-cell" data-label="Qtd">100</td>
+              <td class="amount-cell" data-label="Preço médio">R$ 60,00</td>
+              <td class="amount-cell" data-label="Custo">R$ 6.000,00</td>
+              <td data-label="Cotação">
+                
+                  <span>R$ 63,80</span>
+                  <span class="bolsa-sub">29/12/2026 · yfinance</span>
+                
+              </td>
+              <td class="amount-cell" data-label="Valor atual">R$ 6.380,00</td>
+              <td data-label="Resultado" class="amount-cell income-text">
+                <span>↑ +R$ 380,00</span>
+                <span class="bolsa-sub">6,33%</span>
+              </td>
+              <td class="amount-cell" data-label="% carteira">
+                <div class="inv-pct-cell">
+                  <span>5,6%</span>
+                  <div class="inv-pct-bar" aria-hidden="true"><span class="inv-pct-fill" style="width: 5.6%"></span></div>
+                </div>
+              </td>
+              <td class="amount-cell" data-label="DY mês">
+                <div class="bolsa-dy-cell">
+                  
+                  <span>0,00%</span>
+                  
+                  
+                </div>
+              </td>
+              <td class="amount-cell" data-label="Proventos / DY 12m">
+                <div class="bolsa-dy-cell">
+                  <span>R$ 0,00</span>
+                  
+                  <span class="bolsa-sub">0,00%</span>
+                  <span class="badge bolsa-dy-badge">4 meses</span>
+                  
+                </div>
+              </td>
+              <td class="entry-actions-cell" data-label="Ações">
+                <details class="action-menu inv-actions-menu">
+                  <summary class="btn btn-secondary btn-sm" aria-label="Ações de VALE3">⋯</summary>
+                  <div class="action-menu-panel" role="menu">
+                    <a class="action-menu-item" role="menuitem" href="../../investimentos/movimentos/index.html">Movimentos</a>
+                    
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="adjust-drawer-f96a3fc6-e942-569a-92ea-dbd672ab675b">Ajustar posição</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="value-drawer-f96a3fc6-e942-569a-92ea-dbd672ab675b">Atualizar cotação manual</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="edit-asset-drawer-f96a3fc6-e942-569a-92ea-dbd672ab675b">Editar ativo</button>
+                    
+                  </div>
+                </details>
+              </td>
+            </tr>
+            
+            
+            
+            <tr id="ativo-6c119b9f-3b30-56ee-97e3-0be35a46ea20">
+              <td data-label="Ativo">
+                
+                <div class="asset-with-logo">
+                  <span class="asset-logo-badge" aria-hidden="true">
+                    
+                    <img src="https://icons.brapi.dev/icons/ITUB4.svg" alt="" loading="lazy" data-bank-logo>
+                    <span class="bank-logo-fallback" hidden>IT</span>
+                    
+                  </span>
+                  <div class="asset-logo-text">
+                    <strong class="bolsa-ticker">ITUB4</strong>
+                    <span class="bolsa-name" title="Itaú Unibanco PN">Itaú Unibanco PN</span>
+                    <div>
+                      <span class="badge inv-ticker-chip">Ação</span>
+                      
+                    </div>
+                  </div>
+                </div>
+              </td>
+              <td class="amount-cell" data-label="Qtd">150</td>
+              <td class="amount-cell" data-label="Preço médio">R$ 34,20</td>
+              <td class="amount-cell" data-label="Custo">R$ 5.130,00</td>
+              <td data-label="Cotação">
+                
+                  <span>R$ 38,40</span>
+                  <span class="bolsa-sub">29/12/2026 · yfinance</span>
+                
+              </td>
+              <td class="amount-cell" data-label="Valor atual">R$ 5.760,00</td>
+              <td data-label="Resultado" class="amount-cell income-text">
+                <span>↑ +R$ 630,00</span>
+                <span class="bolsa-sub">12,28%</span>
+              </td>
+              <td class="amount-cell" data-label="% carteira">
+                <div class="inv-pct-cell">
+                  <span>5,1%</span>
+                  <div class="inv-pct-bar" aria-hidden="true"><span class="inv-pct-fill" style="width: 5.1%"></span></div>
+                </div>
+              </td>
+              <td class="amount-cell" data-label="DY mês">
+                <div class="bolsa-dy-cell">
+                  
+                  <span>0,00%</span>
+                  
+                  
+                </div>
+              </td>
+              <td class="amount-cell" data-label="Proventos / DY 12m">
+                <div class="bolsa-dy-cell">
+                  <span>R$ 0,00</span>
+                  
+                  <span class="bolsa-sub">0,00%</span>
+                  <span class="badge bolsa-dy-badge">3 meses</span>
+                  
+                </div>
+              </td>
+              <td class="entry-actions-cell" data-label="Ações">
+                <details class="action-menu inv-actions-menu">
+                  <summary class="btn btn-secondary btn-sm" aria-label="Ações de ITUB4">⋯</summary>
+                  <div class="action-menu-panel" role="menu">
+                    <a class="action-menu-item" role="menuitem" href="../../investimentos/movimentos/index.html">Movimentos</a>
+                    
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="adjust-drawer-6c119b9f-3b30-56ee-97e3-0be35a46ea20">Ajustar posição</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="value-drawer-6c119b9f-3b30-56ee-97e3-0be35a46ea20">Atualizar cotação manual</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="edit-asset-drawer-6c119b9f-3b30-56ee-97e3-0be35a46ea20">Editar ativo</button>
+                    
+                  </div>
+                </details>
+              </td>
+            </tr>
+            
+            
+            
+            <tr id="ativo-14271491-fbc7-58ed-907a-eab4b73ffb75">
+              <td data-label="Ativo">
+                
+                <div class="asset-with-logo">
+                  <span class="asset-logo-badge" aria-hidden="true">
+                    
+                    <img src="https://icons.brapi.dev/icons/MXRF11.svg" alt="" loading="lazy" data-bank-logo>
+                    <span class="bank-logo-fallback" hidden>MX</span>
+                    
+                  </span>
+                  <div class="asset-logo-text">
+                    <strong class="bolsa-ticker">MXRF11</strong>
+                    <span class="bolsa-name" title="Maxi Renda FII">Maxi Renda FII</span>
+                    <div>
+                      <span class="badge inv-ticker-chip">FII</span>
+                      
+                    </div>
+                  </div>
+                </div>
+              </td>
+              <td class="amount-cell" data-label="Qtd">500</td>
+              <td class="amount-cell" data-label="Preço médio">R$ 9,90</td>
+              <td class="amount-cell" data-label="Custo">R$ 4.950,00</td>
+              <td data-label="Cotação">
+                
+                  <span>R$ 10,05</span>
+                  <span class="bolsa-sub">29/12/2026 · yfinance</span>
+                
+              </td>
+              <td class="amount-cell" data-label="Valor atual">R$ 5.025,00</td>
+              <td data-label="Resultado" class="amount-cell income-text">
+                <span>↑ +R$ 75,00</span>
+                <span class="bolsa-sub">1,52%</span>
+              </td>
+              <td class="amount-cell" data-label="% carteira">
+                <div class="inv-pct-cell">
+                  <span>4,4%</span>
+                  <div class="inv-pct-bar" aria-hidden="true"><span class="inv-pct-fill" style="width: 4.4%"></span></div>
+                </div>
+              </td>
+              <td class="amount-cell" data-label="DY mês">
+                <div class="bolsa-dy-cell">
+                  
+                  <span>0,00%</span>
+                  
+                  
+                </div>
+              </td>
+              <td class="amount-cell" data-label="Proventos / DY 12m">
+                <div class="bolsa-dy-cell">
+                  <span>R$ 0,00</span>
+                  
+                  <span class="bolsa-sub">0,00%</span>
+                  <span class="badge bolsa-dy-badge">3 meses</span>
+                  
+                </div>
+              </td>
+              <td class="entry-actions-cell" data-label="Ações">
+                <details class="action-menu inv-actions-menu">
+                  <summary class="btn btn-secondary btn-sm" aria-label="Ações de MXRF11">⋯</summary>
+                  <div class="action-menu-panel" role="menu">
+                    <a class="action-menu-item" role="menuitem" href="../../investimentos/movimentos/index.html">Movimentos</a>
+                    
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="adjust-drawer-14271491-fbc7-58ed-907a-eab4b73ffb75">Ajustar posição</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="value-drawer-14271491-fbc7-58ed-907a-eab4b73ffb75">Atualizar cotação manual</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="edit-asset-drawer-14271491-fbc7-58ed-907a-eab4b73ffb75">Editar ativo</button>
+                    
+                  </div>
+                </details>
+              </td>
+            </tr>
+            
+            
+            
+            <tr id="ativo-c1d9861f-5c19-52ce-b399-7c35c0a8c12a">
+              <td data-label="Ativo">
+                
+                <div class="asset-with-logo">
+                  <span class="asset-logo-badge" aria-hidden="true">
+                    
+                    <img src="https://icons.brapi.dev/icons/HGLG11.svg" alt="" loading="lazy" data-bank-logo>
+                    <span class="bank-logo-fallback" hidden>HG</span>
+                    
+                  </span>
+                  <div class="asset-logo-text">
+                    <strong class="bolsa-ticker">HGLG11</strong>
+                    <span class="bolsa-name" title="CSHG Logística FII">CSHG Logística FII</span>
+                    <div>
+                      <span class="badge inv-ticker-chip">FII</span>
+                      
+                    </div>
+                  </div>
+                </div>
+              </td>
+              <td class="amount-cell" data-label="Qtd">30</td>
+              <td class="amount-cell" data-label="Preço médio">R$ 156,00</td>
+              <td class="amount-cell" data-label="Custo">R$ 4.680,00</td>
+              <td data-label="Cotação">
+                
+                  <span>R$ 164,20</span>
+                  <span class="bolsa-sub">29/12/2026 · yfinance</span>
+                
+              </td>
+              <td class="amount-cell" data-label="Valor atual">R$ 4.926,00</td>
+              <td data-label="Resultado" class="amount-cell income-text">
+                <span>↑ +R$ 246,00</span>
+                <span class="bolsa-sub">5,26%</span>
+              </td>
+              <td class="amount-cell" data-label="% carteira">
+                <div class="inv-pct-cell">
+                  <span>4,3%</span>
+                  <div class="inv-pct-bar" aria-hidden="true"><span class="inv-pct-fill" style="width: 4.3%"></span></div>
+                </div>
+              </td>
+              <td class="amount-cell" data-label="DY mês">
+                <div class="bolsa-dy-cell">
+                  
+                  <span>0,00%</span>
+                  
+                  
+                </div>
+              </td>
+              <td class="amount-cell" data-label="Proventos / DY 12m">
+                <div class="bolsa-dy-cell">
+                  <span>R$ 0,00</span>
+                  
+                  <span class="bolsa-sub">0,00%</span>
+                  <span class="badge bolsa-dy-badge">3 meses</span>
+                  
+                </div>
+              </td>
+              <td class="entry-actions-cell" data-label="Ações">
+                <details class="action-menu inv-actions-menu">
+                  <summary class="btn btn-secondary btn-sm" aria-label="Ações de HGLG11">⋯</summary>
+                  <div class="action-menu-panel" role="menu">
+                    <a class="action-menu-item" role="menuitem" href="../../investimentos/movimentos/index.html">Movimentos</a>
+                    
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="adjust-drawer-c1d9861f-5c19-52ce-b399-7c35c0a8c12a">Ajustar posição</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="value-drawer-c1d9861f-5c19-52ce-b399-7c35c0a8c12a">Atualizar cotação manual</button>
+                    <button type="button" class="action-menu-item" role="menuitem" data-drawer-open="edit-asset-drawer-c1d9861f-5c19-52ce-b399-7c35c0a8c12a">Editar ativo</button>
+                    
+                  </div>
+                </details>
+              </td>
+            </tr>
+            
+          </tbody>
+          <tfoot>
+            <tr>
+              <td data-label="Total"><strong>Total</strong></td>
+              <td data-label="Qtd">—</td>
+              <td data-label="Preço médio">—</td>
+              <td class="amount-cell" data-label="Custo"><strong>R$ 28.260,00</strong></td>
+              <td data-label="Cotação">—</td>
+              <td class="amount-cell" data-label="Valor atual"><strong>R$ 30.511,00</strong></td>
+              <td class="amount-cell" data-label="Resultado"><strong>+R$ 2.251,00</strong></td>
+              <td class="amount-cell" data-label="% carteira"><strong>26,9%</strong></td>
+              <td class="amount-cell" data-label="DY mês">
+                <div class="bolsa-dy-cell">
+                  <strong>1,13%</strong>
+                </div>
+              </td>
+              <td class="amount-cell" data-label="Proventos / DY 12m">
+                <div class="bolsa-dy-cell">
+                  <strong>R$ 320,00</strong>
+                  
+                  <span class="bolsa-sub"><strong>1,13%</strong></span>
+                  <span class="badge bolsa-dy-badge">4 meses</span>
+                  
+                </div>
+              </td>
+              <td data-label="Ações">—</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      
+    </section>
+
+    
+      
+      
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="adjust-drawer-75b92730-d166-50f6-a474-da6ed60d6011" hidden></div>
+  <aside id="adjust-drawer-75b92730-d166-50f6-a474-da6ed60d6011" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="adjust-title-75b92730-d166-50f6-a474-da6ed60d6011" hidden>
+    <div class="drawer-header">
+      <h2 id="adjust-title-75b92730-d166-50f6-a474-da6ed60d6011">Ajustar PETR4</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <p class="muted">Informe a quantidade e o preço médio como aparecem na corretora. O sistema ajusta o saldo inicial para fechar com esses números.</p>
+      <div class="inv-modal-current">
+        <p class="eyebrow">Posição atual no sistema</p>
+        
+        <div class="planning-amount-row"><span>Quantidade</span><strong>200</strong></div>
+        <div class="planning-amount-row"><span>Preço médio</span><strong>R$ 37,50</strong></div>
+        <div class="planning-amount-row"><span>Custo total</span><strong>R$ 7.500,00</strong></div>
+        
+      </div>
+      <form id="adjust-form-75b92730-d166-50f6-a474-da6ed60d6011" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form" data-inv-adjust-form data-inv-is-fixed="0">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <label>Carteira
+          <select name="titular_id">
+            
+            <option value="1" >Lucas</option>
+            
+            <option value="2" >Marina</option>
+            
+          </select>
+        </label>
+        
+        <label>Quantidade atual
+          <input type="text" name="quantidade_atual" inputmode="decimal" value="" data-inv-adjust-qty required>
+        </label>
+        <label>Preço médio atual (R$)
+          <input type="text" name="preco_medio_atual" inputmode="decimal" value="" data-inv-adjust-pm required>
+        </label>
+        
+        
+        <p class="inv-adjust-preview" data-inv-adjust-preview>
+          
+            Informe os números atuais para ver a prévia.
+          
+        </p>
+        <div class="inv-modal-actions">
+          <button class="btn btn-secondary" type="submit" name="acao" value="previa">Calcular prévia</button>
+          <button class="btn btn-primary" type="submit" name="acao" value="aplicar">Salvar</button>
+        </div>
+      </form>
+    </div>
+  </aside>
+  
+  
+      
+  
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-asset-drawer-75b92730-d166-50f6-a474-da6ed60d6011" hidden></div>
+  <aside id="edit-asset-drawer-75b92730-d166-50f6-a474-da6ed60d6011" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="edit-asset-title-75b92730-d166-50f6-a474-da6ed60d6011" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-asset-title-75b92730-d166-50f6-a474-da6ed60d6011">Editar PETR4</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <input type="hidden" name="carteira" value="">
+        <label>Nome
+          <input type="text" name="nome" value="Petrobras PN" required>
+        </label>
+        
+        <label>Instituição (opcional)
+          <input type="hidden" name="instituicao_original" value="XP Investimentos">
+          <input type="text" name="instituicao" list="inv-instituicoes" value="XP Investimentos" placeholder="Corretora ou banco">
+          <small class="summary-help">Ao alterar, atualiza a instituição dos movimentos ativos deste ativo.</small>
+        </label>
+        <label>Situação
+          <select name="ativo">
+            <option value="true" selected>Ativo</option>
+            <option value="false" >Inativo</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+    </div>
+  </aside>
+  
+  
+      
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="value-drawer-75b92730-d166-50f6-a474-da6ed60d6011" hidden></div>
+  <aside id="value-drawer-75b92730-d166-50f6-a474-da6ed60d6011" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="value-title-75b92730-d166-50f6-a474-da6ed60d6011" hidden>
+    <div class="drawer-header">
+      <h2 id="value-title-75b92730-d166-50f6-a474-da6ed60d6011">Atualizar cotação manual · PETR4</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <input type="hidden" name="carteira" value="">
+        <input type="hidden" name="ativo_id" value="75b92730-d166-50f6-a474-da6ed60d6011">
+        <label>Preço da cota (R$)
+          <input type="text" name="preco" inputmode="decimal" value="42.10" required>
+          
+          <small class="summary-help">Informe o preço unitário da cota. Em fundos com quantidade 1, equivale ao saldo atual.</small>
+          
+        </label>
+        <label>Data
+          <input type="date" name="data" value="2026-12-29" max="2026-12-29" required>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+      <section class="inv-quote-history" aria-labelledby="quote-history-title-75b92730-d166-50f6-a474-da6ed60d6011">
+        <h3 id="quote-history-title-75b92730-d166-50f6-a474-da6ed60d6011" class="inv-quote-history-title">Histórico de cotações manuais</h3>
+        
+        <p class="muted inv-quote-history-empty">Nenhuma cotação manual registrada.</p>
+        
+      </section>
+    </div>
+  </aside>
+  
+  
+      
+      
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="adjust-drawer-f96a3fc6-e942-569a-92ea-dbd672ab675b" hidden></div>
+  <aside id="adjust-drawer-f96a3fc6-e942-569a-92ea-dbd672ab675b" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="adjust-title-f96a3fc6-e942-569a-92ea-dbd672ab675b" hidden>
+    <div class="drawer-header">
+      <h2 id="adjust-title-f96a3fc6-e942-569a-92ea-dbd672ab675b">Ajustar VALE3</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <p class="muted">Informe a quantidade e o preço médio como aparecem na corretora. O sistema ajusta o saldo inicial para fechar com esses números.</p>
+      <div class="inv-modal-current">
+        <p class="eyebrow">Posição atual no sistema</p>
+        
+        <div class="planning-amount-row"><span>Quantidade</span><strong>100</strong></div>
+        <div class="planning-amount-row"><span>Preço médio</span><strong>R$ 60,00</strong></div>
+        <div class="planning-amount-row"><span>Custo total</span><strong>R$ 6.000,00</strong></div>
+        
+      </div>
+      <form id="adjust-form-f96a3fc6-e942-569a-92ea-dbd672ab675b" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form" data-inv-adjust-form data-inv-is-fixed="0">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <label>Carteira
+          <select name="titular_id">
+            
+            <option value="1" >Lucas</option>
+            
+            <option value="2" >Marina</option>
+            
+          </select>
+        </label>
+        
+        <label>Quantidade atual
+          <input type="text" name="quantidade_atual" inputmode="decimal" value="" data-inv-adjust-qty required>
+        </label>
+        <label>Preço médio atual (R$)
+          <input type="text" name="preco_medio_atual" inputmode="decimal" value="" data-inv-adjust-pm required>
+        </label>
+        
+        
+        <p class="inv-adjust-preview" data-inv-adjust-preview>
+          
+            Informe os números atuais para ver a prévia.
+          
+        </p>
+        <div class="inv-modal-actions">
+          <button class="btn btn-secondary" type="submit" name="acao" value="previa">Calcular prévia</button>
+          <button class="btn btn-primary" type="submit" name="acao" value="aplicar">Salvar</button>
+        </div>
+      </form>
+    </div>
+  </aside>
+  
+  
+      
+  
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-asset-drawer-f96a3fc6-e942-569a-92ea-dbd672ab675b" hidden></div>
+  <aside id="edit-asset-drawer-f96a3fc6-e942-569a-92ea-dbd672ab675b" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="edit-asset-title-f96a3fc6-e942-569a-92ea-dbd672ab675b" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-asset-title-f96a3fc6-e942-569a-92ea-dbd672ab675b">Editar VALE3</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <input type="hidden" name="carteira" value="">
+        <label>Nome
+          <input type="text" name="nome" value="Vale ON" required>
+        </label>
+        
+        <label>Instituição (opcional)
+          <input type="hidden" name="instituicao_original" value="XP Investimentos">
+          <input type="text" name="instituicao" list="inv-instituicoes" value="XP Investimentos" placeholder="Corretora ou banco">
+          <small class="summary-help">Ao alterar, atualiza a instituição dos movimentos ativos deste ativo.</small>
+        </label>
+        <label>Situação
+          <select name="ativo">
+            <option value="true" selected>Ativo</option>
+            <option value="false" >Inativo</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+    </div>
+  </aside>
+  
+  
+      
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="value-drawer-f96a3fc6-e942-569a-92ea-dbd672ab675b" hidden></div>
+  <aside id="value-drawer-f96a3fc6-e942-569a-92ea-dbd672ab675b" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="value-title-f96a3fc6-e942-569a-92ea-dbd672ab675b" hidden>
+    <div class="drawer-header">
+      <h2 id="value-title-f96a3fc6-e942-569a-92ea-dbd672ab675b">Atualizar cotação manual · VALE3</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <input type="hidden" name="carteira" value="">
+        <input type="hidden" name="ativo_id" value="f96a3fc6-e942-569a-92ea-dbd672ab675b">
+        <label>Preço da cota (R$)
+          <input type="text" name="preco" inputmode="decimal" value="63.80" required>
+          
+          <small class="summary-help">Informe o preço unitário da cota. Em fundos com quantidade 1, equivale ao saldo atual.</small>
+          
+        </label>
+        <label>Data
+          <input type="date" name="data" value="2026-12-29" max="2026-12-29" required>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+      <section class="inv-quote-history" aria-labelledby="quote-history-title-f96a3fc6-e942-569a-92ea-dbd672ab675b">
+        <h3 id="quote-history-title-f96a3fc6-e942-569a-92ea-dbd672ab675b" class="inv-quote-history-title">Histórico de cotações manuais</h3>
+        
+        <p class="muted inv-quote-history-empty">Nenhuma cotação manual registrada.</p>
+        
+      </section>
+    </div>
+  </aside>
+  
+  
+      
+      
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="adjust-drawer-6c119b9f-3b30-56ee-97e3-0be35a46ea20" hidden></div>
+  <aside id="adjust-drawer-6c119b9f-3b30-56ee-97e3-0be35a46ea20" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="adjust-title-6c119b9f-3b30-56ee-97e3-0be35a46ea20" hidden>
+    <div class="drawer-header">
+      <h2 id="adjust-title-6c119b9f-3b30-56ee-97e3-0be35a46ea20">Ajustar ITUB4</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <p class="muted">Informe a quantidade e o preço médio como aparecem na corretora. O sistema ajusta o saldo inicial para fechar com esses números.</p>
+      <div class="inv-modal-current">
+        <p class="eyebrow">Posição atual no sistema</p>
+        
+        <div class="planning-amount-row"><span>Quantidade</span><strong>150</strong></div>
+        <div class="planning-amount-row"><span>Preço médio</span><strong>R$ 34,20</strong></div>
+        <div class="planning-amount-row"><span>Custo total</span><strong>R$ 5.130,00</strong></div>
+        
+      </div>
+      <form id="adjust-form-6c119b9f-3b30-56ee-97e3-0be35a46ea20" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form" data-inv-adjust-form data-inv-is-fixed="0">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <label>Carteira
+          <select name="titular_id">
+            
+            <option value="1" >Lucas</option>
+            
+            <option value="2" >Marina</option>
+            
+          </select>
+        </label>
+        
+        <label>Quantidade atual
+          <input type="text" name="quantidade_atual" inputmode="decimal" value="" data-inv-adjust-qty required>
+        </label>
+        <label>Preço médio atual (R$)
+          <input type="text" name="preco_medio_atual" inputmode="decimal" value="" data-inv-adjust-pm required>
+        </label>
+        
+        
+        <p class="inv-adjust-preview" data-inv-adjust-preview>
+          
+            Informe os números atuais para ver a prévia.
+          
+        </p>
+        <div class="inv-modal-actions">
+          <button class="btn btn-secondary" type="submit" name="acao" value="previa">Calcular prévia</button>
+          <button class="btn btn-primary" type="submit" name="acao" value="aplicar">Salvar</button>
+        </div>
+      </form>
+    </div>
+  </aside>
+  
+  
+      
+  
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-asset-drawer-6c119b9f-3b30-56ee-97e3-0be35a46ea20" hidden></div>
+  <aside id="edit-asset-drawer-6c119b9f-3b30-56ee-97e3-0be35a46ea20" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="edit-asset-title-6c119b9f-3b30-56ee-97e3-0be35a46ea20" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-asset-title-6c119b9f-3b30-56ee-97e3-0be35a46ea20">Editar ITUB4</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <input type="hidden" name="carteira" value="">
+        <label>Nome
+          <input type="text" name="nome" value="Itaú Unibanco PN" required>
+        </label>
+        
+        <label>Instituição (opcional)
+          <input type="hidden" name="instituicao_original" value="XP Investimentos">
+          <input type="text" name="instituicao" list="inv-instituicoes" value="XP Investimentos" placeholder="Corretora ou banco">
+          <small class="summary-help">Ao alterar, atualiza a instituição dos movimentos ativos deste ativo.</small>
+        </label>
+        <label>Situação
+          <select name="ativo">
+            <option value="true" selected>Ativo</option>
+            <option value="false" >Inativo</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+    </div>
+  </aside>
+  
+  
+      
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="value-drawer-6c119b9f-3b30-56ee-97e3-0be35a46ea20" hidden></div>
+  <aside id="value-drawer-6c119b9f-3b30-56ee-97e3-0be35a46ea20" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="value-title-6c119b9f-3b30-56ee-97e3-0be35a46ea20" hidden>
+    <div class="drawer-header">
+      <h2 id="value-title-6c119b9f-3b30-56ee-97e3-0be35a46ea20">Atualizar cotação manual · ITUB4</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <input type="hidden" name="carteira" value="">
+        <input type="hidden" name="ativo_id" value="6c119b9f-3b30-56ee-97e3-0be35a46ea20">
+        <label>Preço da cota (R$)
+          <input type="text" name="preco" inputmode="decimal" value="38.40" required>
+          
+          <small class="summary-help">Informe o preço unitário da cota. Em fundos com quantidade 1, equivale ao saldo atual.</small>
+          
+        </label>
+        <label>Data
+          <input type="date" name="data" value="2026-12-29" max="2026-12-29" required>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+      <section class="inv-quote-history" aria-labelledby="quote-history-title-6c119b9f-3b30-56ee-97e3-0be35a46ea20">
+        <h3 id="quote-history-title-6c119b9f-3b30-56ee-97e3-0be35a46ea20" class="inv-quote-history-title">Histórico de cotações manuais</h3>
+        
+        <p class="muted inv-quote-history-empty">Nenhuma cotação manual registrada.</p>
+        
+      </section>
+    </div>
+  </aside>
+  
+  
+      
+      
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="adjust-drawer-14271491-fbc7-58ed-907a-eab4b73ffb75" hidden></div>
+  <aside id="adjust-drawer-14271491-fbc7-58ed-907a-eab4b73ffb75" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="adjust-title-14271491-fbc7-58ed-907a-eab4b73ffb75" hidden>
+    <div class="drawer-header">
+      <h2 id="adjust-title-14271491-fbc7-58ed-907a-eab4b73ffb75">Ajustar MXRF11</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <p class="muted">Informe a quantidade e o preço médio como aparecem na corretora. O sistema ajusta o saldo inicial para fechar com esses números.</p>
+      <div class="inv-modal-current">
+        <p class="eyebrow">Posição atual no sistema</p>
+        
+        <div class="planning-amount-row"><span>Quantidade</span><strong>500</strong></div>
+        <div class="planning-amount-row"><span>Preço médio</span><strong>R$ 9,90</strong></div>
+        <div class="planning-amount-row"><span>Custo total</span><strong>R$ 4.950,00</strong></div>
+        
+      </div>
+      <form id="adjust-form-14271491-fbc7-58ed-907a-eab4b73ffb75" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form" data-inv-adjust-form data-inv-is-fixed="0">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <label>Carteira
+          <select name="titular_id">
+            
+            <option value="1" >Lucas</option>
+            
+            <option value="2" >Marina</option>
+            
+          </select>
+        </label>
+        
+        <label>Quantidade atual
+          <input type="text" name="quantidade_atual" inputmode="decimal" value="" data-inv-adjust-qty required>
+        </label>
+        <label>Preço médio atual (R$)
+          <input type="text" name="preco_medio_atual" inputmode="decimal" value="" data-inv-adjust-pm required>
+        </label>
+        
+        
+        <p class="inv-adjust-preview" data-inv-adjust-preview>
+          
+            Informe os números atuais para ver a prévia.
+          
+        </p>
+        <div class="inv-modal-actions">
+          <button class="btn btn-secondary" type="submit" name="acao" value="previa">Calcular prévia</button>
+          <button class="btn btn-primary" type="submit" name="acao" value="aplicar">Salvar</button>
+        </div>
+      </form>
+    </div>
+  </aside>
+  
+  
+      
+  
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-asset-drawer-14271491-fbc7-58ed-907a-eab4b73ffb75" hidden></div>
+  <aside id="edit-asset-drawer-14271491-fbc7-58ed-907a-eab4b73ffb75" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="edit-asset-title-14271491-fbc7-58ed-907a-eab4b73ffb75" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-asset-title-14271491-fbc7-58ed-907a-eab4b73ffb75">Editar MXRF11</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <input type="hidden" name="carteira" value="">
+        <label>Nome
+          <input type="text" name="nome" value="Maxi Renda FII" required>
+        </label>
+        
+        <label>Instituição (opcional)
+          <input type="hidden" name="instituicao_original" value="XP Investimentos">
+          <input type="text" name="instituicao" list="inv-instituicoes" value="XP Investimentos" placeholder="Corretora ou banco">
+          <small class="summary-help">Ao alterar, atualiza a instituição dos movimentos ativos deste ativo.</small>
+        </label>
+        <label>Situação
+          <select name="ativo">
+            <option value="true" selected>Ativo</option>
+            <option value="false" >Inativo</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+    </div>
+  </aside>
+  
+  
+      
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="value-drawer-14271491-fbc7-58ed-907a-eab4b73ffb75" hidden></div>
+  <aside id="value-drawer-14271491-fbc7-58ed-907a-eab4b73ffb75" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="value-title-14271491-fbc7-58ed-907a-eab4b73ffb75" hidden>
+    <div class="drawer-header">
+      <h2 id="value-title-14271491-fbc7-58ed-907a-eab4b73ffb75">Atualizar cotação manual · MXRF11</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <input type="hidden" name="carteira" value="">
+        <input type="hidden" name="ativo_id" value="14271491-fbc7-58ed-907a-eab4b73ffb75">
+        <label>Preço da cota (R$)
+          <input type="text" name="preco" inputmode="decimal" value="10.05" required>
+          
+          <small class="summary-help">Informe o preço unitário da cota. Em fundos com quantidade 1, equivale ao saldo atual.</small>
+          
+        </label>
+        <label>Data
+          <input type="date" name="data" value="2026-12-29" max="2026-12-29" required>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+      <section class="inv-quote-history" aria-labelledby="quote-history-title-14271491-fbc7-58ed-907a-eab4b73ffb75">
+        <h3 id="quote-history-title-14271491-fbc7-58ed-907a-eab4b73ffb75" class="inv-quote-history-title">Histórico de cotações manuais</h3>
+        
+        <p class="muted inv-quote-history-empty">Nenhuma cotação manual registrada.</p>
+        
+      </section>
+    </div>
+  </aside>
+  
+  
+      
+      
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="adjust-drawer-c1d9861f-5c19-52ce-b399-7c35c0a8c12a" hidden></div>
+  <aside id="adjust-drawer-c1d9861f-5c19-52ce-b399-7c35c0a8c12a" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="adjust-title-c1d9861f-5c19-52ce-b399-7c35c0a8c12a" hidden>
+    <div class="drawer-header">
+      <h2 id="adjust-title-c1d9861f-5c19-52ce-b399-7c35c0a8c12a">Ajustar HGLG11</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <p class="muted">Informe a quantidade e o preço médio como aparecem na corretora. O sistema ajusta o saldo inicial para fechar com esses números.</p>
+      <div class="inv-modal-current">
+        <p class="eyebrow">Posição atual no sistema</p>
+        
+        <div class="planning-amount-row"><span>Quantidade</span><strong>30</strong></div>
+        <div class="planning-amount-row"><span>Preço médio</span><strong>R$ 156,00</strong></div>
+        <div class="planning-amount-row"><span>Custo total</span><strong>R$ 4.680,00</strong></div>
+        
+      </div>
+      <form id="adjust-form-c1d9861f-5c19-52ce-b399-7c35c0a8c12a" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form" data-inv-adjust-form data-inv-is-fixed="0">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <label>Carteira
+          <select name="titular_id">
+            
+            <option value="1" >Lucas</option>
+            
+            <option value="2" >Marina</option>
+            
+          </select>
+        </label>
+        
+        <label>Quantidade atual
+          <input type="text" name="quantidade_atual" inputmode="decimal" value="" data-inv-adjust-qty required>
+        </label>
+        <label>Preço médio atual (R$)
+          <input type="text" name="preco_medio_atual" inputmode="decimal" value="" data-inv-adjust-pm required>
+        </label>
+        
+        
+        <p class="inv-adjust-preview" data-inv-adjust-preview>
+          
+            Informe os números atuais para ver a prévia.
+          
+        </p>
+        <div class="inv-modal-actions">
+          <button class="btn btn-secondary" type="submit" name="acao" value="previa">Calcular prévia</button>
+          <button class="btn btn-primary" type="submit" name="acao" value="aplicar">Salvar</button>
+        </div>
+      </form>
+    </div>
+  </aside>
+  
+  
+      
+  
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-asset-drawer-c1d9861f-5c19-52ce-b399-7c35c0a8c12a" hidden></div>
+  <aside id="edit-asset-drawer-c1d9861f-5c19-52ce-b399-7c35c0a8c12a" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="edit-asset-title-c1d9861f-5c19-52ce-b399-7c35c0a8c12a" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-asset-title-c1d9861f-5c19-52ce-b399-7c35c0a8c12a">Editar HGLG11</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <input type="hidden" name="carteira" value="">
+        <label>Nome
+          <input type="text" name="nome" value="CSHG Logística FII" required>
+        </label>
+        
+        <label>Instituição (opcional)
+          <input type="hidden" name="instituicao_original" value="XP Investimentos">
+          <input type="text" name="instituicao" list="inv-instituicoes" value="XP Investimentos" placeholder="Corretora ou banco">
+          <small class="summary-help">Ao alterar, atualiza a instituição dos movimentos ativos deste ativo.</small>
+        </label>
+        <label>Situação
+          <select name="ativo">
+            <option value="true" selected>Ativo</option>
+            <option value="false" >Inativo</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+    </div>
+  </aside>
+  
+  
+      
+  
+  
+  
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="value-drawer-c1d9861f-5c19-52ce-b399-7c35c0a8c12a" hidden></div>
+  <aside id="value-drawer-c1d9861f-5c19-52ce-b399-7c35c0a8c12a" class="drawer drawer-wide" role="dialog" aria-modal="true" aria-labelledby="value-title-c1d9861f-5c19-52ce-b399-7c35c0a8c12a" hidden>
+    <div class="drawer-header">
+      <h2 id="value-title-c1d9861f-5c19-52ce-b399-7c35c0a8c12a">Atualizar cotação manual · HGLG11</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
+        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="origem_aba" value="bolsa">
+        <input type="hidden" name="carteira" value="">
+        <input type="hidden" name="ativo_id" value="c1d9861f-5c19-52ce-b399-7c35c0a8c12a">
+        <label>Preço da cota (R$)
+          <input type="text" name="preco" inputmode="decimal" value="164.20" required>
+          
+          <small class="summary-help">Informe o preço unitário da cota. Em fundos com quantidade 1, equivale ao saldo atual.</small>
+          
+        </label>
+        <label>Data
+          <input type="date" name="data" value="2026-12-29" max="2026-12-29" required>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar</button>
+      </form>
+      <section class="inv-quote-history" aria-labelledby="quote-history-title-c1d9861f-5c19-52ce-b399-7c35c0a8c12a">
+        <h3 id="quote-history-title-c1d9861f-5c19-52ce-b399-7c35c0a8c12a" class="inv-quote-history-title">Histórico de cotações manuais</h3>
+        
+        <p class="muted inv-quote-history-empty">Nenhuma cotação manual registrada.</p>
+        
+      </section>
+    </div>
+  </aside>
+  
+  
+      
+    
+
+    
+
+  
+  
+</main>
+
+
+      </div>
+      <footer class="site-footer">
+        <span>Anotei · Controle financeiro da família</span>
+        <span>Vitrine Demonstrativa</span>
+        <span>© 2026</span>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1">Fale conosco</a>
+      </footer>
+    </div>
+  </div>
+  
+  <script src="../../static/theme.js" defer></script>
+  <script src="../../static/nav.js" defer></script>
+  <script src="../../static/investments.js" defer></script>
+
+<script src="../../static/showcase_mode.js" defer></script>
+</body>
+</html>

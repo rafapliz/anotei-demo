@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0c182d">
+  <title>Contas e Meios · Anotei</title>
+  <link rel="icon" href="../../static/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../static/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../static/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="#vitrine-manifest">
+  <link rel="stylesheet" href="../../static/app.css">
+  
+</head>
+<body>
+  
+  <div class="app-shell" data-app-shell>
+    
+
+
+
+
+
+
+
+
+
+
+<aside id="sidebar" class="sidebar" aria-label="Menu lateral" data-sidebar>
+  <div class="sidebar-brand">
+    <a class="sidebar-brand-mark" href="../../index.html" aria-label="Ir para o início">
+      <svg class="icon icon-lg" aria-hidden="true"><use href="../../static/icons.svg#icon-logo"></use></svg>
+    </a>
+    <a class="sidebar-brand-text" href="../../index.html">
+      <span class="sidebar-brand-name">Anotei</span>
+      <span class="sidebar-brand-sub">Controle financeiro da família</span>
+    </a>
+    <button
+      type="button"
+      id="sidebar-close"
+      class="sidebar-close"
+      aria-label="Fechar menu"
+      data-sidebar-close
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+    </button>
+  </div>
+
+  <nav id="main-nav" class="main-nav" aria-label="Navegação principal" data-main-nav>
+    <a class="main-nav-link" href="../../index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-home"></use></svg>
+      <span class="main-nav-label">Início</span>
+    </a>
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-wallet"></use></svg>
+        <span class="main-nav-label">Financeiro</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="../../index.html" >Painel</a>
+        <a href="../../financeiro/lancamentos/index.html" >Lançamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Parcelas</a>
+        <a href="../../financeiro/faturas/index.html" >Faturas</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Comparativo</a>
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="../../planejamento/index.html" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-target"></use></svg>
+      <span class="main-nav-label">Planejamento</span>
+    </a>
+    
+
+
+    
+    <details class="main-nav-group" >
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-trending-up"></use></svg>
+        <span class="main-nav-label">Investimentos</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        
+        <a href="../../investimentos/resumo/index.html" >Resumo</a>
+        <a href="../../investimentos/bolsa/index.html" >Bolsa</a>
+        <a href="../../investimentos/cripto/index.html" >Criptomoedas</a>
+        <a href="../../investimentos/renda-fixa/index.html" >Renda fixa e Tesouro</a>
+        <a href="../../investimentos/previdencia/index.html" >Previdência</a>
+        <a href="../../investimentos/conta-remunerada/index.html" >Conta remunerada</a>
+        <a href="../../investimentos/movimentos/index.html" >Movimentos</a>
+        <a href="../../investimentos/proventos/index.html" >Proventos</a>
+        
+        
+        <a href="../../investimentos/mercado/index.html" >Radar de Mercado</a>
+        
+      </div>
+    </details>
+    
+
+    
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-sparkles"></use></svg>
+      <span class="main-nav-label">Assistente IA</span>
+    </a>
+    
+
+    
+    <details class="main-nav-group is-active" open>
+      <summary class="main-nav-trigger">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-settings"></use></svg>
+        <span class="main-nav-label">Administração</span>
+        <svg class="main-nav-chevron" aria-hidden="true"><use href="../../static/icons.svg#icon-chevron-down"></use></svg>
+      </summary>
+      <div class="main-nav-dropdown">
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Cartões</a>
+        <a href="../../admin/contas/index.html" aria-current="page">Contas e Meios</a>
+        <a href="../../admin/usuarios/index.html" >Usuários e Permissões</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Fechamentos</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Notificações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Importar</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Histórico de importações</a>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1" >Lançamentos</a>
+      </div>
+    </details>
+    
+
+    <a class="main-nav-link" href="#vitrine-desabilitado" data-showcase-disabled="1" >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-user"></use></svg>
+      <span class="main-nav-label">Meu perfil</span>
+    </a>
+  </nav>
+
+  
+
+  
+  <div class="sidebar-footer">
+    <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-clock"></use></svg>
+    <div>
+      <span>Última atualização</span>
+      <strong>29/12/2026 16:27</strong>
+    </div>
+  </div>
+  
+</aside>
+    <div class="shell-backdrop" data-sidebar-backdrop hidden></div>
+    <div class="shell-content">
+      
+
+
+
+<header class="topbar">
+  <div class="topbar-left">
+    <button
+      type="button"
+      id="nav-toggle"
+      class="nav-toggle-button"
+      aria-controls="sidebar"
+      aria-expanded="false"
+      aria-label="Menu de navegação"
+      data-nav-toggle
+    >
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-menu"></use></svg>
+    </button>
+    <div class="topbar-greeting">
+      <a class="profile-avatar" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Abrir meu perfil">
+        <span>L</span>
+        <img src="" hidden data-showcase-avatar-stripped="1" alt="" data-profile-photo>
+      </a>
+      <div class="topbar-greeting-text">
+        <p class="topbar-greeting-title">Olá, Lucas!</p>
+        <p class="topbar-greeting-sub">Veja um resumo da sua vida financeira.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="topbar-actions">
+    
+
+    <details
+      id="notification-menu"
+      class="notification-menu"
+      data-notification-menu
+      data-csrf-token="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI"
+    >
+      <summary class="icon-button notification-toggle" aria-label="Notificações">
+        <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-bell"></use></svg>
+        <span class="notification-badge" data-notification-count hidden></span>
+      </summary>
+      <section class="notification-panel" aria-label="Notificações recentes">
+        <header class="notification-panel-header">
+          <h2>Notificações</h2>
+          <button type="button" class="text-button" data-mark-all-read>
+            Marcar todas como lidas
+          </button>
+        </header>
+        <p class="notification-list-status" data-notification-status role="status">
+          Abra para carregar as notificações.
+        </p>
+        <ul class="notification-list" data-notification-list></ul>
+      </section>
+    </details>
+
+    <button class="icon-button theme-toggle" type="button" aria-label="Alternar tema" title="Alternar tema">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-moon"></use></svg>
+    </button>
+
+    <a class="icon-button" href="#vitrine-desabilitado" data-showcase-disabled="1" aria-label="Sair" title="Sair">
+      <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-log-out"></use></svg>
+    </a>
+  </div>
+</header>
+      <div class="shell-main">
+        
+<main class="page-container">
+  <section class="page-header-row">
+    <div class="page-header-identity">
+      <div class="page-header-icon" aria-hidden="true">
+        <svg class="icon icon-lg"><use href="../../static/icons.svg#icon-wallet"></use></svg>
+      </div>
+      <div>
+        <h1 class="page-header-title">Contas e Meios de pagamento</h1>
+        <p class="page-header-sub">Cadastre, edite e ative/inative contas bancárias, carteiras e meios de pagamento.</p>
+      </div>
+    </div>
+    <div class="page-header-actions">
+      <button type="button" class="btn btn-primary" data-drawer-open="new-account-drawer">＋ Nova conta</button>
+      <button type="button" class="btn btn-secondary" data-drawer-open="new-payment-drawer">＋ Novo meio</button>
+      <a class="btn btn-secondary" href="#vitrine-desabilitado" data-showcase-disabled="1">Gerenciar cartões</a>
+    </div>
+  </section>
+
+  
+  
+
+  <section class="card inv-card-table">
+    <div class="inv-card-table-head">
+      <h2>Contas (4)</h2>
+    </div>
+    
+    <div class="table-scroll">
+      <table class="data-table responsive-table">
+        <thead>
+          <tr>
+            <th>Conta</th>
+            <th>Titular</th>
+            <th>Tipo</th>
+            <th>Status</th>
+            <th class="entry-actions-col">Ações</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+          
+          <tr>
+            <td data-label="Conta">
+              <div class="asset-with-logo">
+                <span class="bank-logo-badge bank-logo-sm" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Nu%20Pagamentos%20S.A/nubank-logo-fundo-roxo2021.svg" alt="" loading="lazy" data-bank-logo>
+                  <span class="bank-logo-fallback" hidden>NU</span>
+                  
+                </span>
+                <strong>Nubank Lucas</strong>
+              </div>
+            </td>
+            <td data-label="Titular">Lucas</td>
+            <td data-label="Tipo">Banco</td>
+            <td data-label="Status">
+              
+              <span class="planning-badge good">Ativa</span>
+              
+            </td>
+            <td class="entry-actions-cell" data-label="Ações">
+              <button type="button" class="btn btn-secondary btn-sm" data-drawer-open="edit-account-drawer-1">Editar</button>
+            </td>
+          </tr>
+          
+          
+          <tr>
+            <td data-label="Conta">
+              <div class="asset-with-logo">
+                <span class="bank-logo-badge bank-logo-sm" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Ita%C3%BA%20Unibanco%20S.A/itau.svg" alt="" loading="lazy" data-bank-logo>
+                  <span class="bank-logo-fallback" hidden>IT</span>
+                  
+                </span>
+                <strong>Itaú Lucas</strong>
+              </div>
+            </td>
+            <td data-label="Titular">Lucas</td>
+            <td data-label="Tipo">Banco</td>
+            <td data-label="Status">
+              
+              <span class="planning-badge good">Ativa</span>
+              
+            </td>
+            <td class="entry-actions-cell" data-label="Ações">
+              <button type="button" class="btn btn-secondary btn-sm" data-drawer-open="edit-account-drawer-2">Editar</button>
+            </td>
+          </tr>
+          
+          
+          <tr>
+            <td data-label="Conta">
+              <div class="asset-with-logo">
+                <span class="bank-logo-badge bank-logo-sm" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/XP%20Investimentos/xp-investimentos-logo.svg" alt="" loading="lazy" data-bank-logo data-fallback-url="/static/bancos/xp.png">
+                  <span class="bank-logo-fallback" hidden>XP</span>
+                  
+                </span>
+                <strong>XP Investimentos</strong>
+              </div>
+            </td>
+            <td data-label="Titular">Lucas</td>
+            <td data-label="Tipo">Banco</td>
+            <td data-label="Status">
+              
+              <span class="planning-badge good">Ativa</span>
+              
+            </td>
+            <td class="entry-actions-cell" data-label="Ações">
+              <button type="button" class="btn btn-secondary btn-sm" data-drawer-open="edit-account-drawer-3">Editar</button>
+            </td>
+          </tr>
+          
+          
+          <tr>
+            <td data-label="Conta">
+              <div class="asset-with-logo">
+                <span class="bank-logo-badge bank-logo-sm" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Bradesco%20S.A/bradesco.svg" alt="" loading="lazy" data-bank-logo data-fallback-url="/static/bancos/bradesco.png">
+                  <span class="bank-logo-fallback" hidden>B</span>
+                  
+                </span>
+                <strong>Bradesco Marina</strong>
+              </div>
+            </td>
+            <td data-label="Titular">Marina</td>
+            <td data-label="Tipo">Banco</td>
+            <td data-label="Status">
+              
+              <span class="planning-badge good">Ativa</span>
+              
+            </td>
+            <td class="entry-actions-cell" data-label="Ações">
+              <button type="button" class="btn btn-secondary btn-sm" data-drawer-open="edit-account-drawer-4">Editar</button>
+            </td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+    
+  </section>
+
+  <section class="card inv-card-table">
+    <div class="inv-card-table-head">
+      <h2>Meios de pagamento (5)</h2>
+    </div>
+    
+    <div class="table-scroll">
+      <table class="data-table responsive-table">
+        <thead>
+          <tr>
+            <th>Meio</th>
+            <th>Conta vinculada</th>
+            <th>Titular</th>
+            <th>Tipo</th>
+            <th>Status</th>
+            <th class="entry-actions-col">Ações</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+          
+          <tr>
+            <td data-label="Meio">
+              <div class="asset-with-logo">
+                <span class="bank-logo-badge bank-logo-sm" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Nu%20Pagamentos%20S.A/nubank-logo-fundo-roxo2021.svg" alt="" loading="lazy" data-bank-logo>
+                  <span class="bank-logo-fallback" hidden>NU</span>
+                  
+                </span>
+                <strong>Crédito Nubank</strong>
+              </div>
+            </td>
+            <td data-label="Conta vinculada">Nubank Lucas</td>
+            <td data-label="Titular">Lucas</td>
+            <td data-label="Tipo">Crédito</td>
+            <td data-label="Status">
+              
+              <span class="planning-badge good">Ativo</span>
+              
+            </td>
+            <td class="entry-actions-cell" data-label="Ações">
+              <button type="button" class="btn btn-secondary btn-sm" data-drawer-open="edit-payment-drawer-1">Editar</button>
+            </td>
+          </tr>
+          
+          
+          <tr>
+            <td data-label="Meio">
+              <div class="asset-with-logo">
+                <span class="bank-logo-badge bank-logo-sm" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Ita%C3%BA%20Unibanco%20S.A/itau.svg" alt="" loading="lazy" data-bank-logo>
+                  <span class="bank-logo-fallback" hidden>IT</span>
+                  
+                </span>
+                <strong>Crédito Itaú</strong>
+              </div>
+            </td>
+            <td data-label="Conta vinculada">Itaú Lucas</td>
+            <td data-label="Titular">Lucas</td>
+            <td data-label="Tipo">Crédito</td>
+            <td data-label="Status">
+              
+              <span class="planning-badge good">Ativo</span>
+              
+            </td>
+            <td class="entry-actions-cell" data-label="Ações">
+              <button type="button" class="btn btn-secondary btn-sm" data-drawer-open="edit-payment-drawer-2">Editar</button>
+            </td>
+          </tr>
+          
+          
+          <tr>
+            <td data-label="Meio">
+              <div class="asset-with-logo">
+                <span class="bank-logo-badge bank-logo-sm" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/XP%20Investimentos/xp-investimentos-logo.svg" alt="" loading="lazy" data-bank-logo data-fallback-url="/static/bancos/xp.png">
+                  <span class="bank-logo-fallback" hidden>XP</span>
+                  
+                </span>
+                <strong>Crédito XP</strong>
+              </div>
+            </td>
+            <td data-label="Conta vinculada">XP Investimentos</td>
+            <td data-label="Titular">Lucas</td>
+            <td data-label="Tipo">Crédito</td>
+            <td data-label="Status">
+              
+              <span class="planning-badge good">Ativo</span>
+              
+            </td>
+            <td class="entry-actions-cell" data-label="Ações">
+              <button type="button" class="btn btn-secondary btn-sm" data-drawer-open="edit-payment-drawer-3">Editar</button>
+            </td>
+          </tr>
+          
+          
+          <tr>
+            <td data-label="Meio">
+              <div class="asset-with-logo">
+                <span class="bank-logo-badge bank-logo-sm" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Bradesco%20S.A/bradesco.svg" alt="" loading="lazy" data-bank-logo data-fallback-url="/static/bancos/bradesco.png">
+                  <span class="bank-logo-fallback" hidden>B</span>
+                  
+                </span>
+                <strong>Crédito Bradesco</strong>
+              </div>
+            </td>
+            <td data-label="Conta vinculada">Bradesco Marina</td>
+            <td data-label="Titular">Marina</td>
+            <td data-label="Tipo">Crédito</td>
+            <td data-label="Status">
+              
+              <span class="planning-badge good">Ativo</span>
+              
+            </td>
+            <td class="entry-actions-cell" data-label="Ações">
+              <button type="button" class="btn btn-secondary btn-sm" data-drawer-open="edit-payment-drawer-4">Editar</button>
+            </td>
+          </tr>
+          
+          
+          <tr>
+            <td data-label="Meio">
+              <div class="asset-with-logo">
+                <span class="bank-logo-badge bank-logo-sm" aria-hidden="true">
+                  
+                  <img src="https://cdn.jsdelivr.net/gh/Tgentil/Bancos-em-SVG@main/Nu%20Pagamentos%20S.A/nubank-logo-fundo-roxo2021.svg" alt="" loading="lazy" data-bank-logo>
+                  <span class="bank-logo-fallback" hidden>NU</span>
+                  
+                </span>
+                <strong>PIX Nubank</strong>
+              </div>
+            </td>
+            <td data-label="Conta vinculada">Nubank Lucas</td>
+            <td data-label="Titular">Lucas</td>
+            <td data-label="Tipo">PIX</td>
+            <td data-label="Status">
+              
+              <span class="planning-badge good">Ativo</span>
+              
+            </td>
+            <td class="entry-actions-cell" data-label="Ações">
+              <button type="button" class="btn btn-secondary btn-sm" data-drawer-open="edit-payment-drawer-5">Editar</button>
+            </td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+    
+  </section>
+
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="new-account-drawer" hidden></div>
+  <aside id="new-account-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="new-account-title" hidden>
+    <div class="drawer-header">
+      <h2 id="new-account-title">Nova conta</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+      <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+      <label>Nome da conta
+        <input type="text" name="nome" maxlength="100" placeholder="Ex.: Nubank" required>
+      </label>
+      <label>Titular
+        <select name="usuario_id" required>
+          
+          <option value="1">Lucas</option>
+          
+          <option value="2">Marina</option>
+          
+        </select>
+      </label>
+      <label>Tipo
+        <select name="tipo" required>
+          <option value="banco">Banco</option>
+          <option value="carteira_digital">Carteira digital</option>
+          <option value="dinheiro">Dinheiro</option>
+        </select>
+      </label>
+      <label class="inline-checkbox">
+        <input type="checkbox" name="ativa" value="1" checked>
+        <span>Conta ativa</span>
+      </label>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+        <button type="submit" class="btn btn-primary">Salvar conta</button>
+      </div>
+    </form>
+  </aside>
+
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="new-payment-drawer" hidden></div>
+  <aside id="new-payment-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="new-payment-title" hidden>
+    <div class="drawer-header">
+      <h2 id="new-payment-title">Novo meio de pagamento</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+      <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+      <label>Nome do meio
+        <input type="text" name="nome" maxlength="100" placeholder="Ex.: Crédito Nubank" required>
+      </label>
+      <label>Conta vinculada
+        <select name="conta_id" required>
+          
+          <option value="1">Nubank Lucas (Lucas)</option>
+          
+          <option value="2">Itaú Lucas (Lucas)</option>
+          
+          <option value="3">XP Investimentos (Lucas)</option>
+          
+          <option value="4">Bradesco Marina (Marina)</option>
+          
+        </select>
+      </label>
+      <label>Tipo
+        <select name="tipo" required>
+          <option value="credito">Crédito</option>
+          <option value="pix">PIX</option>
+          <option value="debito">Débito</option>
+          <option value="dinheiro">Dinheiro</option>
+        </select>
+      </label>
+      <label class="inline-checkbox">
+        <input type="checkbox" name="ativo" value="1" checked>
+        <span>Meio ativo</span>
+      </label>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+        <button type="submit" class="btn btn-primary">Salvar meio</button>
+      </div>
+    </form>
+  </aside>
+
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-account-drawer-1" hidden></div>
+  <aside id="edit-account-drawer-1" class="drawer" role="dialog" aria-modal="true" aria-labelledby="edit-account-title-1" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-account-title-1">Editar · Nubank Lucas</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+      <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+      <label>Nome da conta
+        <input type="text" name="nome" maxlength="100" value="Nubank Lucas" required>
+      </label>
+      <label>Titular
+        <select name="usuario_id" required>
+          
+          <option value="1" selected>Lucas</option>
+          
+          <option value="2" >Marina</option>
+          
+        </select>
+      </label>
+      <label>Tipo
+        <select name="tipo" required>
+          <option value="banco" selected>Banco</option>
+          <option value="carteira_digital" >Carteira digital</option>
+          <option value="dinheiro" >Dinheiro</option>
+        </select>
+      </label>
+      <label class="inline-checkbox">
+        <input type="checkbox" name="ativa" value="1" checked>
+        <span>Conta ativa</span>
+      </label>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+        <button type="submit" class="btn btn-primary">Salvar alterações</button>
+      </div>
+    </form>
+  </aside>
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-account-drawer-2" hidden></div>
+  <aside id="edit-account-drawer-2" class="drawer" role="dialog" aria-modal="true" aria-labelledby="edit-account-title-2" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-account-title-2">Editar · Itaú Lucas</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+      <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+      <label>Nome da conta
+        <input type="text" name="nome" maxlength="100" value="Itaú Lucas" required>
+      </label>
+      <label>Titular
+        <select name="usuario_id" required>
+          
+          <option value="1" selected>Lucas</option>
+          
+          <option value="2" >Marina</option>
+          
+        </select>
+      </label>
+      <label>Tipo
+        <select name="tipo" required>
+          <option value="banco" selected>Banco</option>
+          <option value="carteira_digital" >Carteira digital</option>
+          <option value="dinheiro" >Dinheiro</option>
+        </select>
+      </label>
+      <label class="inline-checkbox">
+        <input type="checkbox" name="ativa" value="1" checked>
+        <span>Conta ativa</span>
+      </label>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+        <button type="submit" class="btn btn-primary">Salvar alterações</button>
+      </div>
+    </form>
+  </aside>
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-account-drawer-3" hidden></div>
+  <aside id="edit-account-drawer-3" class="drawer" role="dialog" aria-modal="true" aria-labelledby="edit-account-title-3" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-account-title-3">Editar · XP Investimentos</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+      <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+      <label>Nome da conta
+        <input type="text" name="nome" maxlength="100" value="XP Investimentos" required>
+      </label>
+      <label>Titular
+        <select name="usuario_id" required>
+          
+          <option value="1" selected>Lucas</option>
+          
+          <option value="2" >Marina</option>
+          
+        </select>
+      </label>
+      <label>Tipo
+        <select name="tipo" required>
+          <option value="banco" selected>Banco</option>
+          <option value="carteira_digital" >Carteira digital</option>
+          <option value="dinheiro" >Dinheiro</option>
+        </select>
+      </label>
+      <label class="inline-checkbox">
+        <input type="checkbox" name="ativa" value="1" checked>
+        <span>Conta ativa</span>
+      </label>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+        <button type="submit" class="btn btn-primary">Salvar alterações</button>
+      </div>
+    </form>
+  </aside>
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-account-drawer-4" hidden></div>
+  <aside id="edit-account-drawer-4" class="drawer" role="dialog" aria-modal="true" aria-labelledby="edit-account-title-4" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-account-title-4">Editar · Bradesco Marina</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+      <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+      <label>Nome da conta
+        <input type="text" name="nome" maxlength="100" value="Bradesco Marina" required>
+      </label>
+      <label>Titular
+        <select name="usuario_id" required>
+          
+          <option value="1" >Lucas</option>
+          
+          <option value="2" selected>Marina</option>
+          
+        </select>
+      </label>
+      <label>Tipo
+        <select name="tipo" required>
+          <option value="banco" selected>Banco</option>
+          <option value="carteira_digital" >Carteira digital</option>
+          <option value="dinheiro" >Dinheiro</option>
+        </select>
+      </label>
+      <label class="inline-checkbox">
+        <input type="checkbox" name="ativa" value="1" checked>
+        <span>Conta ativa</span>
+      </label>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+        <button type="submit" class="btn btn-primary">Salvar alterações</button>
+      </div>
+    </form>
+  </aside>
+  
+
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-payment-drawer-1" hidden></div>
+  <aside id="edit-payment-drawer-1" class="drawer" role="dialog" aria-modal="true" aria-labelledby="edit-payment-title-1" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-payment-title-1">Editar · Crédito Nubank</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+      <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+      <label>Nome do meio
+        <input type="text" name="nome" maxlength="100" value="Crédito Nubank" required>
+      </label>
+      <label>Conta vinculada
+        <select name="conta_id" required>
+          
+          <option value="1" selected>Nubank Lucas (Lucas)</option>
+          
+          <option value="2" >Itaú Lucas (Lucas)</option>
+          
+          <option value="3" >XP Investimentos (Lucas)</option>
+          
+          <option value="4" >Bradesco Marina (Marina)</option>
+          
+        </select>
+      </label>
+      <label>Tipo
+        <select name="tipo" required>
+          <option value="credito" selected>Crédito</option>
+          <option value="pix" >PIX</option>
+          <option value="debito" >Débito</option>
+          <option value="dinheiro" >Dinheiro</option>
+        </select>
+      </label>
+      <label class="inline-checkbox">
+        <input type="checkbox" name="ativo" value="1" checked>
+        <span>Meio ativo</span>
+      </label>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+        <button type="submit" class="btn btn-primary">Salvar alterações</button>
+      </div>
+    </form>
+  </aside>
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-payment-drawer-2" hidden></div>
+  <aside id="edit-payment-drawer-2" class="drawer" role="dialog" aria-modal="true" aria-labelledby="edit-payment-title-2" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-payment-title-2">Editar · Crédito Itaú</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+      <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+      <label>Nome do meio
+        <input type="text" name="nome" maxlength="100" value="Crédito Itaú" required>
+      </label>
+      <label>Conta vinculada
+        <select name="conta_id" required>
+          
+          <option value="1" >Nubank Lucas (Lucas)</option>
+          
+          <option value="2" selected>Itaú Lucas (Lucas)</option>
+          
+          <option value="3" >XP Investimentos (Lucas)</option>
+          
+          <option value="4" >Bradesco Marina (Marina)</option>
+          
+        </select>
+      </label>
+      <label>Tipo
+        <select name="tipo" required>
+          <option value="credito" selected>Crédito</option>
+          <option value="pix" >PIX</option>
+          <option value="debito" >Débito</option>
+          <option value="dinheiro" >Dinheiro</option>
+        </select>
+      </label>
+      <label class="inline-checkbox">
+        <input type="checkbox" name="ativo" value="1" checked>
+        <span>Meio ativo</span>
+      </label>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+        <button type="submit" class="btn btn-primary">Salvar alterações</button>
+      </div>
+    </form>
+  </aside>
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-payment-drawer-3" hidden></div>
+  <aside id="edit-payment-drawer-3" class="drawer" role="dialog" aria-modal="true" aria-labelledby="edit-payment-title-3" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-payment-title-3">Editar · Crédito XP</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+      <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+      <label>Nome do meio
+        <input type="text" name="nome" maxlength="100" value="Crédito XP" required>
+      </label>
+      <label>Conta vinculada
+        <select name="conta_id" required>
+          
+          <option value="1" >Nubank Lucas (Lucas)</option>
+          
+          <option value="2" >Itaú Lucas (Lucas)</option>
+          
+          <option value="3" selected>XP Investimentos (Lucas)</option>
+          
+          <option value="4" >Bradesco Marina (Marina)</option>
+          
+        </select>
+      </label>
+      <label>Tipo
+        <select name="tipo" required>
+          <option value="credito" selected>Crédito</option>
+          <option value="pix" >PIX</option>
+          <option value="debito" >Débito</option>
+          <option value="dinheiro" >Dinheiro</option>
+        </select>
+      </label>
+      <label class="inline-checkbox">
+        <input type="checkbox" name="ativo" value="1" checked>
+        <span>Meio ativo</span>
+      </label>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+        <button type="submit" class="btn btn-primary">Salvar alterações</button>
+      </div>
+    </form>
+  </aside>
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-payment-drawer-4" hidden></div>
+  <aside id="edit-payment-drawer-4" class="drawer" role="dialog" aria-modal="true" aria-labelledby="edit-payment-title-4" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-payment-title-4">Editar · Crédito Bradesco</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+      <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+      <label>Nome do meio
+        <input type="text" name="nome" maxlength="100" value="Crédito Bradesco" required>
+      </label>
+      <label>Conta vinculada
+        <select name="conta_id" required>
+          
+          <option value="1" >Nubank Lucas (Lucas)</option>
+          
+          <option value="2" >Itaú Lucas (Lucas)</option>
+          
+          <option value="3" >XP Investimentos (Lucas)</option>
+          
+          <option value="4" selected>Bradesco Marina (Marina)</option>
+          
+        </select>
+      </label>
+      <label>Tipo
+        <select name="tipo" required>
+          <option value="credito" selected>Crédito</option>
+          <option value="pix" >PIX</option>
+          <option value="debito" >Débito</option>
+          <option value="dinheiro" >Dinheiro</option>
+        </select>
+      </label>
+      <label class="inline-checkbox">
+        <input type="checkbox" name="ativo" value="1" checked>
+        <span>Meio ativo</span>
+      </label>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+        <button type="submit" class="btn btn-primary">Salvar alterações</button>
+      </div>
+    </form>
+  </aside>
+  
+  <div class="drawer-backdrop" data-drawer-backdrop="edit-payment-drawer-5" hidden></div>
+  <aside id="edit-payment-drawer-5" class="drawer" role="dialog" aria-modal="true" aria-labelledby="edit-payment-title-5" hidden>
+    <div class="drawer-header">
+      <h2 id="edit-payment-title-5">Editar · PIX Nubank</h2>
+      <button type="button" class="btn btn-icon" data-drawer-close aria-label="Fechar">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-x"></use></svg>
+      </button>
+    </div>
+    <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="drawer-body inv-drawer-form">
+      <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+      <label>Nome do meio
+        <input type="text" name="nome" maxlength="100" value="PIX Nubank" required>
+      </label>
+      <label>Conta vinculada
+        <select name="conta_id" required>
+          
+          <option value="1" selected>Nubank Lucas (Lucas)</option>
+          
+          <option value="2" >Itaú Lucas (Lucas)</option>
+          
+          <option value="3" >XP Investimentos (Lucas)</option>
+          
+          <option value="4" >Bradesco Marina (Marina)</option>
+          
+        </select>
+      </label>
+      <label>Tipo
+        <select name="tipo" required>
+          <option value="credito" >Crédito</option>
+          <option value="pix" selected>PIX</option>
+          <option value="debito" >Débito</option>
+          <option value="dinheiro" >Dinheiro</option>
+        </select>
+      </label>
+      <label class="inline-checkbox">
+        <input type="checkbox" name="ativo" value="1" checked>
+        <span>Meio ativo</span>
+      </label>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-secondary" data-drawer-close>Cancelar</button>
+        <button type="submit" class="btn btn-primary">Salvar alterações</button>
+      </div>
+    </form>
+  </aside>
+  
+</main>
+
+      </div>
+      <footer class="site-footer">
+        <span>Anotei · Controle financeiro da família</span>
+        <span>Vitrine Demonstrativa</span>
+        <span>© 2026</span>
+        <a href="#vitrine-desabilitado" data-showcase-disabled="1">Fale conosco</a>
+      </footer>
+    </div>
+  </div>
+  
+  <script src="../../static/theme.js" defer></script>
+  <script src="../../static/nav.js" defer></script>
+  <script src="../../static/showcase_mode.js" defer></script>
+</body>
+</html>
