@@ -17,6 +17,19 @@
 </head>
 <body>
   
+  <div class="demo-banner" role="region" aria-label="Aviso de ambiente de testes">
+    <span class="demo-banner-text">
+      <strong>Ambiente de Testes</strong> (dados fictícios) — você pode cadastrar, editar e explorar livremente.
+    </span>
+    
+    <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="demo-banner-form" data-demo-confirm="Restaurar todos os dados fictícios originais? As alterações feitas neste ambiente de testes serão perdidas.">
+      <input type="hidden" name="csrf_token" value="-v09vGqQt9Fdg9EWDJGUuB3DQlQA5HWhgaqwrlZmvaI">
+      <button type="submit" class="demo-banner-btn">Resetar demo</button>
+    </form>
+    
+  </div>
+  
+  
   <div class="app-shell" data-app-shell>
     
 
@@ -97,6 +110,8 @@
         <a href="../../investimentos/conta-remunerada/index.html" >Conta remunerada</a>
         <a href="../../investimentos/movimentos/index.html" >Movimentos</a>
         <a href="../../investimentos/proventos/index.html" >Proventos</a>
+        <a href="../../investimentos/analise-fiis/index.html" >Análise FIIs</a>
+        <a href="../../investimentos/analise-acoes/index.html" >Análise Ações</a>
         
         
         <a href="../../investimentos/mercado/index.html" >Radar de Mercado</a>
@@ -145,7 +160,7 @@
     <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-clock"></use></svg>
     <div>
       <span>Última atualização</span>
-      <strong>29/12/2026 16:27</strong>
+      <strong>30/12/2026 15:42</strong>
     </div>
   </div>
   
@@ -188,7 +203,7 @@
       id="notification-menu"
       class="notification-menu"
       data-notification-menu
-      data-csrf-token="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI"
+      data-csrf-token="-v09vGqQt9Fdg9EWDJGUuB3DQlQA5HWhgaqwrlZmvaI"
     >
       <summary class="icon-button notification-toggle" aria-label="Notificações">
         <svg class="icon" aria-hidden="true"><use href="../../static/icons.svg#icon-bell"></use></svg>
@@ -287,9 +302,12 @@
       <a href="../../investimentos/conta-remunerada/index.html" >Conta remunerada</a>
       <a href="../../investimentos/movimentos/index.html" >Movimentos</a>
       <a href="../../investimentos/proventos/index.html" >Proventos</a>
+      <a href="../../investimentos/analise-fiis/index.html">Análise FIIs</a>
+      <a href="../../investimentos/analise-acoes/index.html">Análise Ações</a>
       <a href="../../investimentos/mercado/index.html">Radar de Mercado</a>
     </nav>
 
+    
     <nav class="segmented-control" aria-label="Filtro de carteira">
       <a class="segmented-item is-active" href="../../investimentos/previdencia/index.html" aria-current="true">Todas</a>
       
@@ -298,6 +316,7 @@
       <a class="segmented-item" href="../../investimentos/previdencia/index.html" >Marina</a>
       
     </nav>
+    
   </div>
 
   
@@ -357,7 +376,7 @@
     <div class="drawer-body">
       
       <form id="novo-aporte" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form" data-inv-aporte-form>
-        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="csrf_token" value="-v09vGqQt9Fdg9EWDJGUuB3DQlQA5HWhgaqwrlZmvaI">
         <input type="hidden" name="origem_aba" value="previdencia">
         
         <input type="hidden" name="grupo" value="previdencia" data-inv-grupo>
@@ -440,7 +459,7 @@
           </select>
         </label>
         <label>Data
-          <input type="date" name="data_operacao" value="2026-12-29" max="2026-12-29" required>
+          <input type="date" name="data_operacao" value="2026-12-30" max="2026-12-30" required>
         </label>
         
         <label data-inv-only="fixed"><span data-inv-applied-label>Valor aplicado (R$)</span>
@@ -482,7 +501,7 @@
     <div class="drawer-body">
       
       <form id="registrar-provento" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
-        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="csrf_token" value="-v09vGqQt9Fdg9EWDJGUuB3DQlQA5HWhgaqwrlZmvaI">
         <input type="hidden" name="origem_aba" value="previdencia">
         <input type="hidden" name="tipo" value="provento">
         <label>Ativo
@@ -542,7 +561,7 @@
           <input type="text" name="imposto" inputmode="decimal" value="0">
         </label>
         <label>Data do pagamento
-          <input type="date" name="data_operacao" value="2026-12-29" required>
+          <input type="date" name="data_operacao" value="2026-12-30" required>
           <small class="summary-help">Pode ser uma data futura: o provento fica como "a receber" até essa data.</small>
         </label>
         <label>Instituição
@@ -712,7 +731,7 @@
         
       </div>
       <form id="adjust-form-7c454af0-71d5-5d71-960c-f1cf95c2a482" method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form" data-inv-adjust-form data-inv-is-fixed="1">
-        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="csrf_token" value="-v09vGqQt9Fdg9EWDJGUuB3DQlQA5HWhgaqwrlZmvaI">
         <input type="hidden" name="origem_aba" value="previdencia">
         <label>Carteira
           <select name="titular_id">
@@ -759,7 +778,7 @@
     </div>
     <div class="drawer-body">
       <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
-        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="csrf_token" value="-v09vGqQt9Fdg9EWDJGUuB3DQlQA5HWhgaqwrlZmvaI">
         <input type="hidden" name="origem_aba" value="previdencia">
         <input type="hidden" name="carteira" value="">
         <label>Nome
@@ -829,7 +848,7 @@
     </div>
     <div class="drawer-body">
       <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" class="inv-drawer-form">
-        <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+        <input type="hidden" name="csrf_token" value="-v09vGqQt9Fdg9EWDJGUuB3DQlQA5HWhgaqwrlZmvaI">
         <input type="hidden" name="origem_aba" value="previdencia">
         <input type="hidden" name="carteira" value="">
         <input type="hidden" name="ativo_id" value="7c454af0-71d5-5d71-960c-f1cf95c2a482">
@@ -838,7 +857,7 @@
           
         </label>
         <label>Data
-          <input type="date" name="data" value="2026-12-29" max="2026-12-29" required>
+          <input type="date" name="data" value="2026-12-30" max="2026-12-30" required>
         </label>
         <button class="btn btn-primary" type="submit">Salvar</button>
       </form>
@@ -851,7 +870,7 @@
             <span class="inv-quote-history-date">29/12/2026</span>
             <strong class="inv-quote-history-value">R$ 12.860,00</strong>
             <form method="post" action="#vitrine-desabilitado" data-showcase-disabled="1" data-confirm="Excluir a cotação manual de 29/12/2026 (R$ 12.860,00)?">
-              <input type="hidden" name="csrf_token" value="361G-iJ5Fqx94lPw_iE5t8tGje3-fRtdq_d2AINDygI">
+              <input type="hidden" name="csrf_token" value="-v09vGqQt9Fdg9EWDJGUuB3DQlQA5HWhgaqwrlZmvaI">
               <input type="hidden" name="origem_aba" value="previdencia">
               <input type="hidden" name="carteira" value="">
               <input type="hidden" name="ativo_id" value="7c454af0-71d5-5d71-960c-f1cf95c2a482">
@@ -878,16 +897,111 @@
       </div>
       <footer class="site-footer">
         <span>Anotei · Controle financeiro da família</span>
-        <span>Vitrine Demonstrativa</span>
+        <span class="site-footer-credits">Vitrine Demonstrativa</span>
         <span>© 2026</span>
         <a href="#vitrine-desabilitado" data-showcase-disabled="1">Fale conosco</a>
       </footer>
     </div>
   </div>
   
+  
+  <div
+    class="ai-widget-root"
+    data-ai-widget
+    data-ai-enabled="0"
+    data-csrf-token="-v09vGqQt9Fdg9EWDJGUuB3DQlQA5HWhgaqwrlZmvaI"
+    data-page-path="/investimentos"
+  >
+    <button
+      type="button"
+      class="ai-fab"
+      aria-expanded="false"
+      aria-controls="ai-widget-panel"
+      aria-label="Abrir Assistente IA"
+      title="Assistente IA"
+      data-ai-widget-toggle
+    >
+      <svg class="icon icon-lg" aria-hidden="true"><use href="../../static/icons.svg#icon-sparkles"></use></svg>
+    </button>
+    <aside
+      id="ai-widget-panel"
+      class="ai-widget-panel"
+      role="dialog"
+      aria-label="Mini-chat do Assistente IA"
+      data-ai-widget-panel
+      hidden
+    >
+      <header class="ai-widget-header">
+        <div class="ai-widget-title">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="../../static/icons.svg#icon-sparkles"></use></svg>
+          <strong>Assistente IA</strong>
+        </div>
+        <div class="ai-widget-header-actions">
+          <a href="#vitrine-desabilitado" data-showcase-disabled="1" class="ai-widget-expand" title="Abrir tela cheia">Abrir tela cheia</a>
+          <button type="button" class="ai-widget-close" aria-label="Fechar Assistente IA" data-ai-widget-close>×</button>
+        </div>
+      </header>
+
+      
+      <div class="ai-widget-notice" role="status">
+        Assistente IA em modo demonstração: este recurso opcional requer uma chave de API configurada e não realiza chamadas externas pagas neste ambiente de testes.
+      </div>
+      
+
+      <div class="ai-widget-suggestions" aria-label="Perguntas sugeridas para esta tela">
+        
+        <button
+          type="button"
+          class="ai-widget-chip"
+          data-ai-widget-chip="Resumo da minha carteira de investimentos"
+          disabled
+        >Resumo da minha carteira de investimentos</button>
+        
+        <button
+          type="button"
+          class="ai-widget-chip"
+          data-ai-widget-chip="Quais ativos mais pagaram proventos?"
+          disabled
+        >Quais ativos mais pagaram proventos?</button>
+        
+      </div>
+
+      <div class="ai-widget-messages" data-ai-widget-messages aria-live="polite">
+        <p class="ai-widget-empty" data-ai-widget-empty>
+          Escolha uma sugestão acima ou digite sua pergunta. Modo 100% somente leitura.
+        </p>
+      </div>
+
+      <p class="form-error ai-widget-error" data-ai-widget-error role="alert" hidden></p>
+
+      <div class="ai-widget-form" data-ai-widget-form>
+        <label class="sr-only" for="ai-widget-input">Pergunta para o Assistente IA</label>
+        <input
+          id="ai-widget-input"
+          class="ai-widget-input"
+          type="text"
+          maxlength="500"
+          placeholder="Assistente indisponível"
+          autocomplete="off"
+          data-ai-widget-input
+          disabled
+        >
+        <button
+          type="button"
+          class="btn btn-primary btn-sm"
+          aria-label="Enviar pergunta"
+          data-ai-widget-submit
+          disabled
+        >Enviar</button>
+      </div>
+    </aside>
+  </div>
   <script src="../../static/theme.js" defer></script>
   <script src="../../static/nav.js" defer></script>
-  <script src="../../static/investments.js" defer></script>
+  <script src="../../static/demo.js" defer></script>
+  
+  
+<script src="../../static/investments.js" defer></script>
 
 <script src="../../static/showcase_mode.js" defer></script>
 </body>

@@ -212,6 +212,14 @@
   history = loadHistory();
   renderMessages();
 
+  if (input && window.URLSearchParams) {
+    var presetQ = new URLSearchParams(window.location.search).get("q");
+    if (presetQ && presetQ.trim()) {
+      input.value = presetQ.trim().slice(0, 500);
+      if (aiEnabled) input.focus();
+    }
+  }
+
   if (form) {
     form.addEventListener("submit", function (event) {
       event.preventDefault();

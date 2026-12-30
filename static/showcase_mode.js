@@ -38,6 +38,21 @@
     }
   }, true);
 
+  // Intercepta chamadas /api/investimentos/analise-fiis na vitrine estática
+  if (window.__SHOWCASE_FII_DATA__ && typeof window.fetch === "function") {
+    var realFetchFii = window.fetch.bind(window);
+    window.fetch = function (input, init) {
+      var url = typeof input === "string" ? input : (input && input.url) || "";
+      if (url.indexOf("/api/investimentos/analise-fiis") !== -1) {
+        return Promise.resolve(new Response(JSON.stringify(window.__SHOWCASE_FII_DATA__), {
+          status: 200,
+          headers: { "Content-Type": "application/json" },
+        }));
+      }
+      return realFetchFii(input, init);
+    };
+  }
+
   // Intercepta chamadas /api/mercado/* para o Radar de Mercado funcionar 100% offline
   if (window.__SHOWCASE_MARKET_DATA__ && typeof window.fetch === "function") {
     var realFetch = window.fetch.bind(window);
@@ -78,6 +93,10 @@
 
     window.fetch = function (input, init) {
       var url = typeof input === "string" ? input : (input && input.url) || "";
+      if (url.indexOf("/api/mercado/watchlist") !== -1) {
+        var wlTickers = (market.watchlist || []).map(function (a) { return a.ticker; });
+        return jsonResp({ ok: true, tickers: wlTickers, customizada: false, padrao: wlTickers }, 200);
+      }
       if (url.indexOf("/api/mercado/dados") !== -1) {
         return jsonResp(market, 200);
       }

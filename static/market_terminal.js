@@ -5,6 +5,7 @@
   var STORAGE_KEY = "anotei-radar-mercado-prefs-v1";
   var WALLET_KEY = "anotei-radar-mercado-wallet-v1";
   var defaultTicker = root.getAttribute("data-default-ticker") || "PETR4.SA";
+  var csrfToken = root.getAttribute("data-csrf-token") || "";
 
   var tapeEl = root.querySelector("[data-terminal-tape]");
   var watchlistEl = root.querySelector("[data-terminal-watchlist]");
@@ -14,6 +15,7 @@
   var refreshBtn = root.querySelector("[data-terminal-refresh]");
   var walletBtn = root.querySelector("[data-terminal-load-wallet]");
   var resetBtn = root.querySelector("[data-terminal-reset]");
+  var saveStatusEl = root.querySelector("[data-terminal-save-status]");
   var sortSelect = root.querySelector("[data-terminal-sort]");
   var periodBtns = root.querySelectorAll("[data-period-btn]");
   var searchForm = root.querySelector("[data-terminal-search-form]");
@@ -104,6 +106,103 @@
     } catch (_err) {
       // Ignora indisponibilidade de localStorage.
     }
+  }
+
+  var saveFadeTimer = null;
+  var saveHideTimer = null;
+
+  function showSaveStatus(text, tone) {
+    if (!saveStatusEl) return;
+    if (saveFadeTimer) { window.clearTimeout(saveFadeTimer); saveFadeTimer = null; }
+    if (saveHideTimer) { window.clearTimeout(saveHideTimer); saveHideTimer = null; }
+    saveStatusEl.hidden = false;
+    saveStatusEl.textContent = text;
+    saveStatusEl.className = "terminal-save-status is-" + tone;
+    if (tone === "saved" || tone === "error") {
+      saveFadeTimer = window.setTimeout(function () {
+        saveStatusEl.classList.add("is-fading");
+      }, 1650);
+      saveHideTimer = window.setTimeout(function () {
+        saveStatusEl.hidden = true;
+        saveStatusEl.classList.remove("is-fading");
+      }, 2050);
+    }
+  }
+
+  function currentVisibleTickers() {
+    var prefs = loadPrefs();
+    var removedSet = {};
+    prefs.removed.forEach(function (t) { removedSet[t] = true; });
+    var result = [];
+    var seen = {};
+    state.allAssets.forEach(function (item) {
+      var t = item && item.ticker;
+      if (!t || removedSet[t] || seen[t]) return;
+      seen[t] = true;
+      result.push(t);
+    });
+    prefs.added.forEach(function (t) {
+      if (!t || removedSet[t] || seen[t]) return;
+      seen[t] = true;
+      result.push(t);
+    });
+    return result;
+  }
+
+  function persistWatchlistToServer(tickers, isReset) {
+    showSaveStatus("Salvando...", "saving");
+    var payload = isReset
+      ? { reset: true, csrf_token: csrfToken }
+      : { tickers: Array.isArray(tickers) ? tickers : currentVisibleTickers(), csrf_token: csrfToken };
+    return window
+      .fetch("/api/mercado/watchlist", {
+        method: "POST",
+        credentials: "same-origin",
+        headers: {
+          "Content-Type": "application/json",
+          "X-CSRF-Token": csrfToken,
+        },
+        body: JSON.stringify(payload),
+      })
+      .then(function (resp) {
+        if (!resp.ok) throw new Error("Falha ao salvar lista.");
+        return resp.json().catch(function () { return {}; });
+      })
+      .then(function () {
+        showSaveStatus("Salvo ✓", "saved");
+      })
+      .catch(function () {
+        showSaveStatus("Erro ao salvar", "error");
+      });
+  }
+
+  function applySavedServerWatchlist(data) {
+    if (!data || !Array.isArray(data.tickers) || !data.customizada) return;
+    var defaultList = Array.isArray(data.padrao) ? data.padrao : [];
+    var defaultSet = {};
+    defaultList.forEach(function (t) { defaultSet[t] = true; });
+    var savedSet = {};
+    data.tickers.forEach(function (t) { savedSet[t] = true; });
+    var added = data.tickers.filter(function (t) { return !defaultSet[t]; });
+    var removed = defaultList.filter(function (t) { return !savedSet[t]; });
+    savePrefs({ added: added, removed: removed });
+  }
+
+  function loadInitialWatchlistAndMarket() {
+    window
+      .fetch("/api/mercado/watchlist", { credentials: "same-origin" })
+      .then(function (resp) { return resp.ok ? resp.json() : null; })
+      .then(function (data) {
+        if (data && data.customizada) {
+          applySavedServerWatchlist(data);
+        }
+      })
+      .catch(function () {
+        // Mantém fallback localStorage em caso de erro de rede.
+      })
+      .finally(function () {
+        fetchMarketData(false);
+      });
   }
 
   state.walletTickers = loadWalletMap();
@@ -553,6 +652,7 @@
     }
     renderWatchlist();
     renderMainChart(remaining.find(function (it) { return it.ticker === state.selectedTicker; }) || null);
+    persistWatchlistToServer(currentVisibleTickers(), false);
   }
 
   function fetchMarketData(forceRefresh) {
@@ -626,6 +726,7 @@
       savePrefs({ added: [], removed: [] });
       state.sortMode = "padrao";
       if (sortSelect) sortSelect.value = "padrao";
+      persistWatchlistToServer([], true);
       fetchMarketData(false);
     });
   }
@@ -693,6 +794,9 @@
             }
           });
           renderWatchlist();
+          if (tickers.length) {
+            persistWatchlistToServer(currentVisibleTickers(), false);
+          }
           if (alertsEl && !tickers.length) {
             alertsEl.hidden = false;
             alertsEl.textContent = "Nenhum ativo de Bolsa encontrado na sua carteira.";
@@ -739,6 +843,7 @@
           }
           if (searchInput) searchInput.value = "";
           selectTicker(asset.ticker, { scrollIntoView: true });
+          persistWatchlistToServer(currentVisibleTickers(), false);
         })
         .catch(function (err) {
           if (searchError) {
@@ -773,5 +878,5 @@
   });
   themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
 
-  fetchMarketData(false);
+  loadInitialWatchlistAndMarket();
 })();
